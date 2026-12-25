@@ -1,6 +1,6 @@
 # Protocolo de Investigación: Auditoría de Reporte de Hardware y Matriz Abierta de Evidencia sobre Cybersickness en HMDs Comerciales (2020–2026)
 
-**Versión:** 1.0 (Post-auditoría adversarial — congelado pre-recolección)  
+**Versión:** 1.1 (Enmienda operativa post-piloto Etapa 3A — congelado pre-extracción)  
 **Fecha:** 25 de diciembre de 2026  
 **Autor:** Daniel Tommasi (VR.AR Open XR Research Initiative)  
 **Repositorio:** https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit  
@@ -27,7 +27,7 @@ Toda la recolección se ejecuta mediante APIs académicas abiertas y documentada
 
 ### 3.1 Fuentes primarias y filtros deterministas por API
 
-1. **OpenAlex API:** Filtro `from_publication_date:2020-01-01,to_publication_date:2026-12-31,language:en,is_paratext:false,is_retracted:false,type:article|proceedings-article|preprint`. La columna `peer_reviewed` se asigna inspeccionando `type` / `type_crossref` y `primary_location.source.type` (`journal` o `conference` con revisión por pares $\neq$ `repository` / `posted-content`), nunca asumiendo que todo registro de OpenAlex sea *peer-reviewed*.
+1. **OpenAlex API:** Filtro `from_publication_date:2020-01-01,to_publication_date:2026-12-31,language:en,is_paratext:false,is_retracted:false,type:article|conference-paper|preprint` *(enmienda técnica v1.1: `conference-paper` reemplaza a `proceedings-article`; ver Sección 10)*. La columna `peer_reviewed` se asigna inspeccionando `type` / `raw_type` y `primary_location.source.type` (`journal` o `conference` con revisión por pares $\neq$ `repository` / `posted-content`), nunca asumiendo que todo registro de OpenAlex sea *peer-reviewed*.
 2. **Europe PMC API (incluye PMC):** Filtro `FIRST_PDATE:[2020-01-01 TO 2026-12-31] AND LANG:"eng" AND OPEN_ACCESS:y AND HAS_FT:y NOT SRC:PAT`. Los registros con `SRC:PPR` se etiquetan explícitamente como `peer_reviewed = false`. Prioriza texto completo estructurado en XML JATS.
 3. **arXiv API:** Categorías `cat:cs.HC OR cat:cs.GR OR cat:cs.CV OR cat:cs.MM OR cat:cs.RO OR cat:eess.IV` con `submittedDate:[202001010000 TO 202612312359]`, etiquetados siempre como `peer_reviewed = false`.
 
@@ -63,12 +63,12 @@ Para evitar falsos negativos por exigir marcas o escalas en el *abstract* y elim
 | Dimensión | Criterio de Inclusión | Criterio de Exclusión |
 | :--- | :--- | :--- |
 | **Tipo de estudio** | Estudio empírico original con participantes humanos ($N \ge 5$). | Revisiones, meta-análisis, editoriales, protocolos sin datos o artículos puramente teóricos. |
-| **Acceso al texto** | Texto completo *open-access* legalmente descargable vía API/repositorio abierto (JATS XML, PDF o HTML público sin evasión de WAF). | Artículos bajo *paywall* o *Bronze OA* detrás de WAF/enlaces rotos (se registran explícitamente en la casilla PRISMA `Reports not retrieved`, desglosados por editorial y año). |
+| **Acceso al texto** | Texto completo *open-access* legalmente descargable vía API/repositorio abierto (JATS XML, PDF o HTML público sin evasión de WAF). *(Acotado operativamente en v1.1 a Europe PMC JATS XML + arXiv PDF directo; ver Sección 10).* | Artículos bajo *paywall* o *Bronze OA* detrás de WAF/enlaces rotos (se registran explícitamente en la casilla PRISMA `Reports not retrieved`, desglosados por editorial y año). |
 | **Hardware** | Uso de al menos un HMD comercial identificable (modelo específico nombrado). | Sistemas CAVE, pantallas 2D/3D de escritorio, *cardboard*/smartphones genéricos o prototipos DIY sin especificaciones comerciales. |
 | **Instrumento cuantitativo** | Reporte cuantitativo de al menos una escala validada: `SSQ`, `VRSQ`, `FMS`, `CSQ-VR`, `MISC` o `MSAQ`. | Menciones puramente cualitativas de mareo, o modelos de ML entrenados solo sobre datasets externos sin nueva recolección. |
 | **Ventana e idioma** | Publicados entre `2020-01-01` y `2026-12-31`, en inglés. | Anteriores a 2020 o en otros idiomas. |
 
-**Política de cobertura (sin submuestreo circular):** No se aplicará muestreo estratificado por arquitectura antes de leer textos completos. Primero se ejecutará un **piloto de conteo por API (Etapa 3A)** para conocer el volumen exacto recuperable. Si el universo elegible resulta manejable, se cubrirá el **100% exhaustivo**. Si superara la capacidad operativa de auditoría humana, cualquier acotamiento (por ejemplo, restringir a ventana temporal más reciente o a texto completo estructurado JATS XML + arXiv) se fijará mediante enmienda versionada del protocolo antes de iniciar la extracción.
+**Política de cobertura (sin submuestreo circular):** No se aplicará muestreo estratificado por arquitectura antes de leer textos completos. Primero se ejecutó un **piloto de conteo por API (Etapa 3A)** para conocer el volumen exacto recuperable (`audit/stage3a_volume_report.md`). Con base en dichos resultados y conforme a esta política, la **Enmienda v1.1 (Sección 10)** formaliza la cobertura exhaustiva del 100% del estrato de texto completo programáticamente estructurado y sin riesgo WAF (**Europe PMC JATS XML + arXiv PDF directo**, $N = 594$ candidatos).
 
 ## 5. Esquema Relacional Normalizado (Tres Tablas Abiertas)
 
@@ -208,3 +208,14 @@ $$\text{RCI}_{\text{pct}} = 100 \times \frac{\sum_{k=1}^{7} \mathbb{I}(\text{rep
 
 - **Capa académica:** Repositorio completo en GitHub (`vr-ar-hmd-cybersickness-audit`) archivado en **Zenodo** (DOI permanente, CC BY 4.0 / MIT).
 - **Capa web de divulgación:** Página técnica bilingüe (ES/EN) en `vr.ar/research/hmd-cybersickness-matrix` con resumen ejecutivo, visualizaciones interactivas, descarga directa de los 3 CSV y bloque de citación académica (APA + BibTeX con el DOI de Zenodo y la URL del recurso).
+
+## 10. Enmienda v1.1 (Post-piloto Etapa 3A)
+
+Concluido el piloto de volumen de la Etapa 3A (`scripts/01_fetch_corpus.py`, resultados en `audit/stage3a_volume_report.md` y catálogo deduplicado `data/raw/candidates_dedup.csv`) y **antes** de descargar textos completos o ejecutar cualquier extracción, se registran dos enmiendas trazables:
+
+1. **Ajuste técnico de taxonomía en OpenAlex API:** La versión `v1.0` especificaba `type:article|proceedings-article|preprint`. Al consultar la API de OpenAlex, `proceedings-article` devuelve **HTTP 400** porque OpenAlex mapea esa etiqueta de Crossref al tipo canónico **`conference-paper`**. El filtro determinista se actualiza formalmente a `type:article|conference-paper|preprint` (2,974 registros recuperados, incluidos 956 `conference-paper`). En modo *keyless*, la paginación determinista utiliza `page=1..N` (válida hasta 10,000 trabajos) y cambia automáticamente a `cursor=*` cuando se provee `OPENALEX_API_KEY`.
+2. **Criterio operativo de texto completo reproducible (sin riesgo WAF):** La búsqueda combinada recuperó **3,562 registros crudos** (OpenAlex: 2,974; Europe PMC: 466; arXiv: 122), que tras la deduplicación Niveles 1 y 2 conforman **3,021 candidatos únicos**. Conforme a la política de cobertura de la Sección 4 y sin aplicar submuestreo por arquitectura ni marca de HMD, la descarga de texto completo y el cribado de la Etapa 3B se acotan al **100% exhaustivo de los candidatos con texto completo programáticamente auditable y sin riesgo de bloqueos WAF/Cloudflare**:
+   - **Europe PMC JATS XML estructurado (`epmc_jats_xml`):** **465** candidatos.
+   - **arXiv PDF directo (`arxiv_direct_pdf`, no cubiertos en Europe PMC):** **129** candidatos (84 publicaciones *peer-reviewed* con versión verde en arXiv + 45 *preprints*).
+   - **Total en alcance de Etapa 3B:** **594 candidatos** (100% del estrato estructurado y abierto).
+   - **Trazabilidad PRISMA-ScR intacta:** Los **3,021** candidatos deduplicados se preservan íntegramente en `data/raw/candidates_dedup.csv` para documentar en el diagrama PRISMA-ScR todos los registros no incluidos en el estrato de texto completo auditable (`1,109` Gold/Diamond/Hybrid/Green OA alojados en sitios editoriales heterogéneos fuera de EPMC/arXiv, `163` OA nominal sin URL directa a PDF, `100` Bronze OA con riesgo WAF y `1,055` bajo *paywall*, desglosados por editorial y año).
