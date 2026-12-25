@@ -1,0 +1,1124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "extraction_schema_v1",
+  "title": "Extracción por estudio (v1)",
+  "description": "La raíz valida lo que devuelve el extractor para UN estudio. $defs/studies_audit_row y $defs/study_arms_outcomes_row validan las filas finales y contienen, en orden, todas las columnas de las secciones 5.2 y 5.3 del protocolo. Columnas que el extractor no debe producir: x-pipeline-columns. Campos auxiliares que no llegan al CSV: x-extraction-only.",
+  "x-pipeline-columns": {
+    "studies_audit": [
+      "doi",
+      "arxiv_id",
+      "doi_verified",
+      "source_db",
+      "publication_year",
+      "venue_type",
+      "peer_reviewed",
+      "kin_cluster_id",
+      "rci_pct",
+      "fulltext_url",
+      "fulltext_format",
+      "extraction_model",
+      "prompt_hash",
+      "human_audit_sample",
+      "human_audit_status"
+    ],
+    "study_arms_outcomes": [
+      "study_id",
+      "sd_converted_from_se"
+    ]
+  },
+  "x-extraction-only": [
+    "score_se_raw",
+    "score_q1_raw",
+    "score_q3_raw"
+  ],
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "study",
+    "arms"
+  ],
+  "properties": {
+    "study": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "study_id",
+        "data_collection_year",
+        "n_total_enrolled",
+        "n_total_analyzed",
+        "n_total_dropouts",
+        "mean_age",
+        "female_pct",
+        "design_type",
+        "experimental_intent",
+        "participant_vision_screened",
+        "rep_execution_mode",
+        "rep_display_mode_vr_mr",
+        "rep_refresh_configured",
+        "rep_render_fps_or_reprojection",
+        "rep_ipd_handling",
+        "rep_optics_eye_relief_fov",
+        "rep_ergonomics_accessories_weight",
+        "rep_mtp_latency_measured",
+        "quote_reporting_evidence"
+      ],
+      "properties": {
+        "study_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^S[0-9]{3,}$",
+          "description": "Copiar del lote."
+        },
+        "data_collection_year": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 2000,
+              "maximum": 2026
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "n_total_enrolled": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "n_total_analyzed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "n_total_dropouts": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "mean_age": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 120
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "female_pct": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "design_type": {
+          "enum": [
+            "single_arm",
+            "between_subjects",
+            "within_subjects",
+            "mixed_factorial"
+          ]
+        },
+        "experimental_intent": {
+          "enum": [
+            "provocation_induction",
+            "mitigation_intervention",
+            "application_evaluation"
+          ]
+        },
+        "participant_vision_screened": {
+          "type": "boolean"
+        },
+        "rep_execution_mode": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si declara ejecución standalone, Link USB o Wi-Fi. NA lo asigna el script."
+        },
+        "rep_display_mode_vr_mr": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si declara entorno opaco VR o passthrough/AR. NA lo asigna el script."
+        },
+        "rep_refresh_configured": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si declara la frecuencia configurada en el experimento. NA lo asigna el script."
+        },
+        "rep_render_fps_or_reprojection": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si reporta FPS efectivos, caídas de cuadros o reproyección. NA lo asigna el script."
+        },
+        "rep_ipd_handling": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si reporta medición o ajuste de IPD por participante. NA lo asigna el script."
+        },
+        "rep_optics_eye_relief_fov": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si reporta FOV de software, espaciador/eye relief o insertos graduados. No cuenta la agudeza visual genérica. NA lo asigna el script."
+        },
+        "rep_ergonomics_accessories_weight": {
+          "enum": [
+            0,
+            1
+          ],
+          "description": "1 si reporta tipo de correa o accesorios/sensores montados sobre el visor. NA lo asigna el script."
+        },
+        "rep_mtp_latency_measured": {
+          "type": "boolean",
+          "description": "Medición instrumental de latencia. Fuera del RCI."
+        },
+        "quote_reporting_evidence": {
+          "type": "object",
+          "description": "Una cita literal por cada rep_* == 1 (y para rep_mtp_latency_measured == true). Sin claves para los 0.",
+          "additionalProperties": false,
+          "properties": {
+            "rep_execution_mode": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_display_mode_vr_mr": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_refresh_configured": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_render_fps_or_reprojection": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_ipd_handling": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_optics_eye_relief_fov": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_ergonomics_accessories_weight": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_mtp_latency_measured": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            }
+          }
+        }
+      }
+    },
+    "arms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "arm_id",
+          "cohort_group_id",
+          "n_arm_analyzed",
+          "n_arm_dropouts",
+          "dropout_handling",
+          "hmd_model_reported",
+          "hmd_id",
+          "execution_connection_mode",
+          "refresh_hz_configured",
+          "mode_vr_mr",
+          "locomotion_type",
+          "posture",
+          "mitigation_active",
+          "exposure_min",
+          "instrument",
+          "scale_formula_enum",
+          "score_timing",
+          "score_mean",
+          "score_sd",
+          "score_median",
+          "score_iqr",
+          "score_source_location",
+          "quote_hardware",
+          "quote_outcome",
+          "score_se_raw",
+          "score_q1_raw",
+          "score_q3_raw"
+        ],
+        "properties": {
+          "arm_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^A[0-9]+$"
+          },
+          "cohort_group_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^C[0-9]+$",
+            "description": "Mismos participantes = mismo id."
+          },
+          "n_arm_analyzed": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "const": "NR"
+              }
+            ]
+          },
+          "n_arm_dropouts": {
+            "anyOf": [
+              {
+                "type": "integer",
+                "minimum": 0
+              },
+              {
+                "const": "NR"
+              }
+            ],
+            "description": "Abandonos por mareo en este brazo."
+          },
+          "dropout_handling": {
+            "enum": [
+              "excluded",
+              "imputed_locf",
+              "measured_at_termination",
+              "none_zero",
+              "NR"
+            ]
+          },
+          "hmd_model_reported": {
+            "type": "string",
+            "minLength": 1,
+            "description": "Nombre literal en el paper."
+          },
+          "hmd_id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^(NR|[a-z0-9_]+)$",
+            "description": "Clave de hmd_specs_2020_2026.csv, o NR si el modelo no está en la lista."
+          },
+          "execution_connection_mode": {
+            "enum": [
+              "native_standalone",
+              "pcvr_wired_native_dp",
+              "pcvr_usb_compressed_link",
+              "pcvr_wireless_streaming",
+              "console_tethered",
+              "ar_standalone",
+              "NR"
+            ]
+          },
+          "refresh_hz_configured": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 1,
+                "maximum": 1000
+              },
+              {
+                "const": "NR"
+              }
+            ]
+          },
+          "mode_vr_mr": {
+            "enum": [
+              "vr_opaque",
+              "mr_video_passthrough",
+              "ar_optical_seethrough",
+              "NR"
+            ]
+          },
+          "locomotion_type": {
+            "enum": [
+              "stationary_no_vection",
+              "passive_optic_flow_coaster_360",
+              "teleport",
+              "continuous_controller",
+              "seated_vehicle_active",
+              "physical_walking",
+              "redirected_walking",
+              "mixed",
+              "NR"
+            ]
+          },
+          "posture": {
+            "enum": [
+              "seated",
+              "standing",
+              "walking",
+              "supine",
+              "NR"
+            ]
+          },
+          "mitigation_active": {
+            "type": "boolean"
+          },
+          "exposure_min": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "const": "NR"
+              }
+            ]
+          },
+          "instrument": {
+            "enum": [
+              "SSQ",
+              "VRSQ",
+              "FMS",
+              "CSQ_VR",
+              "MISC",
+              "MSAQ"
+            ]
+          },
+          "scale_formula_enum": {
+            "enum": [
+              "SSQ_kennedy_weighted_0_235.62",
+              "SSQ_raw_sum_0_48",
+              "SSQ_item_mean_0_3",
+              "SSQ_subscale_sum_misweighted_0_651.84",
+              "SSQ_subscale_mean_0_217.28",
+              "SSQ_likert_1_4_variant",
+              "SSQ_unspecified_ambiguous",
+              "VRSQ_kim_0_100",
+              "VRSQ_raw_0_27",
+              "FMS_0_20",
+              "FMS_0_10",
+              "CSQ_VR_6_42",
+              "MISC_0_10",
+              "MSAQ_other",
+              "other_documented"
+            ]
+          },
+          "score_timing": {
+            "enum": [
+              "post_absolute",
+              "delta_post_minus_pre",
+              "in_situ_peak",
+              "in_situ_mean",
+              "in_situ_final",
+              "pre_baseline"
+            ]
+          },
+          "score_mean": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "const": "NR"
+              }
+            ]
+          },
+          "score_sd": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "const": "NR"
+              }
+            ]
+          },
+          "score_median": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "const": "NR"
+              }
+            ]
+          },
+          "score_iqr": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "const": "NR"
+              }
+            ],
+            "description": "Solo si el paper imprime el IQR como un único número."
+          },
+          "score_source_location": {
+            "enum": [
+              "prose",
+              "table",
+              "supplement_csv",
+              "figure_only_unextractable"
+            ]
+          },
+          "quote_hardware": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "description": "Subcadena literal donde se declara el visor."
+          },
+          "quote_outcome": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 400,
+            "description": "Subcadena literal (o fila serializada) con el puntaje."
+          },
+          "score_se_raw": {
+            "anyOf": [
+              {
+                "type": "number",
+                "minimum": 0
+              },
+              {
+                "const": "NR"
+              }
+            ],
+            "description": "Error estándar impreso, si el paper da SE en lugar de SD. No convertir."
+          },
+          "score_q1_raw": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "const": "NR"
+              }
+            ],
+            "description": "Q1 impreso. No restar."
+          },
+          "score_q3_raw": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "const": "NR"
+              }
+            ],
+            "description": "Q3 impreso. No restar."
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "studies_audit_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "study_id",
+        "doi",
+        "arxiv_id",
+        "doi_verified",
+        "source_db",
+        "publication_year",
+        "data_collection_year",
+        "venue_type",
+        "peer_reviewed",
+        "kin_cluster_id",
+        "n_total_enrolled",
+        "n_total_analyzed",
+        "n_total_dropouts",
+        "mean_age",
+        "female_pct",
+        "design_type",
+        "experimental_intent",
+        "participant_vision_screened",
+        "rep_execution_mode",
+        "rep_display_mode_vr_mr",
+        "rep_refresh_configured",
+        "rep_render_fps_or_reprojection",
+        "rep_ipd_handling",
+        "rep_optics_eye_relief_fov",
+        "rep_ergonomics_accessories_weight",
+        "rep_mtp_latency_measured",
+        "rci_pct",
+        "quote_reporting_evidence",
+        "fulltext_url",
+        "fulltext_format",
+        "extraction_model",
+        "prompt_hash",
+        "human_audit_sample",
+        "human_audit_status"
+      ],
+      "properties": {
+        "study_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^S[0-9]{3,}$"
+        },
+        "doi": {
+          "type": "string",
+          "minLength": 1
+        },
+        "arxiv_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "doi_verified": {
+          "type": "boolean"
+        },
+        "source_db": {
+          "enum": [
+            "openalex",
+            "europe_pmc",
+            "arxiv"
+          ]
+        },
+        "publication_year": {
+          "type": "integer",
+          "minimum": 2020,
+          "maximum": 2026
+        },
+        "data_collection_year": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 2000,
+              "maximum": 2026
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "venue_type": {
+          "enum": [
+            "journal",
+            "conference",
+            "preprint_repo"
+          ]
+        },
+        "peer_reviewed": {
+          "type": "boolean"
+        },
+        "kin_cluster_id": {
+          "type": "string",
+          "minLength": 1
+        },
+        "n_total_enrolled": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "n_total_analyzed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "n_total_dropouts": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "mean_age": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 120
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "female_pct": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0,
+              "maximum": 100
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "design_type": {
+          "enum": [
+            "single_arm",
+            "between_subjects",
+            "within_subjects",
+            "mixed_factorial"
+          ]
+        },
+        "experimental_intent": {
+          "enum": [
+            "provocation_induction",
+            "mitigation_intervention",
+            "application_evaluation"
+          ]
+        },
+        "participant_vision_screened": {
+          "type": "boolean"
+        },
+        "rep_execution_mode": {
+          "enum": [
+            0,
+            1,
+            "NA"
+          ]
+        },
+        "rep_display_mode_vr_mr": {
+          "enum": [
+            0,
+            1,
+            "NA"
+          ]
+        },
+        "rep_refresh_configured": {
+          "enum": [
+            0,
+            1,
+            "NA"
+          ]
+        },
+        "rep_render_fps_or_reprojection": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "rep_ipd_handling": {
+          "enum": [
+            0,
+            1,
+            "NA"
+          ]
+        },
+        "rep_optics_eye_relief_fov": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "rep_ergonomics_accessories_weight": {
+          "enum": [
+            0,
+            1
+          ]
+        },
+        "rep_mtp_latency_measured": {
+          "type": "boolean"
+        },
+        "rci_pct": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "quote_reporting_evidence": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "rep_execution_mode": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_display_mode_vr_mr": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_refresh_configured": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_render_fps_or_reprojection": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_ipd_handling": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_optics_eye_relief_fov": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_ergonomics_accessories_weight": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            },
+            "rep_mtp_latency_measured": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 400
+            }
+          }
+        },
+        "fulltext_url": {
+          "type": "string",
+          "minLength": 1
+        },
+        "fulltext_format": {
+          "enum": [
+            "jats_xml",
+            "pdf",
+            "html"
+          ]
+        },
+        "extraction_model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "prompt_hash": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "human_audit_sample": {
+          "enum": [
+            "random_20pct",
+            "targeted_outlier",
+            "kin_check",
+            "not_sampled"
+          ]
+        },
+        "human_audit_status": {
+          "enum": [
+            "audited_match",
+            "audited_corrected",
+            "not_sampled"
+          ]
+        }
+      }
+    },
+    "study_arms_outcomes_row": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "study_id",
+        "arm_id",
+        "cohort_group_id",
+        "n_arm_analyzed",
+        "n_arm_dropouts",
+        "dropout_handling",
+        "hmd_model_reported",
+        "hmd_id",
+        "execution_connection_mode",
+        "refresh_hz_configured",
+        "mode_vr_mr",
+        "locomotion_type",
+        "posture",
+        "mitigation_active",
+        "exposure_min",
+        "instrument",
+        "scale_formula_enum",
+        "score_timing",
+        "score_mean",
+        "score_sd",
+        "sd_converted_from_se",
+        "score_median",
+        "score_iqr",
+        "score_source_location",
+        "quote_hardware",
+        "quote_outcome"
+      ],
+      "properties": {
+        "study_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^S[0-9]{3,}$"
+        },
+        "arm_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^A[0-9]+$"
+        },
+        "cohort_group_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^C[0-9]+$"
+        },
+        "n_arm_analyzed": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "n_arm_dropouts": {
+          "anyOf": [
+            {
+              "type": "integer",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "dropout_handling": {
+          "enum": [
+            "excluded",
+            "imputed_locf",
+            "measured_at_termination",
+            "none_zero",
+            "NR"
+          ]
+        },
+        "hmd_model_reported": {
+          "type": "string",
+          "minLength": 1
+        },
+        "hmd_id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^(NR|[a-z0-9_]+)$"
+        },
+        "execution_connection_mode": {
+          "enum": [
+            "native_standalone",
+            "pcvr_wired_native_dp",
+            "pcvr_usb_compressed_link",
+            "pcvr_wireless_streaming",
+            "console_tethered",
+            "ar_standalone",
+            "NR"
+          ]
+        },
+        "refresh_hz_configured": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 1000
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "mode_vr_mr": {
+          "enum": [
+            "vr_opaque",
+            "mr_video_passthrough",
+            "ar_optical_seethrough",
+            "NR"
+          ]
+        },
+        "locomotion_type": {
+          "enum": [
+            "stationary_no_vection",
+            "passive_optic_flow_coaster_360",
+            "teleport",
+            "continuous_controller",
+            "seated_vehicle_active",
+            "physical_walking",
+            "redirected_walking",
+            "mixed",
+            "NR"
+          ]
+        },
+        "posture": {
+          "enum": [
+            "seated",
+            "standing",
+            "walking",
+            "supine",
+            "NR"
+          ]
+        },
+        "mitigation_active": {
+          "type": "boolean"
+        },
+        "exposure_min": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "instrument": {
+          "enum": [
+            "SSQ",
+            "VRSQ",
+            "FMS",
+            "CSQ_VR",
+            "MISC",
+            "MSAQ"
+          ]
+        },
+        "scale_formula_enum": {
+          "enum": [
+            "SSQ_kennedy_weighted_0_235.62",
+            "SSQ_raw_sum_0_48",
+            "SSQ_item_mean_0_3",
+            "SSQ_subscale_sum_misweighted_0_651.84",
+            "SSQ_subscale_mean_0_217.28",
+            "SSQ_likert_1_4_variant",
+            "SSQ_unspecified_ambiguous",
+            "VRSQ_kim_0_100",
+            "VRSQ_raw_0_27",
+            "FMS_0_20",
+            "FMS_0_10",
+            "CSQ_VR_6_42",
+            "MISC_0_10",
+            "MSAQ_other",
+            "other_documented"
+          ]
+        },
+        "score_timing": {
+          "enum": [
+            "post_absolute",
+            "delta_post_minus_pre",
+            "in_situ_peak",
+            "in_situ_mean",
+            "in_situ_final",
+            "pre_baseline"
+          ]
+        },
+        "score_mean": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "score_sd": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "sd_converted_from_se": {
+          "type": "boolean"
+        },
+        "score_median": {
+          "anyOf": [
+            {
+              "type": "number"
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "score_iqr": {
+          "anyOf": [
+            {
+              "type": "number",
+              "minimum": 0
+            },
+            {
+              "const": "NR"
+            }
+          ]
+        },
+        "score_source_location": {
+          "enum": [
+            "prose",
+            "table",
+            "supplement_csv",
+            "figure_only_unextractable"
+          ]
+        },
+        "quote_hardware": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        },
+        "quote_outcome": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 400
+        }
+      }
+    }
+  }
+}

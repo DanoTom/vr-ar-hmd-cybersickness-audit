@@ -1,0 +1,7 @@
+doi,title,source_db,publication_year,venue_type,peer_reviewed,fulltext_url,fulltext_format,screening_decision,exclusion_reason
+10.0000/synthetic.a,SYNTHETIC FIXTURE A: two headsets,europe_pmc,2022,journal,true,https://example.org/a,jats_xml,include,
+10.0000/synthetic.b,SYNTHETIC FIXTURE B: tethered headset,openalex,2020,conference,true,https://example.org/b,html,include,
+10.0000/synthetic.c,SYNTHETIC FIXTURE C: long text,arxiv,2021,preprint_repo,false,https://example.org/c,pdf,include,
+10.0000/synthetic.d,SYNTHETIC FIXTURE D: alias,openalex,2023,journal,true,https://example.org/d,html,exclude,no_commercial_hmd
+10.0000/synthetic.e,SYNTHETIC FIXTURE E: unnamed headset,openalex,2023,journal,true,https://example.org/e,html,exclude,no_commercial_hmd
+10.0000/synthetic.f,SYNTHETIC FIXTURE F: CAVE,openalex,2024,journal,true,https://example.org/f,html,exclude,no_commercial_hmd
