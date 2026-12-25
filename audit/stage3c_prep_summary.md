@@ -20,7 +20,9 @@ Consecuencias:
 - `MR-04` no aparece en la v1.0. Se interpretó como las cotas por fórmula de §6.2, punto 3.
 - Los 42 modelos cubren todos los pedidos por nombre, pero no se contrastaron con los HMD detectados en el corpus ni con el Top 15.
 
-Con los archivos subidos, correr en este orden:
+**No subir `data/fulltext/` a este repositorio sin revisar licencias:** es público, y muchos textos pueden no ser redistribuibles. Lo mismo vale para `data/batches/`, que contiene fragmentos de hasta 10 KB por paper. Los scripts corren sin red, así que alcanza con ejecutarlos en la máquina que tiene los textos. El protocolo, el log, el reporte y el script 02 sí se pueden subir.
+
+Donde estén los archivos, correr en este orden:
 
 ```bash
 python3 scripts/04_validate_extraction.py --check-protocol PROTOCOL.md
