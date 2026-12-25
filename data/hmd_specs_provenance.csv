@@ -1,0 +1,724 @@
+hmd_id,field,value,source_type,source_url,evidence,verified_date
+oculus_rift_cv1,manufacturer,Oculus,derived,,Nombre oficial,2026-12-25
+oculus_rift_cv1,model_name,Oculus Rift CV1,derived,,Nombre comercial,2026-12-25
+oculus_rift_cv1,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+oculus_rift_cv1,release_year,2016,secondary,https://vr-compare.com/headset/oculusrift,"Release Date: March 28, 2016",2026-12-25
+oculus_rift_cv1,display_type,oled,secondary,https://vr-compare.com/headset/oculusrift,Display Type: 2 x AMOLED binocular,2026-12-25
+oculus_rift_cv1,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/oculusrift,IPD Range: 58-72 mm hardware adjustable (manual),2026-12-25
+oculus_rift_cv1,ipd_range_mm,58-72,secondary,https://vr-compare.com/headset/oculusrift,IPD Range: 58-72 mm hardware adjustable (manual),2026-12-25
+oculus_rift_cv1,weight_g_full_headworn,470,secondary,https://vr-compare.com/headset/oculusrift,Weight: 470 g with headstrap,2026-12-25
+oculus_rift_cv1,passthrough_type,none,secondary,https://vr-compare.com/headset/oculusrift,Passthrough: Display,2026-12-25
+oculus_rift_cv1,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/oculusrift,Refresh Rate: 90 Hz Image,2026-12-25
+oculus_rift_cv1,res_w_px,1080,secondary,https://vr-compare.com/headset/oculusrift,Resolution: 1080x1200 per-eye,2026-12-25
+oculus_rift_cv1,res_h_px,1200,secondary,https://vr-compare.com/headset/oculusrift,Resolution: 1080x1200 per-eye,2026-12-25
+oculus_rift_cv1,fov_h_rendered_hmdq_deg,87.95,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftCV1_Native_R90.html,Oculus Rift CV1 (90Hz) · Oculus · 2020-04-14,2026-12-25
+oculus_rift_cv1,fov_v_rendered_hmdq_deg,89.66,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftCV1_Native_R90.html,Oculus Rift CV1 (90Hz) · Oculus · 2020-04-14,2026-12-25
+oculus_rift_cv1,stereo_overlap_deg,71.15,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftCV1_Native_R90.html,Oculus Rift CV1 (90Hz) · Oculus · 2020-04-14,2026-12-25
+oculus_rift_cv1,source_url,NR,derived,,,2026-12-25
+oculus_rift_cv1,spec_notes,Sin página oficial vigente. Lente: sin fuente explícita (NR).,derived,,,2026-12-25
+oculus_rift_s,manufacturer,Oculus,derived,,Nombre oficial,2026-12-25
+oculus_rift_s,model_name,Oculus Rift S,derived,,Nombre comercial,2026-12-25
+oculus_rift_s,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+oculus_rift_s,release_year,2019,secondary,https://vr-compare.com/headset/oculusrifts,"Release Date: May 21, 2019",2026-12-25
+oculus_rift_s,lens_type,fresnel,secondary,https://vr-compare.com/headset/oculusrifts,Optics: Fresnel lenses,2026-12-25
+oculus_rift_s,display_type,lcd,secondary,https://vr-compare.com/headset/oculusrifts,Display Type: Single LCD binocular,2026-12-25
+oculus_rift_s,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/oculusrifts,Passthrough: Grayscale via tracking cameras Display,2026-12-25
+oculus_rift_s,refresh_rates_supported_hz,80,secondary,https://vr-compare.com/headset/oculusrifts,Refresh Rate: 80 Hz Image,2026-12-25
+oculus_rift_s,res_w_px,1280,secondary,https://vr-compare.com/headset/oculusrifts,Resolution: 1280x1440 per-eye,2026-12-25
+oculus_rift_s,res_h_px,1440,secondary,https://vr-compare.com/headset/oculusrifts,Resolution: 1280x1440 per-eye,2026-12-25
+oculus_rift_s,ipd_mechanism,software_only,secondary,https://en.wikipedia.org/wiki/Oculus_Rift_S,software-only inter pupillary distance (IPD) adjustm,2026-12-25
+oculus_rift_s,fov_h_rendered_hmdq_deg,88.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftS_Native_R80.html,Oculus Rift S (80Hz) · Oculus · 2023-03-11,2026-12-25
+oculus_rift_s,fov_v_rendered_hmdq_deg,94.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftS_Native_R80.html,Oculus Rift S (80Hz) · Oculus · 2023-03-11,2026-12-25
+oculus_rift_s,stereo_overlap_deg,92.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftS_Native_R80.html,Oculus Rift S (80Hz) · Oculus · 2023-03-11,2026-12-25
+oculus_rift_s,source_url,NR,derived,,,2026-12-25
+oculus_rift_s,spec_notes,Peso NR por conflicto de fuentes (500 g Wikipedia; 590 g VRcompare). FOV hmdq total 88° con overlap 92°: frusta con bordes internos más anchos que los externos.,derived,,,2026-12-25
+oculus_go,manufacturer,Oculus,derived,,Nombre oficial,2026-12-25
+oculus_go,model_name,Oculus Go,derived,,Nombre comercial,2026-12-25
+oculus_go,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+oculus_go,release_year,2018,secondary,https://vr-compare.com/headset/oculusgo,"Release Date: May 1, 2018",2026-12-25
+oculus_go,display_type,lcd,secondary,https://vr-compare.com/headset/oculusgo,Display Type: Single LCD binocular,2026-12-25
+oculus_go,ipd_mechanism,fixed,secondary,https://vr-compare.com/headset/oculusgo,IPD Range: 63.5 mm fixed,2026-12-25
+oculus_go,ipd_range_mm,fixed_63.5,secondary,https://vr-compare.com/headset/oculusgo,IPD Range: 63.5 mm fixed,2026-12-25
+oculus_go,weight_g_full_headworn,468,secondary,https://vr-compare.com/headset/oculusgo,Weight: 468 g with headstrap,2026-12-25
+oculus_go,passthrough_type,none,secondary,https://vr-compare.com/headset/oculusgo,Passthrough: Display,2026-12-25
+oculus_go,res_w_px,1280,secondary,https://vr-compare.com/headset/oculusgo,Resolution: 1280x1440 per-eye,2026-12-25
+oculus_go,res_h_px,1440,secondary,https://vr-compare.com/headset/oculusgo,Resolution: 1280x1440 per-eye,2026-12-25
+oculus_go,lens_type,fresnel,secondary,https://en.wikipedia.org/wiki/Oculus_Go,The headset uses Fresnel lenses,2026-12-25
+oculus_go,refresh_rates_supported_hz,60|72,secondary,https://en.wikipedia.org/wiki/Oculus_Go,60 to 72 Hz refresh rate,2026-12-25
+oculus_go,source_url,NR,derived,,,2026-12-25
+oculus_go,spec_notes,Sin registro hmdq. Frecuencia elegida por la aplicación (60 o 72 Hz).,derived,,,2026-12-25
+oculus_quest,manufacturer,Oculus,derived,,Nombre oficial,2026-12-25
+oculus_quest,model_name,Oculus Quest,derived,,Nombre comercial,2026-12-25
+oculus_quest,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+oculus_quest,release_year,2019,secondary,https://vr-compare.com/headset/oculusquest,"Release Date: May 21, 2019",2026-12-25
+oculus_quest,lens_type,fresnel,secondary,https://vr-compare.com/headset/oculusquest,Optics: Fresnel lenses,2026-12-25
+oculus_quest,display_type,oled,secondary,https://vr-compare.com/headset/oculusquest,Display Type: 2 x OLED binocular,2026-12-25
+oculus_quest,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/oculusquest,IPD Range: 58-72 mm hardware adjustable (manual),2026-12-25
+oculus_quest,ipd_range_mm,58-72,secondary,https://vr-compare.com/headset/oculusquest,IPD Range: 58-72 mm hardware adjustable (manual),2026-12-25
+oculus_quest,weight_g_full_headworn,571,secondary,https://vr-compare.com/headset/oculusquest,Weight: 571 g with headstrap,2026-12-25
+oculus_quest,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/oculusquest,Passthrough: Grayscale via tracking cameras Display,2026-12-25
+oculus_quest,refresh_rates_supported_hz,72,secondary,https://vr-compare.com/headset/oculusquest,Refresh Rate: 72 Hz Image,2026-12-25
+oculus_quest,res_w_px,1440,secondary,https://vr-compare.com/headset/oculusquest,Resolution: 1440x1600 per-eye,2026-12-25
+oculus_quest,res_h_px,1600,secondary,https://vr-compare.com/headset/oculusquest,Resolution: 1440x1600 per-eye,2026-12-25
+oculus_quest,fov_h_rendered_hmdq_deg,104.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Quest_Native_R72.html,Oculus Quest (72Hz) · Oculus · 2020-10-14,2026-12-25
+oculus_quest,fov_v_rendered_hmdq_deg,100.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Quest_Native_R72.html,Oculus Quest (72Hz) · Oculus · 2020-10-14,2026-12-25
+oculus_quest,stereo_overlap_deg,84.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Quest_Native_R72.html,Oculus Quest (72Hz) · Oculus · 2020-10-14,2026-12-25
+oculus_quest,source_url,NR,derived,,,2026-12-25
+oculus_quest,spec_notes,PC VR vía Oculus Link agregado por software después del lanzamiento.,derived,,,2026-12-25
+meta_quest_2,manufacturer,Meta,derived,,Nombre oficial,2026-12-25
+meta_quest_2,model_name,Meta Quest 2 (Oculus Quest 2),derived,,Nombre comercial,2026-12-25
+meta_quest_2,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+meta_quest_2,release_year,2020,secondary,https://vr-compare.com/headset/oq2,"Release Date: October 13, 2020",2026-12-25
+meta_quest_2,lens_type,fresnel,secondary,https://vr-compare.com/headset/oq2,Optics: Fresnel lenses,2026-12-25
+meta_quest_2,ipd_mechanism,stepped_mechanical,secondary,https://vr-compare.com/headset/oq2,"IPD Range: 58-68 mm hardware adjustable (manual) 3 fixed IPD settings: 58mm, 63mm, 68mm",2026-12-25
+meta_quest_2,ipd_range_mm,58-68,secondary,https://vr-compare.com/headset/oq2,"IPD Range: 58-68 mm hardware adjustable (manual) 3 fixed IPD settings: 58mm, 63mm, 68mm",2026-12-25
+meta_quest_2,weight_g_full_headworn,503,secondary,https://vr-compare.com/headset/oq2,Weight: 503 g with headstrap,2026-12-25
+meta_quest_2,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/oq2,Passthrough: Grayscale via tracking cameras Display,2026-12-25
+meta_quest_2,res_w_px,1832,official,https://www.meta.com/quest/products/quest-2/tech-specs/,1832 x 1920 Resolution Per Eye,2026-12-25
+meta_quest_2,res_h_px,1920,official,https://www.meta.com/quest/products/quest-2/tech-specs/,1832 x 1920 Resolution Per Eye,2026-12-25
+meta_quest_2,display_type,lcd,official,https://www.meta.com/quest/products/quest-2/tech-specs/,Fast-Switch LCD Display,2026-12-25
+meta_quest_2,refresh_rates_supported_hz,60|72|80|90|120,official,https://www.meta.com/quest/products/quest-2/tech-specs/,"60Hz, 72Hz, 80Hz, 90Hz, 120Hz Refresh Rate Supported",2026-12-25
+meta_quest_2,fov_h_rendered_hmdq_deg,104.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Quest2_Native_R72.html,Oculus Quest 2 (72Hz) · Oculus · 2020-10-14,2026-12-25
+meta_quest_2,fov_v_rendered_hmdq_deg,98.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Quest2_Native_R72.html,Oculus Quest 2 (72Hz) · Oculus · 2020-10-14,2026-12-25
+meta_quest_2,stereo_overlap_deg,90.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Quest2_Native_R72.html,Oculus Quest 2 (72Hz) · Oculus · 2020-10-14,2026-12-25
+meta_quest_2,source_url,https://www.meta.com/quest/products/quest-2/tech-specs/,derived,,,2026-12-25
+meta_quest_2,spec_notes,IPD en 3 posiciones: 58/63/68 mm. 120 Hz agregado por actualización de 2021 (experimental). FOV declarado: la página oficial vigente no lo publica (NR).,derived,,,2026-12-25
+meta_quest_pro,manufacturer,Meta,derived,,Nombre oficial,2026-12-25
+meta_quest_pro,model_name,Meta Quest Pro,derived,,Nombre comercial,2026-12-25
+meta_quest_pro,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+meta_quest_pro,release_year,2022,secondary,https://vr-compare.com/headset/metaquestpro,"Release Date: October 25, 2022",2026-12-25
+meta_quest_pro,lens_type,pancake,secondary,https://vr-compare.com/headset/metaquestpro,Optics: Pancake lenses,2026-12-25
+meta_quest_pro,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/metaquestpro,IPD Range: 55-75 mm hardware adjustable (manual),2026-12-25
+meta_quest_pro,ipd_range_mm,55-75,secondary,https://vr-compare.com/headset/metaquestpro,IPD Range: 55-75 mm hardware adjustable (manual),2026-12-25
+meta_quest_pro,weight_g_full_headworn,722,secondary,https://vr-compare.com/headset/metaquestpro,Weight: 722 g with headstrap,2026-12-25
+meta_quest_pro,passthrough_type,color_rgb,secondary,https://vr-compare.com/headset/metaquestpro,Passthrough: Color passthrough Display,2026-12-25
+meta_quest_pro,res_w_px,1800,secondary,https://en.wikipedia.org/wiki/Meta_Quest_Pro,1800 x 1920 per eye @ 72 - 90 Hz,2026-12-25
+meta_quest_pro,res_h_px,1920,secondary,https://en.wikipedia.org/wiki/Meta_Quest_Pro,1800 x 1920 per eye @ 72 - 90 Hz,2026-12-25
+meta_quest_pro,display_type,miniled_lcd,secondary,https://en.wikipedia.org/wiki/Meta_Quest_Pro,2x MiniLED LCD,2026-12-25
+meta_quest_pro,refresh_rates_supported_hz,72|90,secondary,https://en.wikipedia.org/wiki/Meta_Quest_Pro,1800 x 1920 per eye @ 72 - 90 Hz,2026-12-25
+meta_quest_pro,fov_h_rendered_hmdq_deg,108.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/MetaQuestPro_Native_R72.html,Meta Quest Pro (72Hz) · Oculus · 2022-10-29,2026-12-25
+meta_quest_pro,fov_v_rendered_hmdq_deg,95.57,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/MetaQuestPro_Native_R72.html,Meta Quest Pro (72Hz) · Oculus · 2022-10-29,2026-12-25
+meta_quest_pro,stereo_overlap_deg,79.72,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/MetaQuestPro_Native_R72.html,Meta Quest Pro (72Hz) · Oculus · 2022-10-29,2026-12-25
+meta_quest_pro,source_url,NR,derived,,,2026-12-25
+meta_quest_pro,spec_notes,La página oficial vigente ya no publica especificaciones.,derived,,,2026-12-25
+meta_quest_3,manufacturer,Meta,derived,,Nombre oficial,2026-12-25
+meta_quest_3,model_name,Meta Quest 3,derived,,Nombre comercial,2026-12-25
+meta_quest_3,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+meta_quest_3,release_year,2023,secondary,https://vr-compare.com/headset/metaquest3,"Release Date: October 10, 2023",2026-12-25
+meta_quest_3,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/metaquest3,IPD Range: 58-71 mm hardware adjustable (manual),2026-12-25
+meta_quest_3,ipd_range_mm,58-71,secondary,https://vr-compare.com/headset/metaquest3,IPD Range: 58-71 mm hardware adjustable (manual),2026-12-25
+meta_quest_3,weight_g_full_headworn,515,secondary,https://vr-compare.com/headset/metaquest3,Weight: 515 g with headstrap,2026-12-25
+meta_quest_3,res_w_px,2064,official,https://www.meta.com/quest/compare/,2064 x 2208 pixels per eye,2026-12-25
+meta_quest_3,res_h_px,2208,official,https://www.meta.com/quest/compare/,2064 x 2208 pixels per eye,2026-12-25
+meta_quest_3,fov_claimed_deg,110,official,https://developers.meta.com/vr/resources/compare-devices/,110° horizontal,2026-12-25
+meta_quest_3,fov_claimed_axis,horizontal,official,https://developers.meta.com/vr/resources/compare-devices/,110° horizontal,2026-12-25
+meta_quest_3,lens_type,pancake,official,https://www.meta.com/quest/compare/,"Pancake lens, continuous IAD",2026-12-25
+meta_quest_3,display_type,lcd,secondary,https://vr-compare.com/headset/metaquest3,Display Type: 2 x LCD binocular,2026-12-25
+meta_quest_3,refresh_rates_supported_hz,72|90|120,official,https://www.meta.com/quest/compare/,": 72Hz, 90Hz, 120Hz",2026-12-25
+meta_quest_3,ppd_peak_claimed,25,official,https://www.meta.com/quest/compare/,1218 PPI | 25 PPD,2026-12-25
+meta_quest_3,passthrough_type,color_rgb,official,https://www.meta.com/quest/compare/,"Full color passthrough (4MP, 18 PPD)",2026-12-25
+meta_quest_3,fov_h_rendered_hmdq_deg,108.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/MetaQuest3_Native_R72.html,Meta Quest 3 (72Hz) · Oculus · 2023-10-13,2026-12-25
+meta_quest_3,fov_v_rendered_hmdq_deg,98.25,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/MetaQuest3_Native_R72.html,Meta Quest 3 (72Hz) · Oculus · 2023-10-13,2026-12-25
+meta_quest_3,stereo_overlap_deg,80.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/MetaQuest3_Native_R72.html,Meta Quest 3 (72Hz) · Oculus · 2023-10-13,2026-12-25
+meta_quest_3,source_url,https://www.meta.com/quest/compare/,derived,,,2026-12-25
+meta_quest_3,spec_notes,Meta publica 25 PPD sin aclarar si es pico o promedio.,derived,,,2026-12-25
+meta_quest_3s,manufacturer,Meta,derived,,Nombre oficial,2026-12-25
+meta_quest_3s,model_name,Meta Quest 3S,derived,,Nombre comercial,2026-12-25
+meta_quest_3s,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+meta_quest_3s,release_year,2024,secondary,https://vr-compare.com/headset/metaquest3s,"Release Date: October 15, 2024",2026-12-25
+meta_quest_3s,display_type,lcd,secondary,https://vr-compare.com/headset/metaquest3s,Display Type: Single Fast switch LCD binocular,2026-12-25
+meta_quest_3s,ipd_range_mm,58-68,secondary,https://vr-compare.com/headset/metaquest3s,IPD Range: 58-68 mm hardware adjustable (manual) 3 fixed IPD settings,2026-12-25
+meta_quest_3s,weight_g_full_headworn,514,secondary,https://vr-compare.com/headset/metaquest3s,Weight: 514 g with headstrap,2026-12-25
+meta_quest_3s,res_w_px,1832,official,https://www.meta.com/quest/compare/,1832x1920 pixels per eye,2026-12-25
+meta_quest_3s,res_h_px,1920,official,https://www.meta.com/quest/compare/,1832x1920 pixels per eye,2026-12-25
+meta_quest_3s,fov_claimed_deg,96,official,https://developers.meta.com/vr/resources/compare-devices/,96° horizontal,2026-12-25
+meta_quest_3s,fov_claimed_axis,horizontal,official,https://developers.meta.com/vr/resources/compare-devices/,96° horizontal,2026-12-25
+meta_quest_3s,lens_type,fresnel,official,https://www.meta.com/quest/compare/,"Fresnel lens, 3 position IAD adjust",2026-12-25
+meta_quest_3s,ipd_mechanism,stepped_mechanical,official,https://www.meta.com/quest/compare/,"Fresnel lens, 3 position IAD adjust",2026-12-25
+meta_quest_3s,refresh_rates_supported_hz,72|90|120,official,https://www.meta.com/quest/compare/,": 72Hz, 90Hz, 120Hz",2026-12-25
+meta_quest_3s,ppd_peak_claimed,20,official,https://www.meta.com/quest/compare/,773 PPI | 20 PPD,2026-12-25
+meta_quest_3s,passthrough_type,color_rgb,official,https://www.meta.com/quest/compare/,"Full color passthrough (4MP, 18 PPD)",2026-12-25
+meta_quest_3s,source_url,https://www.meta.com/quest/compare/,derived,,,2026-12-25
+meta_quest_3s,spec_notes,"Sin registro hmdq propio: VRcompare replica los valores de Quest 2, no se transfieren. PPD sin aclarar pico/promedio.",derived,,,2026-12-25
+htc_vive,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive,model_name,HTC Vive,derived,,Nombre comercial,2026-12-25
+htc_vive,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+htc_vive,release_year,2016,secondary,https://vr-compare.com/headset/htcvive,"Release Date: April 4, 2016",2026-12-25
+htc_vive,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvive,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive,ipd_range_mm,61-72,secondary,https://vr-compare.com/headset/htcvive,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive,weight_g_full_headworn,470,secondary,https://vr-compare.com/headset/htcvive,Weight: 470 g with headstrap *2017 model. 2016 model: 555 g,2026-12-25
+htc_vive,passthrough_type,color_rgb,secondary,https://vr-compare.com/headset/htcvive,Passthrough: RGB camera Display,2026-12-25
+htc_vive,res_w_px,1080,official,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,1080 x 1200 pixels per eye,2026-12-25
+htc_vive,res_h_px,1200,official,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,1080 x 1200 pixels per eye,2026-12-25
+htc_vive,fov_claimed_deg,110,official,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,Field of view: 110 degrees,2026-12-25
+htc_vive,fov_claimed_axis,unspecified,official,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,Field of view: 110 degrees,2026-12-25
+htc_vive,display_type,oled,official,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,Dual AMOLED 3.6’’ diagonal,2026-12-25
+htc_vive,refresh_rates_supported_hz,90,official,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,Refresh rate: 90 Hz,2026-12-25
+htc_vive,lens_type,fresnel,peer_reviewed,https://doi.org/10.1167/jov.24.13.7,Fresnel lens for HTC VIVE,2026-12-25
+htc_vive,fov_h_rendered_hmdq_deg,108.77,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Vive_Native_R90.html,HTC Vive (90Hz) · OpenVR · 2020-04-18,2026-12-25
+htc_vive,fov_v_rendered_hmdq_deg,111.53,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Vive_Native_R90.html,HTC Vive (90Hz) · OpenVR · 2020-04-18,2026-12-25
+htc_vive,stereo_overlap_deg,93.45,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Vive_Native_R90.html,HTC Vive (90Hz) · OpenVR · 2020-04-18,2026-12-25
+htc_vive,source_url,https://developer.vive.com/resources/hardware-guides/vive-specs-user-guide/,derived,,,2026-12-25
+htc_vive,spec_notes,Dos revisiones de peso: 555 g (2016) y 470 g (2017). Se registra la de 2017. Ajuste de eye relief por perilla.,derived,,,2026-12-25
+htc_vive_pro,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_pro,model_name,HTC Vive Pro,derived,,Nombre comercial,2026-12-25
+htc_vive_pro,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+htc_vive_pro,release_year,2018,secondary,https://vr-compare.com/headset/htcvivepro,"Release Date: April 4, 2018",2026-12-25
+htc_vive_pro,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivepro,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_pro,ipd_range_mm,61-72,secondary,https://vr-compare.com/headset/htcvivepro,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_pro,res_w_px,1440,official,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,1440 x 1600 pixels per eye,2026-12-25
+htc_vive_pro,res_h_px,1600,official,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,1440 x 1600 pixels per eye,2026-12-25
+htc_vive_pro,fov_claimed_deg,110,official,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,Field of view: 110 degrees,2026-12-25
+htc_vive_pro,fov_claimed_axis,unspecified,official,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,Field of view: 110 degrees,2026-12-25
+htc_vive_pro,display_type,oled,official,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,Dual AMOLED 3.5″ diagonal,2026-12-25
+htc_vive_pro,refresh_rates_supported_hz,90,official,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,Refresh rate: 90 Hz,2026-12-25
+htc_vive_pro,fov_h_rendered_hmdq_deg,107.21,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VivePro_Native_R90.html,HTC Vive Pro (90Hz) · OpenVR · 2025-05-03,2026-12-25
+htc_vive_pro,fov_v_rendered_hmdq_deg,107.82,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VivePro_Native_R90.html,HTC Vive Pro (90Hz) · OpenVR · 2025-05-03,2026-12-25
+htc_vive_pro,stereo_overlap_deg,90.49,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VivePro_Native_R90.html,HTC Vive Pro (90Hz) · OpenVR · 2025-05-03,2026-12-25
+htc_vive_pro,source_url,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,derived,,,2026-12-25
+htc_vive_pro,spec_notes,"Tiene dos cámaras frontales; tipo de passthrough sin verificar (NR, no es ""none""). Peso NR: VRcompare lo marca como estimado. Ajuste de eye relief.",derived,,,2026-12-25
+htc_vive_pro_eye,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_pro_eye,model_name,HTC Vive Pro Eye,derived,,Nombre comercial,2026-12-25
+htc_vive_pro_eye,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+htc_vive_pro_eye,release_year,2019,secondary,https://vr-compare.com/headset/pe,"Release Date: June 6, 2019",2026-12-25
+htc_vive_pro_eye,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/pe,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_pro_eye,ipd_range_mm,61-72,secondary,https://vr-compare.com/headset/pe,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_pro_eye,res_w_px,1440,official,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,1440 x 1600 pixels per eye,2026-12-25
+htc_vive_pro_eye,res_h_px,1600,official,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,1440 x 1600 pixels per eye,2026-12-25
+htc_vive_pro_eye,fov_claimed_deg,110,official,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,Field of view: 110 degrees,2026-12-25
+htc_vive_pro_eye,fov_claimed_axis,unspecified,official,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,Field of view: 110 degrees,2026-12-25
+htc_vive_pro_eye,display_type,oled,official,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,Dual OLED 3.5″ diagonal,2026-12-25
+htc_vive_pro_eye,refresh_rates_supported_hz,90,official,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,Refresh rate: 90 Hz,2026-12-25
+htc_vive_pro_eye,lens_type,fresnel,peer_reviewed,https://doi.org/10.3390/jpm12101560,HTC Vive Pro Eye is a portable HMD that weighs 555 g and contains two active-matrix organic light-emitting diode screens in Fresnel lens,2026-12-25
+htc_vive_pro_eye,source_url,https://developer.vive.com/resources/hardware-guides/vive-pro-eye-specs-user-guide/,derived,,,2026-12-25
+htc_vive_pro_eye,spec_notes,"Sin registro hmdq propio: el de Vive Pro (107.21°) no se transfiere. Tipo de passthrough sin verificar (NR, no es ""none""). Peso NR: VRcompare da una estimación y la literatura 555 g sin aclarar si incluye la vincha.",derived,,,2026-12-25
+htc_vive_pro_2,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_pro_2,model_name,HTC Vive Pro 2,derived,,Nombre comercial,2026-12-25
+htc_vive_pro_2,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+htc_vive_pro_2,release_year,2021,secondary,https://vr-compare.com/headset/htcvivepro2,"Release Date: June 3, 2021",2026-12-25
+htc_vive_pro_2,lens_type,fresnel,secondary,https://vr-compare.com/headset/htcvivepro2,Optics: Dual-element Fresnel lenses,2026-12-25
+htc_vive_pro_2,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivepro2,IPD Range: 57-70 mm hardware adjustable (manual) Older model: 57-72 mm,2026-12-25
+htc_vive_pro_2,res_w_px,2448,official,https://www.vive.com/us/product/vive-pro2/specs/,2448 × 2448 pixels per eye,2026-12-25
+htc_vive_pro_2,res_h_px,2448,official,https://www.vive.com/us/product/vive-pro2/specs/,2448 × 2448 pixels per eye,2026-12-25
+htc_vive_pro_2,fov_claimed_deg,120,official,https://www.vive.com/us/product/vive-pro2/specs/,Up to 120 degrees (horizontal),2026-12-25
+htc_vive_pro_2,fov_claimed_axis,horizontal,official,https://www.vive.com/us/product/vive-pro2/specs/,Up to 120 degrees (horizontal),2026-12-25
+htc_vive_pro_2,display_type,lcd,official,https://www.vive.com/us/product/vive-pro2/specs/,Dual RGB low persistence LCD,2026-12-25
+htc_vive_pro_2,refresh_rates_supported_hz,90|120,official,https://www.vive.com/us/product/vive-pro2/specs/,90/120 Hz,2026-12-25
+htc_vive_pro_2,ipd_range_mm,57-70,official,https://www.vive.com/us/product/vive-pro2/specs/,Adjustable IPD 57-70mm,2026-12-25
+htc_vive_pro_2,fov_h_rendered_hmdq_deg,116.52,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VIVEPro2_Native_R90.html,HTC VIVE Pro 2 (90Hz) · OpenVR · 2021-06-07,2026-12-25
+htc_vive_pro_2,fov_v_rendered_hmdq_deg,96.49,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VIVEPro2_Native_R90.html,HTC VIVE Pro 2 (90Hz) · OpenVR · 2021-06-07,2026-12-25
+htc_vive_pro_2,stereo_overlap_deg,79.83,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VIVEPro2_Native_R90.html,HTC VIVE Pro 2 (90Hz) · OpenVR · 2021-06-07,2026-12-25
+htc_vive_pro_2,source_url,https://www.vive.com/us/product/vive-pro2/specs/,derived,,,2026-12-25
+htc_vive_pro_2,spec_notes,"Doble elemento Fresnel. Tipo de passthrough sin verificar (NR, no es ""none""). Peso NR: solo hay estimación. Ajuste de eye relief.",derived,,,2026-12-25
+htc_vive_cosmos,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_cosmos,model_name,HTC Vive Cosmos,derived,,Nombre comercial,2026-12-25
+htc_vive_cosmos,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+htc_vive_cosmos,release_year,2019,secondary,https://vr-compare.com/headset/htcvivecosmos,"Release Date: October 3, 2019",2026-12-25
+htc_vive_cosmos,display_type,lcd,secondary,https://vr-compare.com/headset/htcvivecosmos,Display Type: 2 x LCD binocular,2026-12-25
+htc_vive_cosmos,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivecosmos,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_cosmos,ipd_range_mm,61-72,secondary,https://vr-compare.com/headset/htcvivecosmos,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_cosmos,weight_g_full_headworn,645,secondary,https://vr-compare.com/headset/htcvivecosmos,Weight: 645 g with headstrap,2026-12-25
+htc_vive_cosmos,res_w_px,1440,official,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,1440 x 1700 pixels per eye,2026-12-25
+htc_vive_cosmos,res_h_px,1700,official,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,1440 x 1700 pixels per eye,2026-12-25
+htc_vive_cosmos,fov_claimed_deg,110,official,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,Field of view: Maximum 110 degrees,2026-12-25
+htc_vive_cosmos,fov_claimed_axis,unspecified,official,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,Field of view: Maximum 110 degrees,2026-12-25
+htc_vive_cosmos,refresh_rates_supported_hz,90,official,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,Refresh rate: 90 Hz,2026-12-25
+htc_vive_cosmos,source_url,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,derived,,,2026-12-25
+htc_vive_cosmos,spec_notes,"Sin registro hmdq. Tipo de passthrough sin verificar (NR, no es ""none"").",derived,,,2026-12-25
+htc_vive_cosmos_elite,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_cosmos_elite,model_name,HTC Vive Cosmos Elite,derived,,Nombre comercial,2026-12-25
+htc_vive_cosmos_elite,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+htc_vive_cosmos_elite,release_year,2020,secondary,https://vr-compare.com/headset/htcvivecosmoselite,"Release Date: March 18, 2020",2026-12-25
+htc_vive_cosmos_elite,display_type,lcd,secondary,https://vr-compare.com/headset/htcvivecosmoselite,Display Type: 2 x LCD binocular,2026-12-25
+htc_vive_cosmos_elite,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivecosmoselite,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_cosmos_elite,ipd_range_mm,61-72,secondary,https://vr-compare.com/headset/htcvivecosmoselite,IPD Range: 61-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_cosmos_elite,weight_g_full_headworn,702,secondary,https://vr-compare.com/headset/htcvivecosmoselite,Weight: 702 g with headstrap,2026-12-25
+htc_vive_cosmos_elite,passthrough_type,color_rgb,secondary,https://vr-compare.com/headset/htcvivecosmoselite,Passthrough: Dual color passthrough cameras Display,2026-12-25
+htc_vive_cosmos_elite,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/htcvivecosmoselite,Refresh Rate: 90 Hz Image,2026-12-25
+htc_vive_cosmos_elite,res_w_px,1440,secondary,https://vr-compare.com/headset/htcvivecosmoselite,Resolution: 1440x1700 per-eye,2026-12-25
+htc_vive_cosmos_elite,res_h_px,1700,secondary,https://vr-compare.com/headset/htcvivecosmoselite,Resolution: 1440x1700 per-eye,2026-12-25
+htc_vive_cosmos_elite,source_url,NR,derived,,,2026-12-25
+htc_vive_cosmos_elite,spec_notes,"CANDIDATO hmdq sin confirmar: hmdgdb lista ""HTC Vive Elite"" (2021-03-26, 97.62° H / 103.03° V / 79.57° overlap), probablemente este modelo, pero la etiqueta no lo nombra.",derived,,,2026-12-25
+htc_vive_focus_3,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_focus_3,model_name,HTC Vive Focus 3,derived,,Nombre comercial,2026-12-25
+htc_vive_focus_3,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+htc_vive_focus_3,release_year,2021,secondary,https://vr-compare.com/headset/htcvivefocus3,"Release Date: June 27, 2021",2026-12-25
+htc_vive_focus_3,lens_type,fresnel,secondary,https://vr-compare.com/headset/htcvivefocus3,Optics: Dual-element Fresnel lenses,2026-12-25
+htc_vive_focus_3,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivefocus3,IPD Range: 57-72 mm hardware adjustable (manual),2026-12-25
+htc_vive_focus_3,weight_g_full_headworn,785,secondary,https://vr-compare.com/headset/htcvivefocus3,Weight: 785 g with headstrap,2026-12-25
+htc_vive_focus_3,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/htcvivefocus3,Passthrough: Grayscale via tracking cameras Display,2026-12-25
+htc_vive_focus_3,res_w_px,2448,official,https://www.vive.com/us/product/vive-focus3/specs/,2448 x 2448 pixels per eye,2026-12-25
+htc_vive_focus_3,res_h_px,2448,official,https://www.vive.com/us/product/vive-focus3/specs/,2448 x 2448 pixels per eye,2026-12-25
+htc_vive_focus_3,fov_claimed_deg,120,official,https://www.vive.com/us/product/vive-focus3/specs/,Field of view Up to 120 degrees,2026-12-25
+htc_vive_focus_3,fov_claimed_axis,unspecified,official,https://www.vive.com/us/product/vive-focus3/specs/,Field of view Up to 120 degrees,2026-12-25
+htc_vive_focus_3,display_type,lcd,official,https://www.vive.com/us/product/vive-focus3/specs/,"Dual 2.88"" LCD panels",2026-12-25
+htc_vive_focus_3,refresh_rates_supported_hz,90,official,https://www.vive.com/us/product/vive-focus3/specs/,Refresh Rate 90 Hz,2026-12-25
+htc_vive_focus_3,ipd_range_mm,57-72,official,https://www.vive.com/us/product/vive-focus3/specs/,IPD range of 57mm to 72mm,2026-12-25
+htc_vive_focus_3,fov_h_rendered_hmdq_deg,116.79,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/ViveFocus3_Native_R90.html,HTC Vive Focus 3 (90Hz) · OpenVR · 2023-01-29,2026-12-25
+htc_vive_focus_3,fov_v_rendered_hmdq_deg,96.57,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/ViveFocus3_Native_R90.html,HTC Vive Focus 3 (90Hz) · OpenVR · 2023-01-29,2026-12-25
+htc_vive_focus_3,stereo_overlap_deg,79.66,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/ViveFocus3_Native_R90.html,HTC Vive Focus 3 (90Hz) · OpenVR · 2023-01-29,2026-12-25
+htc_vive_focus_3,source_url,https://www.vive.com/us/product/vive-focus3/specs/,derived,,,2026-12-25
+htc_vive_focus_3,spec_notes,Doble elemento Fresnel.,derived,,,2026-12-25
+htc_vive_xr_elite,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_xr_elite,model_name,HTC Vive XR Elite,derived,,Nombre comercial,2026-12-25
+htc_vive_xr_elite,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+htc_vive_xr_elite,release_year,2023,secondary,https://vr-compare.com/headset/htcvivexrelite,"Release Date: March 31, 2023",2026-12-25
+htc_vive_xr_elite,lens_type,pancake,secondary,https://vr-compare.com/headset/htcvivexrelite,Optics: Pancake lenses,2026-12-25
+htc_vive_xr_elite,display_type,lcd,secondary,https://vr-compare.com/headset/htcvivexrelite,Display Type: 2 x LCD binocular,2026-12-25
+htc_vive_xr_elite,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivexrelite,IPD Range: 54-73 mm hardware adjustable (manual),2026-12-25
+htc_vive_xr_elite,weight_g_full_headworn,625,secondary,https://vr-compare.com/headset/htcvivexrelite,"Weight: 625 g with headstrap *With ""Battery Cradle"" headstrap. With glasses-style arms: 273 g",2026-12-25
+htc_vive_xr_elite,passthrough_type,color_rgb,secondary,https://vr-compare.com/headset/htcvivexrelite,Passthrough: 16MP RGB camera Display,2026-12-25
+htc_vive_xr_elite,res_w_px,1920,official,https://www.vive.com/us/product/vive-xr-elite/specs/,1920 x 1920 pixels per eye,2026-12-25
+htc_vive_xr_elite,res_h_px,1920,official,https://www.vive.com/us/product/vive-xr-elite/specs/,1920 x 1920 pixels per eye,2026-12-25
+htc_vive_xr_elite,fov_claimed_deg,110,official,https://www.vive.com/us/product/vive-xr-elite/specs/,Field of view Up to 110 degrees,2026-12-25
+htc_vive_xr_elite,fov_claimed_axis,unspecified,official,https://www.vive.com/us/product/vive-xr-elite/specs/,Field of view Up to 110 degrees,2026-12-25
+htc_vive_xr_elite,refresh_rates_supported_hz,90,official,https://www.vive.com/us/product/vive-xr-elite/specs/,Refresh rate 90 Hz,2026-12-25
+htc_vive_xr_elite,ipd_range_mm,54-73,official,https://www.vive.com/us/product/vive-xr-elite/specs/,IPD range of 54 to 73 mm,2026-12-25
+htc_vive_xr_elite,source_url,https://www.vive.com/us/product/vive-xr-elite/specs/,derived,,,2026-12-25
+htc_vive_xr_elite,spec_notes,"Peso con Battery Cradle; con patillas tipo anteojo 273 g. CANDIDATO hmdq sin confirmar: ""HTC Vive XR Streaming"" (2023-03-30, 102.13° H) no nombra el visor.",derived,,,2026-12-25
+htc_vive_focus_vision,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
+htc_vive_focus_vision,model_name,HTC Vive Focus Vision,derived,,Nombre comercial,2026-12-25
+htc_vive_focus_vision,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+htc_vive_focus_vision,release_year,2024,secondary,https://vr-compare.com/headset/htcvivefocusvision,"Release Date: October 1, 2024",2026-12-25
+htc_vive_focus_vision,lens_type,fresnel,secondary,https://vr-compare.com/headset/htcvivefocusvision,Optics: Dual-element Fresnel lenses,2026-12-25
+htc_vive_focus_vision,res_w_px,2448,official,https://www.vive.com/us/product/vive-focus-vision/specs/,2448 x 2448 pixels per eye,2026-12-25
+htc_vive_focus_vision,res_h_px,2448,official,https://www.vive.com/us/product/vive-focus-vision/specs/,2448 x 2448 pixels per eye,2026-12-25
+htc_vive_focus_vision,fov_claimed_deg,120,official,https://www.vive.com/us/product/vive-focus-vision/specs/,Field of view (FOV) Up to 120 degrees,2026-12-25
+htc_vive_focus_vision,fov_claimed_axis,unspecified,official,https://www.vive.com/us/product/vive-focus-vision/specs/,Field of view (FOV) Up to 120 degrees,2026-12-25
+htc_vive_focus_vision,display_type,lcd,official,https://www.vive.com/us/product/vive-focus-vision/specs/,LCD panels x 2,2026-12-25
+htc_vive_focus_vision,refresh_rates_supported_hz,90|120,official,https://www.vive.com/us/product/vive-focus-vision/specs/,120 Hz refresh rate support in DisplayPort mode [Beta],2026-12-25
+htc_vive_focus_vision,ipd_mechanism,automatic_motorized,official,https://www.vive.com/us/product/vive-focus-vision/specs/,Automatic IPD adjustment,2026-12-25
+htc_vive_focus_vision,ipd_range_mm,57-72,official,https://www.vive.com/us/product/vive-focus-vision/specs/,supporting IPD of 57 mm to 72 mm,2026-12-25
+htc_vive_focus_vision,passthrough_type,color_rgb,official,https://www.vive.com/us/product/vive-focus-vision/specs/,full-color passthrough cameras x 2,2026-12-25
+htc_vive_focus_vision,source_url,https://www.vive.com/us/product/vive-focus-vision/specs/,derived,,,2026-12-25
+htc_vive_focus_vision,spec_notes,120 Hz solo por DisplayPort (beta); 90 Hz base según VRcompare. Sin registro hmdq propio. Peso NR: solo hay estimación.,derived,,,2026-12-25
+valve_index,manufacturer,Valve,derived,,Nombre oficial,2026-12-25
+valve_index,model_name,Valve Index,derived,,Nombre comercial,2026-12-25
+valve_index,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+valve_index,lens_type,fresnel,secondary,https://vr-compare.com/headset/valveindex,Optics: Dual-element canted Fresnel lenses,2026-12-25
+valve_index,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/valveindex,IPD Range: 58-70 mm hardware adjustable,2026-12-25
+valve_index,weight_g_full_headworn,809,secondary,https://vr-compare.com/headset/valveindex,Weight: 809 g with headstrap,2026-12-25
+valve_index,res_w_px,1440,official,https://store.steampowered.com/hardware/valveindex,1440 x 1600 per eye,2026-12-25
+valve_index,res_h_px,1600,official,https://store.steampowered.com/hardware/valveindex,1440 x 1600 per eye,2026-12-25
+valve_index,release_year,2019,secondary,https://en.wikipedia.org/wiki/Valve_Index,"June 28, 2019",2026-12-25
+valve_index,display_type,lcd,official,https://store.steampowered.com/hardware/valveindex,Dual LCDs with full RGB per pixel,2026-12-25
+valve_index,refresh_rates_supported_hz,80|90|120|144,official,https://store.steampowered.com/hardware/valveindex,80 / 90 / 120 / 144 Hz,2026-12-25
+valve_index,passthrough_type,color_rgb,official,https://store.steampowered.com/hardware/valveindex,Global shutter RGB (Bayer),2026-12-25
+valve_index,ipd_range_mm,58-70,secondary,https://vr-compare.com/headset/valveindex,IPD Range: 58-70 mm hardware adjustable,2026-12-25
+valve_index,fov_h_rendered_hmdq_deg,108.06,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Index_Native_R144.html,Valve Index (144Hz) · OpenVR · 2019-08-30,2026-12-25
+valve_index,fov_v_rendered_hmdq_deg,109.16,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Index_Native_R144.html,Valve Index (144Hz) · OpenVR · 2019-08-30,2026-12-25
+valve_index,stereo_overlap_deg,85.93,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Index_Native_R144.html,Valve Index (144Hz) · OpenVR · 2019-08-30,2026-12-25
+valve_index,source_url,https://store.steampowered.com/hardware/valveindex,derived,,,2026-12-25
+valve_index,spec_notes,"Valve no publica un FOV absoluto (""~20° más que HTC Vive""): fov_claimed NR. Doble elemento inclinado. Ajuste de eye relief. hmdq medido a 144 Hz, proyección nativa.",derived,,,2026-12-25
+valve_steam_frame,manufacturer,Valve,derived,,Nombre oficial,2026-12-25
+valve_steam_frame,model_name,Steam Frame,derived,,Nombre comercial,2026-12-25
+valve_steam_frame,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+valve_steam_frame,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/steamframe,IPD Range: 60-70 mm hardware adjustable (manual),2026-12-25
+valve_steam_frame,res_w_px,2160,official,https://store.steampowered.com/hardware/steamframe,2160 x 2160 LCD (per eye),2026-12-25
+valve_steam_frame,res_h_px,2160,official,https://store.steampowered.com/hardware/steamframe,2160 x 2160 LCD (per eye),2026-12-25
+valve_steam_frame,fov_claimed_deg,110,official,https://store.steampowered.com/hardware/steamframe,Large FOV (up to 110 degrees),2026-12-25
+valve_steam_frame,fov_claimed_axis,unspecified,official,https://store.steampowered.com/hardware/steamframe,Large FOV (up to 110 degrees),2026-12-25
+valve_steam_frame,release_year,2026,secondary,https://en.wikipedia.org/wiki/Steam_Frame,"September 18, 2026",2026-12-25
+valve_steam_frame,lens_type,pancake,official,https://store.steampowered.com/hardware/steamframe,Custom pancake lenses,2026-12-25
+valve_steam_frame,display_type,lcd,official,https://store.steampowered.com/hardware/steamframe,2160 x 2160 LCD (per eye),2026-12-25
+valve_steam_frame,refresh_rates_supported_hz,72|120|144,official,https://store.steampowered.com/hardware/steamframe,72-144Hz refresh rate (144Hz experimental),2026-12-25
+valve_steam_frame,ipd_range_mm,60-70,official,https://store.steampowered.com/hardware/steamframe,60mm - 70mm,2026-12-25
+valve_steam_frame,passthrough_type,grayscale,official,https://store.steampowered.com/hardware/steamframe,Monochrome passthrough via outward facing cameras,2026-12-25
+valve_steam_frame,weight_g_visor_only,185,official,https://store.steampowered.com/hardware/steamframe,185 g - core module,2026-12-25
+valve_steam_frame,weight_g_full_headworn,440,official,https://store.steampowered.com/hardware/steamframe,440 g - core module + headstrap,2026-12-25
+valve_steam_frame,fov_h_rendered_hmdq_deg,117.97,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/SteamFramePC_Native_R120.html,Valve Steam Frame (PC) (120Hz) · OpenVR · 2026-10-07,2026-12-25
+valve_steam_frame,fov_v_rendered_hmdq_deg,109.45,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/SteamFramePC_Native_R120.html,Valve Steam Frame (PC) (120Hz) · OpenVR · 2026-10-07,2026-12-25
+valve_steam_frame,stereo_overlap_deg,101.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/SteamFramePC_Native_R120.html,Valve Steam Frame (PC) (120Hz) · OpenVR · 2026-10-07,2026-12-25
+valve_steam_frame,source_url,https://store.steampowered.com/hardware/steamframe,derived,,,2026-12-25
+valve_steam_frame,spec_notes,Valve declara rango 72-144 Hz (144 experimental); 120 Hz constatado en hmdq. hmdq en modo PC; en standalone 117.35° H / 92.45° overlap.,derived,,,2026-12-25
+hp_reverb,manufacturer,HP,derived,,Nombre oficial,2026-12-25
+hp_reverb,model_name,HP Reverb (G1),derived,,Nombre comercial,2026-12-25
+hp_reverb,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+hp_reverb,release_year,2019,secondary,https://vr-compare.com/headset/hpreverb,"Release Date: May 1, 2019",2026-12-25
+hp_reverb,display_type,lcd,secondary,https://vr-compare.com/headset/hpreverb,Display Type: 2 x LCD binocular,2026-12-25
+hp_reverb,weight_g_full_headworn,498,secondary,https://vr-compare.com/headset/hpreverb,Weight: 433 g without headstrap 498 g with headstrap,2026-12-25
+hp_reverb,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/hpreverb,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+hp_reverb,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/hpreverb,Refresh Rate: 90 Hz Image,2026-12-25
+hp_reverb,res_w_px,2160,secondary,https://vr-compare.com/headset/hpreverb,Resolution: 2160x2160 per-eye,2026-12-25
+hp_reverb,res_h_px,2160,secondary,https://vr-compare.com/headset/hpreverb,Resolution: 2160x2160 per-eye,2026-12-25
+hp_reverb,fov_claimed_deg,114,secondary,https://en.wikipedia.org/wiki/Windows_Mixed_Reality,"May 6, 2019 LCD 2160x2160 114°",2026-12-25
+hp_reverb,fov_claimed_axis,unspecified,secondary,https://en.wikipedia.org/wiki/Windows_Mixed_Reality,"May 6, 2019 LCD 2160x2160 114°",2026-12-25
+hp_reverb,fov_h_rendered_hmdq_deg,95.76,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Reverb_Native_R90.html,HP Reverb (90Hz) · OpenVR · 2019-09-30,2026-12-25
+hp_reverb,fov_v_rendered_hmdq_deg,90.43,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Reverb_Native_R90.html,HP Reverb (90Hz) · OpenVR · 2019-09-30,2026-12-25
+hp_reverb,stereo_overlap_deg,86.99,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Reverb_Native_R90.html,HP Reverb (90Hz) · OpenVR · 2019-09-30,2026-12-25
+hp_reverb,source_url,NR,derived,,,2026-12-25
+hp_reverb,spec_notes,Mecanismo y rango de IPD NR (VRcompare no aclara el mecanismo). FOV declarado tomado de fuente secundaria.,derived,,,2026-12-25
+hp_reverb_g2,manufacturer,HP,derived,,Nombre oficial,2026-12-25
+hp_reverb_g2,model_name,HP Reverb G2,derived,,Nombre comercial,2026-12-25
+hp_reverb_g2,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+hp_reverb_g2,release_year,2020,secondary,https://vr-compare.com/headset/hpreverbg2,"Release Date: November 1, 2020",2026-12-25
+hp_reverb_g2,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/hpreverbg2,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+hp_reverb_g2,res_w_px,2160,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,2160 x 2160 pixels per eye,2026-12-25
+hp_reverb_g2,res_h_px,2160,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,2160 x 2160 pixels per eye,2026-12-25
+hp_reverb_g2,fov_claimed_deg,114,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,"~114 degrees, Fresnel-Aspherical",2026-12-25
+hp_reverb_g2,fov_claimed_axis,unspecified,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,"~114 degrees, Fresnel-Aspherical",2026-12-25
+hp_reverb_g2,lens_type,fresnel,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,"~114 degrees, Fresnel-Aspherical",2026-12-25
+hp_reverb_g2,display_type,lcd,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,Dual LCD 2.89’’ diagonal,2026-12-25
+hp_reverb_g2,refresh_rates_supported_hz,90,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,90 Hz with recommended system specs,2026-12-25
+hp_reverb_g2,ipd_mechanism,continuous_mechanical,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,64mm +/- 4mm by hardware slider,2026-12-25
+hp_reverb_g2,ipd_range_mm,60-68,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,64mm +/- 4mm by hardware slider,2026-12-25
+hp_reverb_g2,weight_g_full_headworn,550,official_mirror,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,(550g),2026-12-25
+hp_reverb_g2,fov_h_rendered_hmdq_deg,98.85,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/ReverbG2_Native_R90.html,HP Reverb G2 (90Hz) · OpenVR · 2020-11-29,2026-12-25
+hp_reverb_g2,fov_v_rendered_hmdq_deg,90.85,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/ReverbG2_Native_R90.html,HP Reverb G2 (90Hz) · OpenVR · 2020-11-29,2026-12-25
+hp_reverb_g2,stereo_overlap_deg,84.31,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/ReverbG2_Native_R90.html,HP Reverb G2 (90Hz) · OpenVR · 2020-11-29,2026-12-25
+hp_reverb_g2,source_url,https://media.bechtle.com/asrc/180712/1c4b3d4ee288fc9434f5175bf56070570/c3/-/75fc3126994c4cec98d2451edd2aaecd/hp-reverb-vr3000-g2-headset-datablad-2,derived,,,2026-12-25
+hp_reverb_g2,spec_notes,"QuickSpecs oficial de HP (DA-16658) consultado en el espejo de un distribuidor. HP no aclara si 550 g incluye el cable. VRcompare da 498 g, igual que el G1.",derived,,,2026-12-25
+hp_reverb_g2_omnicept,manufacturer,HP,derived,,Nombre oficial,2026-12-25
+hp_reverb_g2_omnicept,model_name,HP Reverb G2 Omnicept Edition,derived,,Nombre comercial,2026-12-25
+hp_reverb_g2_omnicept,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+hp_reverb_g2_omnicept,release_year,2021,secondary,https://vr-compare.com/headset/g2o,"Release Date: May 1, 2021",2026-12-25
+hp_reverb_g2_omnicept,lens_type,fresnel,secondary,https://vr-compare.com/headset/g2o,Optics: Fresnel lenses,2026-12-25
+hp_reverb_g2_omnicept,display_type,lcd,secondary,https://vr-compare.com/headset/g2o,Display Type: 2 x LCD,2026-12-25
+hp_reverb_g2_omnicept,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/g2o,IPD Range: 60-68 mm hardware adjustable,2026-12-25
+hp_reverb_g2_omnicept,ipd_range_mm,60-68,secondary,https://vr-compare.com/headset/g2o,IPD Range: 60-68 mm hardware adjustable,2026-12-25
+hp_reverb_g2_omnicept,weight_g_full_headworn,727,secondary,https://vr-compare.com/headset/g2o,Weight: 727 g with headstrap,2026-12-25
+hp_reverb_g2_omnicept,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/g2o,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+hp_reverb_g2_omnicept,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/g2o,Refresh Rate: 90 Hz Image,2026-12-25
+hp_reverb_g2_omnicept,res_w_px,2160,secondary,https://vr-compare.com/headset/g2o,Resolution: 2160x2160 per-eye,2026-12-25
+hp_reverb_g2_omnicept,res_h_px,2160,secondary,https://vr-compare.com/headset/g2o,Resolution: 2160x2160 per-eye,2026-12-25
+hp_reverb_g2_omnicept,source_url,NR,derived,,,2026-12-25
+hp_reverb_g2_omnicept,spec_notes,"Sin registro hmdq propio: VRcompare replica los valores del G2, no se transfieren.",derived,,,2026-12-25
+sony_psvr,manufacturer,Sony,derived,,Nombre oficial,2026-12-25
+sony_psvr,model_name,PlayStation VR,derived,,Nombre comercial,2026-12-25
+sony_psvr,architecture,tethered_console,derived,,Clasificación según enum 5.1,2026-12-25
+sony_psvr,release_year,2016,secondary,https://vr-compare.com/headset/playstationvr,"Release Date: October 13, 2016",2026-12-25
+sony_psvr,lens_type,aspheric,secondary,https://vr-compare.com/headset/playstationvr,Optics: Aspherical lenses,2026-12-25
+sony_psvr,ipd_mechanism,software_only,secondary,https://vr-compare.com/headset/playstationvr,IPD Range: 58-70 mm software adjustable (manual),2026-12-25
+sony_psvr,passthrough_type,none,secondary,https://vr-compare.com/headset/playstationvr,Passthrough: Display,2026-12-25
+sony_psvr,res_w_px,960,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,(960 x RGB x 1080),2026-12-25
+sony_psvr,res_h_px,1080,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,(960 x RGB x 1080),2026-12-25
+sony_psvr,fov_claimed_deg,100,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,Approx. 100 degrees,2026-12-25
+sony_psvr,fov_claimed_axis,unspecified,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,Approx. 100 degrees,2026-12-25
+sony_psvr,display_type,oled,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,Display: OLED,2026-12-25
+sony_psvr,refresh_rates_supported_hz,90|120,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,"Refresh Rate: 120hz, 90hz",2026-12-25
+sony_psvr,weight_g_full_headworn,600,official,https://www.playstation.com/en-us/ps-vr/tech-specs/,Approx. 600g (excluding cable),2026-12-25
+sony_psvr,source_url,https://www.playstation.com/en-us/ps-vr/tech-specs/,derived,,,2026-12-25
+sony_psvr,spec_notes,Sin registro hmdq. IPD solo por software: rango físico NR. La unidad procesadora no se lleva puesta.,derived,,,2026-12-25
+sony_psvr2,manufacturer,Sony,derived,,Nombre oficial,2026-12-25
+sony_psvr2,model_name,PlayStation VR2,derived,,Nombre comercial,2026-12-25
+sony_psvr2,architecture,tethered_console,derived,,Clasificación según enum 5.1,2026-12-25
+sony_psvr2,release_year,2023,secondary,https://vr-compare.com/headset/playstationvr2,"Release Date: February 22, 2023",2026-12-25
+sony_psvr2,lens_type,fresnel,secondary,https://vr-compare.com/headset/playstationvr2,Optics: Fresnel lenses,2026-12-25
+sony_psvr2,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/playstationvr2,Passthrough: Grayscale passthrough via tracking cameras Display,2026-12-25
+sony_psvr2,res_w_px,2000,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,2000 x 2040 per eye,2026-12-25
+sony_psvr2,res_h_px,2040,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,2000 x 2040 per eye,2026-12-25
+sony_psvr2,fov_claimed_deg,110,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,Approx. 110 degrees,2026-12-25
+sony_psvr2,fov_claimed_axis,unspecified,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,Approx. 110 degrees,2026-12-25
+sony_psvr2,display_type,oled,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,Display method OLED,2026-12-25
+sony_psvr2,refresh_rates_supported_hz,90|120,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,"90Hz, 120Hz",2026-12-25
+sony_psvr2,ipd_mechanism,continuous_mechanical,official,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,Lens separation Adjustable,2026-12-25
+sony_psvr2,fov_h_rendered_hmdq_deg,123.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PSVR2_Native_R90.html,Sony PS VR2 (90Hz) · OpenVR · 2025-01-26,2026-12-25
+sony_psvr2,fov_v_rendered_hmdq_deg,106.08,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PSVR2_Native_R90.html,Sony PS VR2 (90Hz) · OpenVR · 2025-01-26,2026-12-25
+sony_psvr2,stereo_overlap_deg,86.89,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PSVR2_Native_R90.html,Sony PS VR2 (90Hz) · OpenVR · 2025-01-26,2026-12-25
+sony_psvr2,source_url,https://www.playstation.com/en-us/ps-vr2/ps-vr2-tech-specs/,derived,,,2026-12-25
+sony_psvr2,spec_notes,"hmdq obtenido en PC (OpenVR), no en PS5. Peso y rango de IPD NR: solo hay estimaciones.",derived,,,2026-12-25
+varjo_vr3,manufacturer,Varjo,derived,,Nombre oficial,2026-12-25
+varjo_vr3,model_name,Varjo VR-3,derived,,Nombre comercial,2026-12-25
+varjo_vr3,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+varjo_vr3,release_year,2021,secondary,https://vr-compare.com/headset/varjovr-3,"Release Date: January 1, 2021",2026-12-25
+varjo_vr3,lens_type,aspheric,secondary,https://vr-compare.com/headset/varjovr-3,Optics: Aspherical lenses,2026-12-25
+varjo_vr3,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/varjovr-3,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+varjo_vr3,res_w_px,2880,official,https://varjo.com/products/varjo-vr-3,"LCD, 2880 x 2720 px per eye",2026-12-25
+varjo_vr3,res_h_px,2720,official,https://varjo.com/products/varjo-vr-3,"LCD, 2880 x 2720 px per eye",2026-12-25
+varjo_vr3,fov_claimed_deg,115,official,https://varjo.com/products/varjo-vr-3,Horizontal 115°,2026-12-25
+varjo_vr3,fov_claimed_axis,horizontal,official,https://varjo.com/products/varjo-vr-3,Horizontal 115°,2026-12-25
+varjo_vr3,display_type,other,official,https://varjo.com/products/varjo-vr-3,"70 PPD uOLED, 1920 x 1920 px per eye",2026-12-25
+varjo_vr3,refresh_rates_supported_hz,90,official,https://varjo.com/products/varjo-vr-3,REFRESH RATE 90 Hz,2026-12-25
+varjo_vr3,ppd_peak_claimed,70,official,https://varjo.com/products/varjo-vr-3,at 70 PPD uOLED,2026-12-25
+varjo_vr3,ipd_mechanism,automatic_motorized,official,https://varjo.com/products/varjo-vr-3,Automatic interpupillary distance adjustment 59-71mm,2026-12-25
+varjo_vr3,ipd_range_mm,59-71,official,https://varjo.com/products/varjo-vr-3,Automatic interpupillary distance adjustment 59-71mm,2026-12-25
+varjo_vr3,weight_g_full_headworn,944,official,https://varjo.com/products/varjo-vr-3,558 g + headband 386g,2026-12-25
+varjo_vr3,source_url,https://varjo.com/products/varjo-vr-3,derived,,,2026-12-25
+varjo_vr3,spec_notes,"Pantalla biónica: periférica LCD 2880x2720 (registrada en res_*) + foco micro-OLED 1920x1920 (27°x27°). Varjo declara 558 g sin vincha, sin aclarar interfaz facial. Sin registro hmdq.",derived,,,2026-12-25
+varjo_xr3,manufacturer,Varjo,derived,,Nombre oficial,2026-12-25
+varjo_xr3,model_name,Varjo XR-3,derived,,Nombre comercial,2026-12-25
+varjo_xr3,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+varjo_xr3,release_year,2021,secondary,https://vr-compare.com/headset/varjoxr-3,"Release Date: January 1, 2021",2026-12-25
+varjo_xr3,lens_type,aspheric,secondary,https://vr-compare.com/headset/varjoxr-3,Optics: Aspherical lenses,2026-12-25
+varjo_xr3,res_w_px,2880,official,https://varjo.com/products/varjo-xr-3,"LCD, 2880 x 2720 px per eye",2026-12-25
+varjo_xr3,res_h_px,2720,official,https://varjo.com/products/varjo-xr-3,"LCD, 2880 x 2720 px per eye",2026-12-25
+varjo_xr3,fov_claimed_deg,115,official,https://varjo.com/products/varjo-xr-3,Horizontal 115°,2026-12-25
+varjo_xr3,fov_claimed_axis,horizontal,official,https://varjo.com/products/varjo-xr-3,Horizontal 115°,2026-12-25
+varjo_xr3,display_type,other,official,https://varjo.com/products/varjo-xr-3,"70 PPD uOLED, 1920 x 1920 px per eye",2026-12-25
+varjo_xr3,refresh_rates_supported_hz,90,official,https://varjo.com/products/varjo-xr-3,REFRESH RATE 90 Hz,2026-12-25
+varjo_xr3,ppd_peak_claimed,70,official,https://varjo.com/products/varjo-xr-3,at 70 PPD uOLED,2026-12-25
+varjo_xr3,ipd_mechanism,automatic_motorized,official,https://varjo.com/products/varjo-xr-3,Automatic interpupillary distance adjustment 59-71mm,2026-12-25
+varjo_xr3,ipd_range_mm,59-71,official,https://varjo.com/products/varjo-xr-3,Automatic interpupillary distance adjustment 59-71mm,2026-12-25
+varjo_xr3,weight_g_full_headworn,980,official,https://varjo.com/products/varjo-xr-3,594 g + headband 386g,2026-12-25
+varjo_xr3,passthrough_type,color_rgb,official,https://varjo.com/products/varjo-xr-3,dual 12-megapixel video pass-through at 90 Hz,2026-12-25
+varjo_xr3,source_url,https://varjo.com/products/varjo-xr-3,derived,,,2026-12-25
+varjo_xr3,spec_notes,"Pantalla biónica: periférica LCD 2880x2720 (registrada en res_*) + foco micro-OLED 1920x1920 (27°x27°). Varjo declara 594 g sin vincha, sin aclarar interfaz facial. Sin registro hmdq (hmdgdb tiene XR-1, no XR-3).",derived,,,2026-12-25
+varjo_aero,manufacturer,Varjo,derived,,Nombre oficial,2026-12-25
+varjo_aero,model_name,Varjo Aero,derived,,Nombre comercial,2026-12-25
+varjo_aero,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+varjo_aero,release_year,2022,secondary,https://vr-compare.com/headset/varjoaero,"Release Date: January 20, 2022",2026-12-25
+varjo_aero,passthrough_type,none,secondary,https://vr-compare.com/headset/varjoaero,Passthrough: Display,2026-12-25
+varjo_aero,res_w_px,2880,official,https://varjo.com/products/aero,2880 x 2720 px per eye,2026-12-25
+varjo_aero,res_h_px,2720,official,https://varjo.com/products/aero,2880 x 2720 px per eye,2026-12-25
+varjo_aero,fov_claimed_deg,115,official,https://varjo.com/products/aero,Horizontal: 115°,2026-12-25
+varjo_aero,fov_claimed_axis,horizontal,official,https://varjo.com/products/aero,Horizontal: 115°,2026-12-25
+varjo_aero,lens_type,aspheric,official,https://varjo.com/products/aero,variable resolution aspheric lenses with 35 PPD peak fidelity,2026-12-25
+varjo_aero,display_type,miniled_lcd,official,https://varjo.com/products/aero,Dual Mini LED LCD,2026-12-25
+varjo_aero,refresh_rates_supported_hz,90,official,https://varjo.com/products/aero,Refresh rate: 90 Hz,2026-12-25
+varjo_aero,ppd_peak_claimed,35,official,https://varjo.com/products/aero,35 PPD peak fidelity,2026-12-25
+varjo_aero,ipd_mechanism,automatic_motorized,official,https://varjo.com/products/aero,Automatic IPD adjustment with motor,2026-12-25
+varjo_aero,ipd_range_mm,57-73,official,https://varjo.com/products/aero,Supported IPD range: 57–73 mm,2026-12-25
+varjo_aero,weight_g_full_headworn,717,official,https://varjo.com/products/aero,487 g + headband 230 g,2026-12-25
+varjo_aero,fov_h_rendered_hmdq_deg,110.76,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VarjoAero_Native_R90.html,Varjo Aero (90Hz) · OpenVR · 2022-11-06,2026-12-25
+varjo_aero,fov_v_rendered_hmdq_deg,85.61,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VarjoAero_Native_R90.html,Varjo Aero (90Hz) · OpenVR · 2022-11-06,2026-12-25
+varjo_aero,stereo_overlap_deg,70.02,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VarjoAero_Native_R90.html,Varjo Aero (90Hz) · OpenVR · 2022-11-06,2026-12-25
+varjo_aero,source_url,https://varjo.com/products/aero,derived,,,2026-12-25
+varjo_aero,spec_notes,"FOV declarado: 115° H y 134° diagonal a 12 mm de eye relief. Varjo declara 487 g sin vincha, sin aclarar interfaz facial.",derived,,,2026-12-25
+varjo_xr4,manufacturer,Varjo,derived,,Nombre oficial,2026-12-25
+varjo_xr4,model_name,Varjo XR-4,derived,,Nombre comercial,2026-12-25
+varjo_xr4,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+varjo_xr4,release_year,2023,secondary,https://vr-compare.com/headset/varjoxr-4,"Release Date: November 27, 2023",2026-12-25
+varjo_xr4,lens_type,aspheric,secondary,https://vr-compare.com/headset/varjoxr-4,Optics: Aspheric lenses,2026-12-25
+varjo_xr4,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/varjoxr-4,Refresh Rate: 90 Hz Image,2026-12-25
+varjo_xr4,res_w_px,3840,official,https://varjo.com/products/xr-4,3840 x 3744 per eye,2026-12-25
+varjo_xr4,res_h_px,3744,official,https://varjo.com/products/xr-4,3840 x 3744 per eye,2026-12-25
+varjo_xr4,fov_claimed_deg,120,official,https://varjo.com/products/xr-4,120° × 105° FOV,2026-12-25
+varjo_xr4,fov_claimed_axis,horizontal,official,https://varjo.com/products/xr-4,120° × 105° FOV,2026-12-25
+varjo_xr4,display_type,miniled_lcd,official,https://varjo.com/products/xr-4,mini-LED displays,2026-12-25
+varjo_xr4,ppd_peak_claimed,51,official,https://varjo.com/products/xr-4,up to 51 pixels per degree,2026-12-25
+varjo_xr4,ipd_mechanism,automatic_motorized,official,https://varjo.com/products/xr-4,56–72mm Automatic IPD,2026-12-25
+varjo_xr4,ipd_range_mm,56-72,official,https://varjo.com/products/xr-4,56–72mm Automatic IPD,2026-12-25
+varjo_xr4,passthrough_type,color_rgb,official,https://varjo.com/products/xr-4,PASSTHROUGH DUAL 20 MEGAPIXEL CAMERAS,2026-12-25
+varjo_xr4,fov_h_rendered_hmdq_deg,114.28,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VarjoXR-4_Native_R90.html,Varjo XR-4 (90Hz) · OpenVR · 2025-04-11,2026-12-25
+varjo_xr4,fov_v_rendered_hmdq_deg,103.29,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VarjoXR-4_Native_R90.html,Varjo XR-4 (90Hz) · OpenVR · 2025-04-11,2026-12-25
+varjo_xr4,stereo_overlap_deg,90.38,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VarjoXR-4_Native_R90.html,Varjo XR-4 (90Hz) · OpenVR · 2025-04-11,2026-12-25
+varjo_xr4,source_url,https://varjo.com/products/xr-4,derived,,,2026-12-25
+varjo_xr4,spec_notes,Existen ediciones Focal y Secure. Peso NR: no publicado en la página consultada.,derived,,,2026-12-25
+pimax_5k_plus,manufacturer,Pimax,derived,,Nombre oficial,2026-12-25
+pimax_5k_plus,model_name,Pimax 5K Plus,derived,,Nombre comercial,2026-12-25
+pimax_5k_plus,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+pimax_5k_plus,release_year,2018,secondary,https://vr-compare.com/headset/pimax5kplus,"Release Date: November 30, 2018",2026-12-25
+pimax_5k_plus,lens_type,fresnel,secondary,https://vr-compare.com/headset/pimax5kplus,Optics: Fresnel lenses,2026-12-25
+pimax_5k_plus,ipd_range_mm,60-72,secondary,https://vr-compare.com/headset/pimax5kplus,IPD Range: 60-72 mm hardware adjustable,2026-12-25
+pimax_5k_plus,passthrough_type,none,secondary,https://vr-compare.com/headset/pimax5kplus,Passthrough: Display,2026-12-25
+pimax_5k_plus,res_w_px,2560,secondary,https://vr-compare.com/headset/pimax5kplus,Resolution: 2560x1440 per-eye,2026-12-25
+pimax_5k_plus,res_h_px,1440,secondary,https://vr-compare.com/headset/pimax5kplus,Resolution: 2560x1440 per-eye,2026-12-25
+pimax_5k_plus,display_type,other,secondary,https://vr-compare.com/headset/pimax5kplus,Display Type: 2 x CLPL binocular,2026-12-25
+pimax_5k_plus,fov_h_rendered_hmdq_deg,140.29,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax5KPlus_Normal_Native_R90.html,"Pimax 5K Plus (Normal FOV, 90Hz) · OpenVR · 2021-02-01",2026-12-25
+pimax_5k_plus,fov_v_rendered_hmdq_deg,102.70,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax5KPlus_Normal_Native_R90.html,"Pimax 5K Plus (Normal FOV, 90Hz) · OpenVR · 2021-02-01",2026-12-25
+pimax_5k_plus,stereo_overlap_deg,86.79,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax5KPlus_Normal_Native_R90.html,"Pimax 5K Plus (Normal FOV, 90Hz) · OpenVR · 2021-02-01",2026-12-25
+pimax_5k_plus,source_url,NR,derived,,,2026-12-25
+pimax_5k_plus,spec_notes,"hmdq depende del modo de FOV elegido: Tiny 100.29° / Small 120.29° / Normal 140.29° (registrado) / Large 160.29°, a 90 Hz nativo. VRcompare lista 200° diagonal como publicidad. display_type ""other"": CLPL (LCD de baja persistencia).",derived,,,2026-12-25
+pimax_crystal,manufacturer,Pimax,derived,,Nombre oficial,2026-12-25
+pimax_crystal,model_name,Pimax Crystal,derived,,Nombre comercial,2026-12-25
+pimax_crystal,architecture,hybrid_standalone_pcvr,derived,,VRcompare/Pimax: PC VR con modo standalone,2026-12-25
+pimax_crystal,release_year,2023,secondary,https://vr-compare.com/headset/pimaxpimaxcrystal,"Release Date: May 24, 2023",2026-12-25
+pimax_crystal,lens_type,aspheric,secondary,https://vr-compare.com/headset/pimaxpimaxcrystal,Optics: Aspheric lenses Glass lenses,2026-12-25
+pimax_crystal,ipd_range_mm,58-72,secondary,https://vr-compare.com/headset/pimaxpimaxcrystal,IPD Range: 58-72 mm hardware adjustable (automatic),2026-12-25
+pimax_crystal,res_w_px,2880,official,https://store.pimax.com/products/pimax-crystal,2880 x 2880 pixels per eye,2026-12-25
+pimax_crystal,res_h_px,2880,official,https://store.pimax.com/products/pimax-crystal,2880 x 2880 pixels per eye,2026-12-25
+pimax_crystal,display_type,miniled_lcd,official,https://store.pimax.com/products/pimax-crystal,Local dimming enhances dark areas,2026-12-25
+pimax_crystal,refresh_rates_supported_hz,72|90|120,official,https://store.pimax.com/products/pimax-crystal,72Hz/90Hz/120Hz refresh rate modes,2026-12-25
+pimax_crystal,ppd_peak_claimed,35,official,https://store.pimax.com/products/pimax-crystal,35 PPD for unrivaled visual clarity,2026-12-25
+pimax_crystal,ipd_mechanism,automatic_motorized,official,https://store.pimax.com/products/pimax-crystal,Tobii eye tracking enables auto-IPD,2026-12-25
+pimax_crystal,fov_h_rendered_hmdq_deg,103.31,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PimaxCrystal_Native_R120.html,Pimax Crystal (120Hz) · OpenVR · 2023-06-24,2026-12-25
+pimax_crystal,fov_v_rendered_hmdq_deg,103.75,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PimaxCrystal_Native_R120.html,Pimax Crystal (120Hz) · OpenVR · 2023-06-24,2026-12-25
+pimax_crystal,stereo_overlap_deg,83.31,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PimaxCrystal_Native_R120.html,Pimax Crystal (120Hz) · OpenVR · 2023-06-24,2026-12-25
+pimax_crystal,source_url,https://store.pimax.com/products/pimax-crystal,derived,,,2026-12-25
+pimax_crystal,spec_notes,Lentes intercambiables (35 PPD y FOV ampliado): hmdgdb no indica cuál se midió. Peso NR: solo hay estimación. Tipo de passthrough sin verificar (NR).,derived,,,2026-12-25
+pico_neo_3,manufacturer,Pico,derived,,Nombre oficial,2026-12-25
+pico_neo_3,model_name,Pico Neo3 Pro,derived,,Nombre comercial,2026-12-25
+pico_neo_3,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+pico_neo_3,release_year,2021,secondary,https://vr-compare.com/headset/piconeo3pro,"Release Date: May 10, 2021",2026-12-25
+pico_neo_3,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/piconeo3pro,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+pico_neo_3,res_w_px,1832,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,Resolution：3664 x 1920,2026-12-25
+pico_neo_3,res_h_px,1920,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,Resolution：3664 x 1920,2026-12-25
+pico_neo_3,fov_claimed_deg,98,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,FOV：98,2026-12-25
+pico_neo_3,fov_claimed_axis,unspecified,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,FOV：98,2026-12-25
+pico_neo_3,lens_type,fresnel,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,Lens：Fresnel,2026-12-25
+pico_neo_3,display_type,lcd,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,5.5 inch x 1 SFR TFT,2026-12-25
+pico_neo_3,refresh_rates_supported_hz,72|90,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,Refresh rate：72/90Hz,2026-12-25
+pico_neo_3,ipd_mechanism,stepped_mechanical,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,PICO Neo3 Pro: Physical adjustment: 58/63.5/69mm,2026-12-25
+pico_neo_3,ipd_range_mm,58-69,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,PICO Neo3 Pro: Physical adjustment: 58/63.5/69mm,2026-12-25
+pico_neo_3,weight_g_full_headworn,673,official,https://www.picoxr.com/global/products/neo3-pro-eye/specs,"395g (without straps),total weight: 673g",2026-12-25
+pico_neo_3,fov_h_rendered_hmdq_deg,93.87,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PicoNeo3_Native_R72.html,Pico Neo 3 (72Hz) · OpenVR · 2022-12-02,2026-12-25
+pico_neo_3,fov_v_rendered_hmdq_deg,93.87,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PicoNeo3_Native_R72.html,Pico Neo 3 (72Hz) · OpenVR · 2022-12-02,2026-12-25
+pico_neo_3,stereo_overlap_deg,93.87,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PicoNeo3_Native_R72.html,Pico Neo 3 (72Hz) · OpenVR · 2022-12-02,2026-12-25
+pico_neo_3,source_url,https://www.picoxr.com/global/products/neo3-pro-eye/specs,derived,,,2026-12-25
+pico_neo_3,spec_notes,"La variante Pro Eye no tiene ajuste físico de IPD (autoadaptación 55-71 mm): si un paper usa Pro Eye, revisar rep_ipd_handling. Pico declara 395 g sin correas, sin aclarar interfaz facial. hmdgdb no distingue variante.",derived,,,2026-12-25
+pico_4,manufacturer,Pico,derived,,Nombre oficial,2026-12-25
+pico_4,model_name,Pico 4,derived,,Nombre comercial,2026-12-25
+pico_4,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+pico_4,release_year,2022,secondary,https://vr-compare.com/headset/pico4,"Release Date: October 18, 2022",2026-12-25
+pico_4,display_type,lcd,secondary,https://vr-compare.com/headset/pico4,Display Type: 2 x LCD binocular,2026-12-25
+pico_4,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/pico4,IPD Range: 62-72 mm hardware adjustable (manual),2026-12-25
+pico_4,weight_g_full_headworn,586,secondary,https://vr-compare.com/headset/pico4,Weight: 295 g without headstrap 586 g with headstrap,2026-12-25
+pico_4,res_w_px,2160,official,https://www.picoxr.com/global/products/pico4/specs,2160 × 2160 per eye,2026-12-25
+pico_4,res_h_px,2160,official,https://www.picoxr.com/global/products/pico4/specs,2160 × 2160 per eye,2026-12-25
+pico_4,fov_claimed_deg,105,official,https://www.picoxr.com/global/products/pico4/specs,105° FOV,2026-12-25
+pico_4,fov_claimed_axis,unspecified,official,https://www.picoxr.com/global/products/pico4/specs,105° FOV,2026-12-25
+pico_4,lens_type,pancake,official,https://www.picoxr.com/global/products/pico4/specs,Pancake lenses,2026-12-25
+pico_4,refresh_rates_supported_hz,72|90,official,https://www.picoxr.com/global/products/pico4/specs,Refresh rate: 72Hz/90Hz,2026-12-25
+pico_4,ipd_range_mm,62-72,official,https://www.picoxr.com/global/products/pico4/specs,62–72mm seamless interpupillary distance (IPD) adjustment,2026-12-25
+pico_4,passthrough_type,color_rgb,secondary,https://vr-compare.com/headset/pico4,Passthrough: 16MP RGB camera Display,2026-12-25
+pico_4,fov_h_rendered_hmdq_deg,104.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PICO4_Native_R90.html,PICO 4 (90Hz) · OpenVR · 2022-10-03,2026-12-25
+pico_4,fov_v_rendered_hmdq_deg,104.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PICO4_Native_R90.html,PICO 4 (90Hz) · OpenVR · 2022-10-03,2026-12-25
+pico_4,stereo_overlap_deg,104.00,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/PICO4_Native_R90.html,PICO 4 (90Hz) · OpenVR · 2022-10-03,2026-12-25
+pico_4,source_url,https://www.picoxr.com/global/products/pico4/specs,derived,,,2026-12-25
+pico_4,spec_notes,"20.6 PPD declarado: Pico lo define como promedio en la ficha del 4 Ultra (mismo panel), por eso ppd_peak NR. Peso sin correa solo en fuente secundaria (295 g): NR.",derived,,,2026-12-25
+pico_4_enterprise,manufacturer,Pico,derived,,Nombre oficial,2026-12-25
+pico_4_enterprise,model_name,Pico 4 Enterprise (4E),derived,,Nombre comercial,2026-12-25
+pico_4_enterprise,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+pico_4_enterprise,release_year,2022,secondary,https://vr-compare.com/headset/pico4enterprise,"Release Date: December 30, 2022",2026-12-25
+pico_4_enterprise,display_type,lcd,secondary,https://vr-compare.com/headset/pico4enterprise,Display Type: 2 x LCD binocular,2026-12-25
+pico_4_enterprise,res_w_px,2160,official,https://www.picoxr.com/global/products/pico4e/specs,2160 × 2160 per eye,2026-12-25
+pico_4_enterprise,res_h_px,2160,official,https://www.picoxr.com/global/products/pico4e/specs,2160 × 2160 per eye,2026-12-25
+pico_4_enterprise,fov_claimed_deg,105,official,https://www.picoxr.com/global/products/pico4e/specs,FOV: 105°,2026-12-25
+pico_4_enterprise,fov_claimed_axis,unspecified,official,https://www.picoxr.com/global/products/pico4e/specs,FOV: 105°,2026-12-25
+pico_4_enterprise,lens_type,pancake,official,https://www.picoxr.com/global/products/pico4e/specs,"Lenses: Pancake, PMMA",2026-12-25
+pico_4_enterprise,refresh_rates_supported_hz,72|90,official,https://www.picoxr.com/global/products/pico4e/specs,Refresh rate: 72Hz/90Hz,2026-12-25
+pico_4_enterprise,ipd_mechanism,automatic_motorized,official,https://www.picoxr.com/global/products/pico4e/specs,"Software and auto interpupillary distance adjustment, 62mm–72mm",2026-12-25
+pico_4_enterprise,ipd_range_mm,62-72,official,https://www.picoxr.com/global/products/pico4e/specs,"Software and auto interpupillary distance adjustment, 62mm–72mm",2026-12-25
+pico_4_enterprise,passthrough_type,color_rgb,official,https://www.picoxr.com/global/products/pico4e/specs,RGB Camera (×1),2026-12-25
+pico_4_enterprise,weight_g_full_headworn,591,official,https://www.picoxr.com/global/products/pico4e/specs,Product weight: 591g (300g without straps),2026-12-25
+pico_4_enterprise,source_url,https://www.picoxr.com/global/products/pico4e/specs,derived,,,2026-12-25
+pico_4_enterprise,spec_notes,"Pico declara 300 g sin correas, sin aclarar interfaz facial. Sin registro hmdq propio.",derived,,,2026-12-25
+pico_4_ultra,manufacturer,Pico,derived,,Nombre oficial,2026-12-25
+pico_4_ultra,model_name,Pico 4 Ultra,derived,,Nombre comercial,2026-12-25
+pico_4_ultra,architecture,hybrid_standalone_pcvr,derived,,Acepta PC VR (Link/streaming) además de ejecución nativa,2026-12-25
+pico_4_ultra,release_year,2024,secondary,https://vr-compare.com/headset/pico4ultra,"Release Date: August 20, 2024",2026-12-25
+pico_4_ultra,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/pico4ultra,IPD Range: 58-72 mm hardware adjustable (manual),2026-12-25
+pico_4_ultra,res_w_px,2160,official,https://www.picoxr.com/global/products/pico4-ultra/specs,2160 × 2160 (× 2),2026-12-25
+pico_4_ultra,res_h_px,2160,official,https://www.picoxr.com/global/products/pico4-ultra/specs,2160 × 2160 (× 2),2026-12-25
+pico_4_ultra,fov_claimed_deg,105,official,https://www.picoxr.com/global/products/pico4-ultra/specs,105° FoV,2026-12-25
+pico_4_ultra,fov_claimed_axis,unspecified,official,https://www.picoxr.com/global/products/pico4-ultra/specs,105° FoV,2026-12-25
+pico_4_ultra,lens_type,pancake,official,https://www.picoxr.com/global/products/pico4-ultra/specs,Pancake lenses,2026-12-25
+pico_4_ultra,refresh_rates_supported_hz,90,official,https://www.picoxr.com/global/products/pico4-ultra/specs,Refresh rate: 90 Hz,2026-12-25
+pico_4_ultra,ppd_peak_claimed,22.5,official,https://www.picoxr.com/global/products/pico4-ultra/specs,22.5 central area PPD,2026-12-25
+pico_4_ultra,ipd_range_mm,58-72,official,https://www.picoxr.com/global/products/pico4-ultra/specs,58 mm–72 mm seamless pupil distance adjustment,2026-12-25
+pico_4_ultra,passthrough_type,color_rgb,official,https://www.picoxr.com/global/products/pico4-ultra/specs,32 MP color seethrough camera ×2,2026-12-25
+pico_4_ultra,weight_g_full_headworn,580,official,https://www.picoxr.com/global/products/pico4-ultra,PICO 4 Ultra weighs 304g at the front (including the foam pad) and 276g in the back,2026-12-25
+pico_4_ultra,source_url,https://www.picoxr.com/global/products/pico4-ultra/specs,derived,,,2026-12-25
+pico_4_ultra,spec_notes,"Los 304 g frontales INCLUYEN la espuma facial, no cumplen la definición de visor_only: NR. Render oficial 1920x1920 por ojo. Pico menciona 72 Hz en modo MR pero la ficha declara 90 Hz: revisar is_refresh_configurable. display_type NR: VRcompare lo marca como estimado. Sin registro hmdq propio.",derived,,,2026-12-25
+microsoft_hololens,manufacturer,Microsoft,derived,,Nombre oficial,2026-12-25
+microsoft_hololens,model_name,HoloLens (1st gen),derived,,Nombre comercial,2026-12-25
+microsoft_hololens,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+microsoft_hololens,release_year,2016,secondary,https://vr-compare.com/headset/microsofthololens,"Release Date: March 30, 2016",2026-12-25
+microsoft_hololens,display_type,other,secondary,https://vr-compare.com/headset/microsofthololens,Display Type: 2 x LCoS binocular,2026-12-25
+microsoft_hololens,refresh_rates_supported_hz,60,secondary,https://vr-compare.com/headset/microsofthololens,Refresh Rate: 60 Hz Image,2026-12-25
+microsoft_hololens,res_w_px,1268,secondary,https://vr-compare.com/headset/microsofthololens,Resolution: 1268x720 per-eye,2026-12-25
+microsoft_hololens,res_h_px,720,secondary,https://vr-compare.com/headset/microsofthololens,Resolution: 1268x720 per-eye,2026-12-25
+microsoft_hololens,lens_type,waveguide,official,https://learn.microsoft.com/en-us/previous-versions/mixed-reality/hololens-1/hololens1-hardware,See-through holographic lenses (waveguides),2026-12-25
+microsoft_hololens,passthrough_type,optical_see_through,official,https://learn.microsoft.com/en-us/previous-versions/mixed-reality/hololens-1/hololens1-hardware,See-through holographic lenses (waveguides),2026-12-25
+microsoft_hololens,ipd_mechanism,software_only,official,https://learn.microsoft.com/en-us/hololens/hololens-calibration,adjusts hologram display according to your interpupillary distance (IPD),2026-12-25
+microsoft_hololens,weight_g_full_headworn,579,official,https://learn.microsoft.com/en-us/previous-versions/mixed-reality/hololens-1/hololens1-hardware,Weight 579 grams,2026-12-25
+microsoft_hololens,source_url,https://learn.microsoft.com/en-us/previous-versions/mixed-reality/hololens-1/hololens1-hardware,derived,,,2026-12-25
+microsoft_hololens,spec_notes,"LCoS. Microsoft declara 2 motores de luz HD 16:9 (2.3M puntos), no resolución por ojo.",derived,,,2026-12-25
+microsoft_hololens_2,manufacturer,Microsoft,derived,,Nombre oficial,2026-12-25
+microsoft_hololens_2,model_name,HoloLens 2,derived,,Nombre comercial,2026-12-25
+microsoft_hololens_2,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+microsoft_hololens_2,release_year,2019,secondary,https://vr-compare.com/headset/microsofthololens2,"Release Date: November 7, 2019",2026-12-25
+microsoft_hololens_2,display_type,other,secondary,https://vr-compare.com/headset/microsofthololens2,Display Type: 2 x LBS binocular,2026-12-25
+microsoft_hololens_2,refresh_rates_supported_hz,60,secondary,https://vr-compare.com/headset/microsofthololens2,Refresh Rate: 60 Hz Image,2026-12-25
+microsoft_hololens_2,lens_type,waveguide,official,https://learn.microsoft.com/en-us/hololens/hololens2-hardware,See-through holographic lenses (waveguides),2026-12-25
+microsoft_hololens_2,passthrough_type,optical_see_through,official,https://learn.microsoft.com/en-us/hololens/hololens2-hardware,See-through holographic lenses (waveguides),2026-12-25
+microsoft_hololens_2,ipd_mechanism,software_only,official,https://learn.microsoft.com/en-us/hololens/hololens-calibration,"Setting the IPD is not applicable for Hololens 2, since eye positions are computed by the system",2026-12-25
+microsoft_hololens_2,weight_g_full_headworn,566,official,https://learn.microsoft.com/en-us/hololens/hololens2-hardware,Weight 566 grams,2026-12-25
+microsoft_hololens_2,source_url,https://learn.microsoft.com/en-us/hololens/hololens2-hardware,derived,,,2026-12-25
+microsoft_hololens_2,spec_notes,"LBS (láser). Resolución NR por conflicto: Microsoft declara ""2k 3:2 light engines""; secundarias dan 1440x936 y 2560x1440. FOV declarado NR: no figura en la ficha oficial consultada.",derived,,,2026-12-25
+magic_leap_1,manufacturer,Magic Leap,derived,,Nombre oficial,2026-12-25
+magic_leap_1,model_name,Magic Leap 1 (One),derived,,Nombre comercial,2026-12-25
+magic_leap_1,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+magic_leap_1,lens_type,waveguide,secondary,https://vr-compare.com/headset/magicleap1,Optics: Waveguides,2026-12-25
+magic_leap_1,weight_g_full_headworn,316,secondary,https://vr-compare.com/headset/magicleap1,Weight: 316 g with headstrap Excludes computing unit,2026-12-25
+magic_leap_1,passthrough_type,optical_see_through,secondary,https://vr-compare.com/headset/magicleap1,"Passthrough: Native pasthrough, 1080p camera @ 30fps Display",2026-12-25
+magic_leap_1,res_w_px,1280,secondary,https://vr-compare.com/headset/magicleap1,Resolution: 1280x960 per-eye,2026-12-25
+magic_leap_1,res_h_px,960,secondary,https://vr-compare.com/headset/magicleap1,Resolution: 1280x960 per-eye,2026-12-25
+magic_leap_1,release_year,2018,secondary,https://en.wikipedia.org/wiki/Magic_Leap,"On August 8, 2018, the Magic Leap One was made available",2026-12-25
+magic_leap_1,weight_g_external_pack,NR,derived,,Tiene módulo externo cableado; peso sin verificar,2026-12-25
+magic_leap_1,source_url,NR,derived,,,2026-12-25
+magic_leap_1,spec_notes,"Peso sin la unidad de cómputo (Lightpack), cuyo peso no se verificó. Frecuencia NR: 122 Hz en VRcompare no es plausible sin segunda fuente. Rango de IPD NR.",derived,,,2026-12-25
+magic_leap_2,manufacturer,Magic Leap,derived,,Nombre oficial,2026-12-25
+magic_leap_2,model_name,Magic Leap 2,derived,,Nombre comercial,2026-12-25
+magic_leap_2,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+magic_leap_2,lens_type,waveguide,secondary,https://vr-compare.com/headset/magicleap2,Optics: Waveguides,2026-12-25
+magic_leap_2,display_type,other,secondary,https://vr-compare.com/headset/magicleap2,Display Type: 2 x LCoS binocular,2026-12-25
+magic_leap_2,weight_g_full_headworn,260,secondary,https://vr-compare.com/headset/magicleap2,Weight: 260 g with headstrap Excludes compute unit,2026-12-25
+magic_leap_2,passthrough_type,optical_see_through,secondary,https://vr-compare.com/headset/magicleap2,"Passthrough: Native passthrough, 12.6MP 60fps RGB camera Display",2026-12-25
+magic_leap_2,res_w_px,1440,official,https://developer-docs.magicleap.cloud/docs/device/hardware/hardware-specs/,1440 x 1760 per eye,2026-12-25
+magic_leap_2,res_h_px,1760,official,https://developer-docs.magicleap.cloud/docs/device/hardware/hardware-specs/,1440 x 1760 per eye,2026-12-25
+magic_leap_2,fov_claimed_deg,45,official,https://developer-docs.magicleap.cloud/docs/device/hardware/hardware-specs/,45H x 55V (70D),2026-12-25
+magic_leap_2,fov_claimed_axis,horizontal,official,https://developer-docs.magicleap.cloud/docs/device/hardware/hardware-specs/,45H x 55V (70D),2026-12-25
+magic_leap_2,release_year,2022,secondary,https://en.wikipedia.org/wiki/Magic_Leap,"On September 30, 2022, Magic Leap officially released its latest AR Headset, the Magic Leap 2",2026-12-25
+magic_leap_2,weight_g_external_pack,NR,derived,,Tiene módulo externo cableado; peso sin verificar,2026-12-25
+magic_leap_2,source_url,https://developer-docs.magicleap.cloud/docs/device/hardware/hardware-specs/,derived,,,2026-12-25
+magic_leap_2,spec_notes,"LCoS. FOV declarado 45° H / 55° V / 70° D. Peso sin Compute Pack, cuyo peso no se verificó. Frecuencia e IPD NR: el sitio de soporte oficial bloquea el acceso automatizado.",derived,,,2026-12-25
+apple_vision_pro,manufacturer,Apple,derived,,Nombre oficial,2026-12-25
+apple_vision_pro,model_name,Apple Vision Pro (M2),derived,,Nombre comercial,2026-12-25
+apple_vision_pro,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+apple_vision_pro,lens_type,pancake,secondary,https://vr-compare.com/headset/applevisionpro,Optics: Pancake lenses,2026-12-25
+apple_vision_pro,release_year,2024,official,https://support.apple.com/en-us/117810,Year introduced: 2024,2026-12-25
+apple_vision_pro,display_type,micro_oled,official,https://support.apple.com/en-us/117810,Micro‑OLED,2026-12-25
+apple_vision_pro,refresh_rates_supported_hz,90|96|100,official,https://support.apple.com/en-us/117810,"Supported refresh rates: 90Hz, 96Hz, 100Hz",2026-12-25
+apple_vision_pro,ipd_mechanism,automatic_motorized,secondary,https://vr-compare.com/headset/applevisionpro,IPD Range: 51-75 mm hardware adjustable (automatic),2026-12-25
+apple_vision_pro,ipd_range_mm,51-75,official,https://support.apple.com/en-us/117810,Interpupillary Distance (IPD) 51–75 mm,2026-12-25
+apple_vision_pro,weight_g_external_pack,353,official,https://support.apple.com/en-us/117810,Separate battery weighs 353 g,2026-12-25
+apple_vision_pro,passthrough_type,color_rgb,official,https://support.apple.com/en-us/117810,Two high‑resolution main cameras,2026-12-25
+apple_vision_pro,source_url,https://support.apple.com/en-us/117810,derived,,,2026-12-25
+apple_vision_pro,spec_notes,Apple no publica resolución por ojo (23 Mpx totales) ni FOV: NR. Peso 600-650 g según Light Seal y vincha: NR por ser rango. Sin confirmar que el usuario pueda elegir frecuencia: revisar is_refresh_configurable. Una versión posterior (M5) difiere.,derived,,,2026-12-25
+samsung_odyssey_plus,manufacturer,Samsung,derived,,Nombre oficial,2026-12-25
+samsung_odyssey_plus,model_name,Samsung HMD Odyssey+,derived,,Nombre comercial,2026-12-25
+samsung_odyssey_plus,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+samsung_odyssey_plus,release_year,2018,secondary,https://vr-compare.com/headset/samsungodyssey+,"Release Date: October 22, 2018",2026-12-25
+samsung_odyssey_plus,display_type,oled,secondary,https://vr-compare.com/headset/samsungodyssey+,Display Type: 2 x AMOLED binocular,2026-12-25
+samsung_odyssey_plus,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/samsungodyssey+,IPD Range: 60-72 mm hardware adjustable,2026-12-25
+samsung_odyssey_plus,ipd_range_mm,60-72,secondary,https://vr-compare.com/headset/samsungodyssey+,IPD Range: 60-72 mm hardware adjustable,2026-12-25
+samsung_odyssey_plus,weight_g_full_headworn,590,secondary,https://vr-compare.com/headset/samsungodyssey+,Weight: 590 g with headstrap,2026-12-25
+samsung_odyssey_plus,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/samsungodyssey+,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+samsung_odyssey_plus,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/samsungodyssey+,Refresh Rate: 90 Hz Image,2026-12-25
+samsung_odyssey_plus,res_w_px,1440,secondary,https://vr-compare.com/headset/samsungodyssey+,Resolution: 1440x1600 per-eye,2026-12-25
+samsung_odyssey_plus,res_h_px,1600,secondary,https://vr-compare.com/headset/samsungodyssey+,Resolution: 1440x1600 per-eye,2026-12-25
+samsung_odyssey_plus,fov_claimed_deg,110,secondary,https://en.wikipedia.org/wiki/Windows_Mixed_Reality,"October 22, 2018 Anti-SDE AMOLED Display 1440x1600 110°",2026-12-25
+samsung_odyssey_plus,fov_claimed_axis,unspecified,secondary,https://en.wikipedia.org/wiki/Windows_Mixed_Reality,"October 22, 2018 Anti-SDE AMOLED Display 1440x1600 110°",2026-12-25
+samsung_odyssey_plus,fov_h_rendered_hmdq_deg,106.12,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Odyssey+_Native_R90.html,Samsung Odyssey+ (90Hz) · OpenVR · 2026-02-20,2026-12-25
+samsung_odyssey_plus,fov_v_rendered_hmdq_deg,109.72,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Odyssey+_Native_R90.html,Samsung Odyssey+ (90Hz) · OpenVR · 2026-02-20,2026-12-25
+samsung_odyssey_plus,stereo_overlap_deg,86.74,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Odyssey+_Native_R90.html,Samsung Odyssey+ (90Hz) · OpenVR · 2026-02-20,2026-12-25
+samsung_odyssey_plus,source_url,NR,derived,,,2026-12-25
+samsung_odyssey_plus,spec_notes,"Sin ficha oficial vigente. Mecanismo de IPD: ""hardware adjustable"" en VRcompare. FOV declarado tomado de fuente secundaria.",derived,,,2026-12-25
+lenovo_explorer,manufacturer,Lenovo,derived,,Nombre oficial,2026-12-25
+lenovo_explorer,model_name,Lenovo Explorer,derived,,Nombre comercial,2026-12-25
+lenovo_explorer,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
+lenovo_explorer,release_year,2017,secondary,https://vr-compare.com/headset/lenovoexplorer,"Release Date: October 3, 2017",2026-12-25
+lenovo_explorer,display_type,lcd,secondary,https://vr-compare.com/headset/lenovoexplorer,Display Type: Single LCD binocular,2026-12-25
+lenovo_explorer,ipd_mechanism,software_only,secondary,https://vr-compare.com/headset/lenovoexplorer,IPD Range: 60-63 mm software adjustable (manual),2026-12-25
+lenovo_explorer,weight_g_full_headworn,399,secondary,https://vr-compare.com/headset/lenovoexplorer,Weight: 399 g with headstrap,2026-12-25
+lenovo_explorer,passthrough_type,grayscale,secondary,https://vr-compare.com/headset/lenovoexplorer,Passthrough: Passthrough via tracking cameras Display,2026-12-25
+lenovo_explorer,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/lenovoexplorer,Refresh Rate: 90 Hz Image,2026-12-25
+lenovo_explorer,res_w_px,1440,secondary,https://vr-compare.com/headset/lenovoexplorer,Resolution: 1440x1440 per-eye,2026-12-25
+lenovo_explorer,res_h_px,1440,secondary,https://vr-compare.com/headset/lenovoexplorer,Resolution: 1440x1440 per-eye,2026-12-25
+lenovo_explorer,fov_claimed_deg,110,secondary,https://en.wikipedia.org/wiki/Windows_Mixed_Reality,"October 17, 2017 LCD 1440x1440 110°",2026-12-25
+lenovo_explorer,fov_claimed_axis,unspecified,secondary,https://en.wikipedia.org/wiki/Windows_Mixed_Reality,"October 17, 2017 LCD 1440x1440 110°",2026-12-25
+lenovo_explorer,fov_h_rendered_hmdq_deg,101.73,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Explorer_Native_R90.html,Lenovo Explorer (90Hz) · OpenVR · 2023-06-05,2026-12-25
+lenovo_explorer,fov_v_rendered_hmdq_deg,101.20,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Explorer_Native_R90.html,Lenovo Explorer (90Hz) · OpenVR · 2023-06-05,2026-12-25
+lenovo_explorer,stereo_overlap_deg,100.64,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Explorer_Native_R90.html,Lenovo Explorer (90Hz) · OpenVR · 2023-06-05,2026-12-25
+lenovo_explorer,source_url,NR,derived,,,2026-12-25
+lenovo_explorer,spec_notes,Sin ficha oficial vigente. IPD solo por software: rango físico NR. FOV declarado tomado de fuente secundaria.,derived,,,2026-12-25
+samsung_galaxy_xr,manufacturer,Samsung,derived,,Nombre oficial,2026-12-25
+samsung_galaxy_xr,model_name,Samsung Galaxy XR,derived,,Nombre comercial,2026-12-25
+samsung_galaxy_xr,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-25
+samsung_galaxy_xr,release_year,2025,secondary,https://vr-compare.com/headset/samsunggalaxyxr,"Release Date: November 4, 2025",2026-12-25
+samsung_galaxy_xr,lens_type,pancake,secondary,https://vr-compare.com/headset/samsunggalaxyxr,Optics: Pancake lenses,2026-12-25
+samsung_galaxy_xr,refresh_rates_supported_hz,60|72|90,secondary,https://vr-compare.com/headset/samsunggalaxyxr,Refresh Rate: 90 Hz 60 Hz and 72 Hz modes Image,2026-12-25
+samsung_galaxy_xr,res_w_px,3552,secondary,https://vr-compare.com/headset/samsunggalaxyxr,Resolution: 3552x3840 per-eye,2026-12-25
+samsung_galaxy_xr,res_h_px,3840,secondary,https://vr-compare.com/headset/samsunggalaxyxr,Resolution: 3552x3840 per-eye,2026-12-25
+samsung_galaxy_xr,fov_claimed_deg,109,official,https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/,109°(H) and 100°(V) Fields of View,2026-12-25
+samsung_galaxy_xr,fov_claimed_axis,horizontal,official,https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/,109°(H) and 100°(V) Fields of View,2026-12-25
+samsung_galaxy_xr,display_type,micro_oled,official,https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/,4K Micro-OLED display,2026-12-25
+samsung_galaxy_xr,weight_g_full_headworn,545,official,https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/,Galaxy XR weighs 545 g,2026-12-25
+samsung_galaxy_xr,passthrough_type,color_rgb,secondary,https://vr-compare.com/headset/samsunggalaxyxr,Passthrough: Dual 6.5MP passthrough cameras Display,2026-12-25
+samsung_galaxy_xr,fov_h_rendered_hmdq_deg,108.98,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/GalaxyXR_Native_R72.html,Samsung Galaxy XR (72Hz) · OpenVR · 2025-11-19,2026-12-25
+samsung_galaxy_xr,fov_v_rendered_hmdq_deg,105.14,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/GalaxyXR_Native_R72.html,Samsung Galaxy XR (72Hz) · OpenVR · 2025-11-19,2026-12-25
+samsung_galaxy_xr,stereo_overlap_deg,79.75,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/GalaxyXR_Native_R72.html,Samsung Galaxy XR (72Hz) · OpenVR · 2025-11-19,2026-12-25
+samsung_galaxy_xr,weight_g_external_pack,NR,derived,,Tiene módulo externo cableado; peso sin verificar,2026-12-25
+samsung_galaxy_xr,source_url,https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/,derived,,,2026-12-25
+samsung_galaxy_xr,spec_notes,"Lleva batería externa cableada: peso no verificado (NR, no es 0). IPD NR: solo hay estimación. hmdq obtenido por OpenVR en PC (vía streaming).",derived,,,2026-12-25
