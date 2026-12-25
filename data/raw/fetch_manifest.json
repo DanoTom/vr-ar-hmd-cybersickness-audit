@@ -1,0 +1,233 @@
+{
+  "generated_at_utc": "2026-12-25T21:15:48.022425+00:00",
+  "protocol_version": "1.0",
+  "user_agent": "vr-ar-hmd-cybersickness-audit/1.0 (+https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit; mailto:danotommasi@gmail.com)",
+  "sample_seed": 42,
+  "sources": [
+    {
+      "source": "openalex",
+      "endpoint": "https://api.openalex.org/works",
+      "filter": "from_publication_date:2020-01-01,to_publication_date:2026-12-31,language:en,is_paratext:false,is_retracted:false,type:article|conference-paper|preprint,title_and_abstract.search:((\"cybersickness\" OR \"cyber sickness\" OR \"cyber-sickness\" OR \"VR sickness\" OR \"virtual reality sickness\" OR \"AR sickness\" OR \"MR sickness\" OR \"XR sickness\" OR \"simulator sickness\" OR \"visually induced motion sickness\" OR \"VIMS\" OR (\"motion sickness\" AND (\"virtual reality\" OR \"mixed reality\" OR \"augmented reality\" OR \"passthrough\" OR \"head-mounted\"))) AND (\"head-mounted display\" OR \"head mounted display\" OR \"HMD\" OR \"HMDs\" OR \"VR headset\" OR \"AR headset\" OR \"MR headset\" OR \"XR headset\" OR \"virtual reality\" OR \"mixed reality\" OR \"passthrough\" OR \"smart glasses\"))",
+      "pagination_mode": "page",
+      "taxonomy_note": "Mapped Crossref 'proceedings-article' to canonical OpenAlex type 'conference-paper' (HTTP 400 otherwise).",
+      "reported_count": 2974,
+      "fetched_count": 2974,
+      "pages": 15,
+      "ratelimit_remaining_usd": "0.074",
+      "raw_file": "data/raw/openalex_raw.jsonl"
+    },
+    {
+      "source": "europe_pmc",
+      "endpoint": "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+      "query": "TITLE_ABS:((\"cybersickness\" OR \"cyber sickness\" OR \"cyber-sickness\" OR \"VR sickness\" OR \"virtual reality sickness\" OR \"AR sickness\" OR \"MR sickness\" OR \"XR sickness\" OR \"simulator sickness\" OR \"visually induced motion sickness\" OR \"VIMS\" OR (\"motion sickness\" AND (\"virtual reality\" OR \"mixed reality\" OR \"augmented reality\" OR \"passthrough\" OR \"head-mounted\")))) AND TITLE_ABS:((\"head-mounted display\" OR \"head mounted display\" OR \"HMD\" OR \"HMDs\" OR \"VR headset\" OR \"AR headset\" OR \"MR headset\" OR \"XR headset\" OR \"virtual reality\" OR \"mixed reality\" OR \"passthrough\" OR \"smart glasses\")) AND FIRST_PDATE:[2020-01-01 TO 2026-12-31] AND LANG:\"eng\" AND OPEN_ACCESS:y AND HAS_FT:y NOT SRC:PAT",
+      "reported_count": 466,
+      "fetched_count": 466,
+      "pages": 6,
+      "raw_file": "data/raw/europe_pmc_raw.jsonl"
+    },
+    {
+      "source": "arxiv",
+      "endpoint": "https://export.arxiv.org/api/query",
+      "search_query": "(cat:cs.HC OR cat:cs.GR OR cat:cs.CV OR cat:cs.MM OR cat:cs.RO OR cat:eess.IV) AND submittedDate:[202001010000 TO 202612312359] AND (ti:\"cybersickness\" OR abs:\"cybersickness\" OR ti:\"cyber sickness\" OR abs:\"cyber sickness\" OR ti:\"cyber-sickness\" OR abs:\"cyber-sickness\" OR ti:\"VR sickness\" OR abs:\"VR sickness\" OR ti:\"virtual reality sickness\" OR abs:\"virtual reality sickness\" OR ti:\"AR sickness\" OR abs:\"AR sickness\" OR ti:\"MR sickness\" OR abs:\"MR sickness\" OR ti:\"XR sickness\" OR abs:\"XR sickness\" OR ti:\"simulator sickness\" OR abs:\"simulator sickness\" OR ti:\"visually induced motion sickness\" OR abs:\"visually induced motion sickness\" OR ti:\"VIMS\" OR abs:\"VIMS\" OR ((ti:\"motion sickness\" OR abs:\"motion sickness\") AND (ti:\"virtual reality\" OR abs:\"virtual reality\" OR ti:\"mixed reality\" OR abs:\"mixed reality\" OR ti:\"augmented reality\" OR abs:\"augmented reality\" OR ti:\"passthrough\" OR abs:\"passthrough\" OR ti:\"head-mounted\" OR abs:\"head-mounted\"))) AND (ti:\"head-mounted display\" OR abs:\"head-mounted display\" OR ti:\"head mounted display\" OR abs:\"head mounted display\" OR ti:\"HMD\" OR abs:\"HMD\" OR ti:\"HMDs\" OR abs:\"HMDs\" OR ti:\"VR headset\" OR abs:\"VR headset\" OR ti:\"AR headset\" OR abs:\"AR headset\" OR ti:\"MR headset\" OR abs:\"MR headset\" OR ti:\"XR headset\" OR abs:\"XR headset\" OR ti:\"virtual reality\" OR abs:\"virtual reality\" OR ti:\"mixed reality\" OR abs:\"mixed reality\" OR ti:\"passthrough\" OR abs:\"passthrough\" OR ti:\"smart glasses\" OR abs:\"smart glasses\")",
+      "categories": [
+        "cs.HC",
+        "cs.GR",
+        "cs.CV",
+        "cs.MM",
+        "cs.RO",
+        "eess.IV"
+      ],
+      "date_range": "submittedDate:[202001010000 TO 202612312359]",
+      "reported_count": 122,
+      "fetched_count": 122,
+      "pages": 2,
+      "raw_file": "data/raw/arxiv_raw.jsonl"
+    }
+  ],
+  "deduplication": {
+    "total_raw_records": 3562,
+    "total_dedup_candidates": 3021,
+    "total_duplicates_removed": 541,
+    "merges_by_rule": {
+      "level1_doi": 433,
+      "level1_pmcid": 3,
+      "level1_arxiv_id": 83,
+      "level2_exact_title_authors": 14,
+      "level2_fuzzy_title_authors": 8
+    },
+    "sample_merges": [
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7253927726 (pr=False)",
+        "b": "arxiv:2612.31982 (pr=False)",
+        "title": "Beyond Magnitude: Interpretable Descriptors of Cybersickness-Related Visual Motion in VR"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7236758671 (pr=False)",
+        "b": "arxiv:2611.23939 (pr=False)",
+        "title": "Effects of Locomotion and Viewpoint Control on Immersive Robot Telepresence for Navigation"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7225171772 (pr=False)",
+        "b": "arxiv:2611.00356 (pr=False)",
+        "title": "Unpacking the process of watching a 360-degree video: How physiological responses and head"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7223677690 (pr=True)",
+        "b": "arxiv:2610.32019 (pr=False)",
+        "title": "Gaze Under Strain: How Oculomotor Behavior Tracks Cybersickness Progression in VR"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7223001043 (pr=False)",
+        "b": "arxiv:2610.24237 (pr=False)",
+        "title": "Usability, User Experience, and Acceptability of the Trail Making Test in Virtual Reality "
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7214092304 (pr=False)",
+        "b": "arxiv:2609.25422 (pr=False)",
+        "title": "How Early Can You Tell? Early Eye Gaze Dynamics and Cybersickness Progression in Virtual R"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7208793387 (pr=False)",
+        "b": "arxiv:2609.26203 (pr=False)",
+        "title": "Beyond the Lab: Large-Scale Remote Cybersickness Research in Virtual Reality Using the VER"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7204913349 (pr=True)",
+        "b": "arxiv:2608.28844 (pr=False)",
+        "title": "Toward Postural State Classification in Immersive VR with Multimodal Data and Explainabili"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7172427181 (pr=False)",
+        "b": "arxiv:2608.01969 (pr=False)",
+        "title": "3D Gaussian Splatting and Mesh-Based Digital Twins: An Exploratory Study for Virtual Reali"
+      },
+      {
+        "rule": "level1_arxiv_id",
+        "a": "openalex:W7202159136 (pr=True)",
+        "b": "arxiv:2608.07521 (pr=False)",
+        "title": "CyberSelf: Embodied Self-Distancing for Emotional Support in Virtual Reality"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W7224571243 (2026, pr=True)",
+        "b": "openalex:W7242687869 (2026, pr=False)",
+        "title": "From LiDAR to Learning: Optimizing 3D Models of the Valkenburg Mines for Educational Virtu"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W7161252160 (2026, pr=False)",
+        "b": "openalex:W7161242358 (2026, pr=False)",
+        "title": "Measuring Cybersickness in Virtual Reality: Evaluating the Structure, Scoring, and Behavio"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W7154332345 (2026, pr=True)",
+        "b": "openalex:W7131830736 (2026, pr=True)",
+        "title": "Application of Mixed Reality in Endoscopic Streaming During Skull Base Surgery"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W4417339740 (2026, pr=True)",
+        "b": "openalex:W4394890851 (2024, pr=True)",
+        "title": "BOLA360: Near-optimal View and Bitrate Adaptation for 360-degree Video Streaming"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W7116836238 (2025, pr=True)",
+        "b": "openalex:W7116882586 (2025, pr=True)",
+        "title": "Combined Virtual Reality and Physical Activity Mitigates Mental Workload, Physical Exertio"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W4416183656 (2025, pr=True)",
+        "b": "arxiv:2509.26439 (2025, pr=False)",
+        "title": "Unwinding Rotations Reduces VR Sickness in Nonsimulated Immersive Telepresence"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W4416403321 (2025, pr=True)",
+        "b": "arxiv:2510.10422 (2025, pr=False)",
+        "title": "Towards Cybersickness Severity Classification from VR Gameplay Videos Using Transfer Learn"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W4400302615 (2024, pr=True)",
+        "b": "openalex:W4400403174 (2024, pr=True)",
+        "title": "A Comparative Study of Immersive 360-degree Virtual Cycling System and Head-mounted Virtua"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W4386918799 (2023, pr=True)",
+        "b": "openalex:W4302016036 (2022, pr=False)",
+        "title": "Development of Classifiers to Determine Factors Associated With Older Adult's Cognitive Fu"
+      },
+      {
+        "rule": "level2_exact_title_authors",
+        "a": "openalex:W4386249772 (2023, pr=True)",
+        "b": "openalex:W4327680943 (2023, pr=True)",
+        "title": "Restricting the Distribution of Visual Attention Reduces Cybersickness"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.99)_authors",
+        "a": "openalex:W7166832125 (2026, pr=False)",
+        "b": "openalex:W7163607469 (2026, pr=False)",
+        "title": "Impact of Optic Flow Charateristics in Virtual Reality  || Impact of optical flow characteristics in virtual reali"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.93)_authors",
+        "a": "openalex:W4412439316 (2025, pr=True)",
+        "b": "openalex:W4411926137 (2025, pr=True)",
+        "title": "Effects of Virtual Reality Use in Children 10- to 12-Ye || Effects of virtual reality use in children aged 10 to 1"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.98)_authors",
+        "a": "openalex:W4389220196 (2023, pr=True)",
+        "b": "openalex:W4367662772 (2023, pr=True)",
+        "title": "Exploring quantitative assessment of cybersickness in v || Exploring Quantitative Assessment of Cybersickness in V"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.96)_authors",
+        "a": "openalex:W4387123600 (2023, pr=True)",
+        "b": "openalex:W4283776361 (2022, pr=True)",
+        "title": "Study on Displaying Images to Prevent VR Sickness while || Study on Displaying Images to Prevent VR Sickness as Ma"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.97)_authors",
+        "a": "openalex:W4386818107 (2023, pr=True)",
+        "b": "openalex:W4320905357 (2023, pr=True)",
+        "title": "Frequency-Dependent Reduction of Cybersickness in Virtu || Frequency dependent reduction of cyber-sickness nausea "
+      },
+      {
+        "rule": "level2_fuzzy_title(0.93)_authors",
+        "a": "openalex:W4322771782 (2023, pr=True)",
+        "b": "openalex:W4310872418 (2022, pr=True)",
+        "title": "Usability of an Embodied CAVE System for Spatial Naviga || Usability of an embodied CAVE system for spatial naviga"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.97)_authors",
+        "a": "openalex:W4311874667 (2022, pr=True)",
+        "b": "openalex:W3196998891 (2021, pr=True)",
+        "title": "Differences in virtual and physical head orientation pr || Differences in virtual and physical head orientation pr"
+      },
+      {
+        "rule": "level2_fuzzy_title(0.93)_authors",
+        "a": "openalex:W3166871263 (2021, pr=True)",
+        "b": "openalex:W3024546278 (2020, pr=True)",
+        "title": "On the Effect of Standing and Seated Viewing of 360° Vi || On the Effect of Standing and Seated Viewing of 360° Vi"
+      }
+    ]
+  },
+  "outputs": {
+    "candidates_dedup_csv": "data/raw/candidates_dedup.csv",
+    "stage3a_volume_report_md": "audit/stage3a_volume_report.md"
+  }
+}
