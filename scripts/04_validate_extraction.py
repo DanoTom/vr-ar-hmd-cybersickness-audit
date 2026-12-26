@@ -180,6 +180,7 @@ def check_study(res, item, specs):
             else:
                 rows.append(row)
         study.update({k: "NA" for k in REP if na[k]})
+        study["quote_reporting_evidence"] = {k: v for k, v in quotes.items() if not na.get(k, False)}
     return found, rows, held
 
 

@@ -57,7 +57,7 @@ class Pipeline(unittest.TestCase):
         items = [i for d in docs for i in d["items"]]
         self.assertEqual([i["study_id"] for i in items], ["S001", "S002", "S003"])
         for i in items:
-            self.assertLessEqual(len(i["snippet"].encode()), 10_000)
+            self.assertLessEqual(len(i["snippet"].encode()), 24_000)
             self.assertNotIn("Valve Index", i["snippet"])  # la bibliografía queda afuera
         self.assertIn("Meta Quest 2 | 23.4 | 18.7", items[0]["snippet"])
         self.assertGreater((FIX / "fulltext/10.0000_synthetic.c.txt").stat().st_size, 40_000)
@@ -80,6 +80,14 @@ class Pipeline(unittest.TestCase):
         self.assertEqual(na(s["S001"]), set())
         self.assertEqual(na(s["S002"]), {"rep_execution_mode", "rep_display_mode_vr_mr", "rep_refresh_configured"})
         self.assertEqual(na(s["S003"]), {"rep_execution_mode", "rep_display_mode_vr_mr", "rep_ipd_handling"})
+        # Verifica poda de citas cuando un indicador pasa a NA
+        _, studies_na, _, _ = self.validate(lambda r: (
+            r[1]["study"].update(rep_execution_mode=1),
+            r[1]["study"]["quote_reporting_evidence"].update(rep_execution_mode="Participants wore an Oculus Rift CV1.")
+        ))
+        s2_na = next(r for r in studies_na if r["study_id"] == "S002")
+        self.assertEqual(s2_na["rep_execution_mode"], "NA")
+        self.assertNotIn("rep_execution_mode", json.loads(s2_na["quote_reporting_evidence"]))
         a = {(r["study_id"], r["arm_id"]): r for r in arms}
         self.assertEqual(set(a), {("S001", "A1"), ("S001", "A2"), ("S002", "A1"), ("S003", "A1")})
         self.assertEqual((a["S002", "A1"]["score_sd"], a["S002", "A1"]["sd_converted_from_se"]), ("10.0", "true"))  # 2.5 * sqrt(16)

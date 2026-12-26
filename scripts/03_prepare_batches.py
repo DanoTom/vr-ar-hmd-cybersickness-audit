@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Agrupa los candidatos que pasan a extracción en lotes de 20 con un extracto de hasta 10 KB por estudio.
+"""Agrupa los candidatos que pasan a extracción en lotes de 20 con un extracto de hasta 24 KB por estudio.
 
 El extracto prioriza, en este orden:
-  1. frases que mencionan alguno de los indicadores rep_* en cualquier parte del texto completo;
-  2. Apparatus/Methods, Results y tablas serializadas, con cupo por clase;
-  3. lo más relevante de lo que quede.
+  1. Abstract;
+  2. párrafos y tablas (fuera de OTHER) que mencionan HMDs comerciales, parámetros de hardware (rep_*)
+     o las 6 escalas objetivo (SSQ, VRSQ, FMS, CSQ-VR, MISC, MSAQ);
+  3. demografía, diseño, postura/locomoción, duración y abandonos en Methods/Results/Table;
+  4. menciones de HMDs/escalas/indicadores que hayan caído en OTHER (p. ej. PDFs sin encabezados);
+  5. resto de contenido relevante, dejando al final tablas/párrafos de otros cuestionarios
+     (NASA-TLX, UEQ-S, IPQ, SAM, SUS, IMI, GEQ) y secciones OTHER.
 `coverage` guarda cuántas menciones de cada indicador hay en el texto completo y cuántas entraron
 al extracto: sin eso, un rep_* = 0 causado por el recorte sería indistinguible de una omisión del paper.
 """
@@ -19,10 +23,10 @@ from pathlib import Path
 from fulltext_utils import index_fulltext, load_blocks, pick, read_log, select
 
 ROOT = Path(__file__).resolve().parent.parent
-MAX_BYTES = 10_000
-TABLE_BYTES = 2_000
-CHUNK_BYTES = 700
-QUOTA = {"abstract": 700, "methods": 4_000, "results": 2_500, "table": 2_500}
+MAX_BYTES = 24_000
+TABLE_BYTES = 4_500
+CHUNK_BYTES = 900
+ABSTRACT_QUOTA = 1_600
 
 INDICATORS = {
     "rep_execution_mode": r"stand-?alone|untethered|tethered|air ?link|(?:oculus|quest|usb|steam) ?link|link cable|"
@@ -35,15 +39,46 @@ INDICATORS = {
     "rep_ergonomics_accessories_weight": r"head ?strap|elite strap|halo strap|counter-?weight|facial interface|face (?:cushion|cover)|"
                                          r"(?:mounted|attached|fixed) (?:on|to|onto) the (?:headset|hmd|head-mounted)",
 }
-RELEVANT = {
-    "methods": r"headset|\bhmd\b|head-mounted|oculus|quest|vive|hololens|varjo|pico|index|participants?|\bage\b|female|"
-               r"ssq|vrsq|fms|misc\b|msaq|csq|sickness|minutes|within-subject|between-subject|seated|standing|teleport|joystick",
-    "results": r"ssq|vrsq|fms|misc\b|msaq|csq|sickness|\bmean\b|median|\bsd\b|\biqr\b|±|\bm ?=|withdr|dropped out|discontinu",
-}
-RELEVANT["table"] = RELEVANT["results"]
-RELEVANT["abstract"] = RELEVANT["other"] = RELEVANT["methods"]
+INDICATOR_RX = {k: re.compile(v, re.I) for k, v in INDICATORS.items()}
+HMD_RX = re.compile(
+    r"\b(?:oculus|meta\s+quest|quest\s*(?:1|2|3s?|pro|ii|iii)|rift(?:\s*(?:cv1|dk[12]|s))?|oculus\s+go|"
+    r"htc\s+vive|vive\s*(?:pro(?:\s*(?:2|eye))?|cosmos(?:\s+elite)?|focus(?:\s*(?:plus|\+|3|vision))?|xr\s+elite|flow)|"
+    r"pico[\s-]*(?:neo[\s-]*[123]|g[123](?:\s*4k)?|4(?:\s*(?:pro|ultra|enterprise))?|goblin)|"
+    r"valve\s+index|steam\s+frame|hp\s+reverb(?:\s+g[12](?:\s+omnicept)?)?|varjo\s*(?:aero|vr-?[123]|xr-?[134])|"
+    r"pimax\s*(?:4k|5k|8k|artisan|crystal|vision)|playstation\s*vr|ps\s*vr\s*2?|hololens(?:\s*[12])?|"
+    r"magic\s+leap(?:\s*[12]|\s+one)?|apple\s+vision\s+pro|samsung\s*(?:hmd\s*)?(?:odyssey\+?|galaxy\s+xr|gear\s*vr)|"
+    r"lenovo\s+(?:explorer|mirage\s+solo|thinkreality)|epson\s+moverio|sensics\s+zsight|zsight|"
+    r"bigscreen\s+beyond|dpvr|xtal|fove\s*0?|starvr)\b",
+    re.I,
+)
+SCALE_RX = re.compile(
+    r"\b(?:ssq|vrsq|fms|csq-?vr|csq|misc|msaq|"
+    r"simulator\s+sickness\s+questionnaires?|virtual\s+reality\s+sickness\s+questionnaires?|"
+    r"fast\s+motion\s+sickness|cybersickness\s+in\s+virtual\s+reality|misery\s+scale|"
+    r"motion\s+illness\s+symptoms?\s+classification|motion\s+sickness\s+assessment\s+questionnaires?)\b",
+    re.I,
+)
+EXTRA_HW_RX = re.compile(r"motion-to-photon|\blatency\b|\bstrap\b|headset|\bhmd\b|head-mounted", re.I)
+DEMO_DESIGN_RX = re.compile(
+    r"\b(?:participants?|subjects?|recruited|enrolled|sample|age|female|male|gender|sex|"
+    r"vision|corrected-to-normal|withdr\w*|dropped?\s+out|dropout|discontinu\w*|attrition|excluded|"
+    r"within-?subjects?|between-?subjects?|mixed[- ]factorial|counterbalanc\w*|"
+    r"seated|sitting|standing|walking|supine|teleport\w*|joystick|locomotion|minutes?|duration|exposure|"
+    r"cybersickness|simulator\s+sickness|vr\s+sickness|vims|nausea|oculomotor|disorientation)\b",
+    re.I,
+)
+STAT_RX = re.compile(r"\bmean\b|median|\bsd\b|\biqr\b|±|\bm ?=", re.I)
+OTHER_Q_RX = re.compile(
+    r"\b(?:nasa[- ]?tlx|task\s+load\s+index|ueq-?s?|user\s+experience\s+questionnaire|"
+    r"ipq|igroup\s+presence|\bsam\b|self-?assessment\s+manikin|\bsus\b|system\s+usability\s+scale|"
+    r"\bimi\b|intrinsic\s+motivation|\bgeq\b|game\s+experience\s+questionnaire|"
+    r"mini-?cex|mental\s+rotation\s+test|\bmrt\b|\bvviq\b|vividness\s+of\s+visual\s+imagery|"
+    r"presence\s+questionnaire|\btam\s*3?\b|\bveq\b|virtual\s+embodiment\s+questionnaire)\b",
+    re.I,
+)
+SENT_SPLIT_RX = re.compile(r"(?<=[.!?])\s+(?=[A-Z(\[])")
 size = lambda s: len(s.encode("utf-8"))
-hits = lambda rx, s: len(re.findall(rx, s, re.I))
+hits = lambda rx, s: len(rx.findall(s))
 
 
 def chunk(text, kind):
@@ -58,7 +93,7 @@ def chunk(text, kind):
                 continue
         return ["\n".join(out)] if out else []
     chunks, cur = [], ""
-    for sent in re.split(r"(?<=[.!?])\s+(?=[A-Z(\[])", text):
+    for sent in SENT_SPLIT_RX.split(text):
         while size(sent) > CHUNK_BYTES:  # frase desmedida (texto de PDF sin puntuación): cortar en un espacio
             cut = sent[:CHUNK_BYTES // 2].rfind(" ") if " " in sent[:CHUNK_BYTES // 2] else CHUNK_BYTES // 2
             chunks += [c for c in (cur, sent[:cut]) if c]
@@ -72,10 +107,21 @@ def chunk(text, kind):
 
 
 def make_snippet(blocks):
-    units = []  # (orden, bloque, clase, título, texto, relevancia)
+    # Cada unidad guarda: (orden, bloque, clase, título, texto, rel, hmd, scale, hw, demo, other_q, ind_counts)
+    units = []
+    ind_keys = list(INDICATOR_RX)
     for b_id, b in enumerate(blocks):
         cls = "table" if b.kind == "table" else b.cls
-        units += [(len(units) + i, b_id, cls, b.title, t, hits(RELEVANT[cls], t)) for i, t in enumerate(chunk(b.text, b.kind))]
+        for t in chunk(b.text, b.kind):
+            ind_c = tuple(hits(INDICATOR_RX[k], t) for k in ind_keys)
+            hmd = hits(HMD_RX, t)
+            scale = hits(SCALE_RX, t)
+            hw = sum(ind_c) + hits(EXTRA_HW_RX, t)
+            demo = hits(DEMO_DESIGN_RX, t)
+            stat = hits(STAT_RX, t) if cls in ("results", "table") else 0
+            other_q = hits(OTHER_Q_RX, t)
+            rel = hmd + scale + hw + demo + stat
+            units.append((len(units), b_id, cls, b.title, t, rel, hmd, scale, hw, demo, other_q, ind_c))
     chosen, used = {}, 0
 
     def add(u):
@@ -87,19 +133,53 @@ def make_snippet(blocks):
         used += cost
         return cost
 
-    for rx in INDICATORS.values():
-        ranked = sorted((u for u in units if hits(rx, u[4])), key=lambda u: (u[2] != "methods", -hits(rx, u[4]), u[0]))
-        for u in ranked[:2]:
+    is_core = lambda u: u[2] in ("methods", "results", "table")
+    is_other_q_only = lambda u: u[10] > 0 and u[6] == 0 and u[7] == 0 and sum(u[11]) == 0
+
+    # Nivel 1: Abstract (hasta ABSTRACT_QUOTA)
+    spent_abs = 0
+    for u in units:
+        if u[2] == "abstract" and spent_abs + size(u[4]) <= ABSTRACT_QUOTA:
+            spent_abs += add(u)
+
+    # Nivel 2: HMDs comerciales en Methods / Results / Table (prioridad máxima)
+    for u in sorted((u for u in units if is_core(u) and u[6] > 0),
+                    key=lambda u: (u[2] != "methods", -u[6], -(u[7] + u[8]), u[0])):
+        add(u)
+
+    # Nivel 3: 6 escalas objetivo en Table / Results / Methods (tablas y resultados primero)
+    cls_scale_pri = {"table": 0, "results": 1, "methods": 2}
+    for u in sorted((u for u in units if is_core(u) and u[7] > 0),
+                    key=lambda u: (cls_scale_pri[u[2]], -u[7], -u[5], u[0])):
+        add(u)
+
+    # Nivel 4: Indicadores rep_* (hasta 4 mejores unidades por indicador, priorizando Methods > Results/Table > Other)
+    cls_ind_pri = {"methods": 0, "results": 1, "table": 1, "abstract": 2, "other": 3}
+    for idx in range(len(ind_keys)):
+        ranked = sorted((u for u in units if u[11][idx] > 0),
+                        key=lambda u: (cls_ind_pri[u[2]], is_other_q_only(u), -u[11][idx], u[0]))
+        for u in ranked[:4]:
             add(u)
-    by_rank = sorted(units, key=lambda u: (-u[5], u[0]))
-    for cls, quota in QUOTA.items():
-        spent = sum(size(u[4]) for u in chosen.values() if u[2] == cls)
-        for u in by_rank:
-            if u[2] == cls and u[5] and spent + size(u[4]) <= quota:
-                spent += add(u)
-    for u in by_rank:
-        if u[5]:
-            add(u)
+
+    # Nivel 5: Demografía, diseño, postura/locomoción, duración y abandonos en Methods/Results/Table (sin tablas de otros cuestionarios)
+    for u in sorted((u for u in units if is_core(u) and u[9] > 0 and not is_other_q_only(u)),
+                    key=lambda u: (u[2] == "table", -u[9], -u[5], u[0])):
+        add(u)
+
+    # Nivel 6: HMDs, escalas o parámetros de hardware que hayan caído en OTHER (p. ej. PDFs con encabezados no estándar)
+    for u in sorted((u for u in units if u[2] == "other" and (u[6] > 0 or u[7] > 0 or sum(u[11]) > 0)),
+                    key=lambda u: (-(u[6] + u[7]), -u[8], u[0])):
+        add(u)
+
+    # Nivel 7: Resto de Methods / Results / Table relevantes que no sean cuestionarios ajenos
+    for u in sorted((u for u in units if is_core(u) and u[5] > 0 and not is_other_q_only(u)),
+                    key=lambda u: (-u[5], u[0])):
+        add(u)
+
+    # Nivel 8 (último recurso): tablas/párrafos de otros cuestionarios y secciones OTHER relevantes
+    for u in sorted((u for u in units if u[5] > 0),
+                    key=lambda u: (u[2] == "other", is_other_q_only(u), -u[5], u[0])):
+        add(u)
 
     parts, head, prev = [], None, None
     for u in sorted(chosen.values()):
@@ -114,7 +194,7 @@ def make_snippet(blocks):
         prev = u
     snippet = "\n\n".join(parts)
     full = "\n".join(b.text for b in blocks)
-    return snippet, {k: {"fulltext": hits(rx, full), "snippet": hits(rx, snippet)} for k, rx in INDICATORS.items()}
+    return snippet, {k: {"fulltext": hits(rx, full), "snippet": hits(rx, snippet)} for k, rx in INDICATOR_RX.items()}
 
 
 def main():

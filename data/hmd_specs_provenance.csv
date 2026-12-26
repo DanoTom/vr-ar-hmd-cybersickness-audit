@@ -722,3 +722,163 @@ samsung_galaxy_xr,stereo_overlap_deg,79.75,hmdq,https://risa2000.github.io/hmdgd
 samsung_galaxy_xr,weight_g_external_pack,NR,derived,,Tiene módulo externo cableado; peso sin verificar,2026-12-25
 samsung_galaxy_xr,source_url,https://www.samsung.com/us/xr/galaxy-xr/galaxy-xr/,derived,,,2026-12-25
 samsung_galaxy_xr,spec_notes,"Lleva batería externa cableada: peso no verificado (NR, no es 0). IPD NR: solo hay estimación. hmdq obtenido por OpenVR en PC (vía streaming).",derived,,,2026-12-25
+pico_g2,manufacturer,Pico,derived,,Nombre oficial,2026-12-26
+pico_g2,model_name,Pico G2,derived,,Nombre comercial,2026-12-26
+pico_g2,architecture,standalone,derived,,Clasificación según enum 5.1 (3DoF standalone),2026-12-26
+pico_g2,release_year,2018,secondary,https://vr-compare.com/headset/picog2,"Release Date: July 31, 2018",2026-12-26
+pico_g2,lens_type,fresnel,secondary,https://xinreality.com/wiki/Pico_G2,Optics: Fresnel lenses,2026-12-26
+pico_g2,display_type,lcd,secondary,https://vr-compare.com/headset/picog2,Display Type: Single LCD binocular,2026-12-26
+pico_g2,res_w_px,1440,secondary,https://vr-compare.com/headset/picog2,Resolution: 1440x1600 per-eye,2026-12-26
+pico_g2,res_h_px,1600,secondary,https://vr-compare.com/headset/picog2,Resolution: 1440x1600 per-eye,2026-12-26
+pico_g2,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/picog2,Refresh Rate: 90 Hz,2026-12-26
+pico_g2,fov_claimed_deg,101,secondary,https://xinreality.com/wiki/Pico_G2,Field of View: 101 degrees,2026-12-26
+pico_g2,fov_claimed_axis,unspecified,derived,,Fuente secundaria no especifica eje (H vs D),2026-12-26
+pico_g2,ipd_range_mm,54-71,secondary,https://vr-compare.com/headset/picog2,IPD Range: 54-71 mm,2026-12-26
+pico_g2,passthrough_type,none,secondary,https://xinreality.com/wiki/Pico_G2,G2 listed without an external camera; 3DOF standalone,2026-12-26
+pico_g2,source_url,NR,derived,,,2026-12-26
+pico_g2,spec_notes,"Sin registro hmdq ni ficha oficial vigente. Peso 268 g sin correa (solo fuente secundaria, sin peso total con correa): NR. IPD adaptativo sin rueda física (54-71 mm): mecanismo NR.",derived,,,2026-12-26
+pico_g2_4k,manufacturer,Pico,derived,,Nombre oficial,2026-12-26
+pico_g2_4k,model_name,Pico G2 4K,derived,,Nombre comercial,2026-12-26
+pico_g2_4k,architecture,standalone,derived,,Clasificación según enum 5.1 (3DoF standalone),2026-12-26
+pico_g2_4k,release_year,2019,secondary,https://vr-compare.com/headset/picog24k,"Release Date: May 24, 2019",2026-12-26
+pico_g2_4k,display_type,lcd,secondary,https://vr-compare.com/headset/picog24k,Display Type: Single LCD binocular,2026-12-26
+pico_g2_4k,res_w_px,1920,secondary,https://vr-compare.com/headset/picog24k,Resolution: 1920x2160 per-eye,2026-12-26
+pico_g2_4k,res_h_px,2160,secondary,https://vr-compare.com/headset/picog24k,Resolution: 1920x2160 per-eye,2026-12-26
+pico_g2_4k,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headset/picog24k,Refresh Rate: 75 Hz,2026-12-26
+pico_g2_4k,ipd_range_mm,54-71,secondary,https://vr-compare.com/headset/picog24k,IPD Range: 54-71 mm,2026-12-26
+pico_g2_4k,passthrough_type,none,secondary,https://vr-compare.com/headset/picog24k,3 DoF Non-positional; Passthrough empty,2026-12-26
+pico_g2_4k,source_url,NR,derived,,,2026-12-26
+pico_g2_4k,spec_notes,"Sin registro hmdq ni ficha oficial vigente. Peso 276 g sin correa (solo fuente secundaria, sin peso con correa): NR. FOV 101° en VRcompare figura como estimado: NR. Lente y mecanismo de IPD NR.",derived,,,2026-12-26
+pico_g3,manufacturer,Pico,derived,,Nombre oficial,2026-12-26
+pico_g3,model_name,Pico G3,derived,,Nombre comercial,2026-12-26
+pico_g3,architecture,standalone,derived,,Clasificación según enum 5.1 (3DoF standalone empresarial),2026-12-26
+pico_g3,release_year,2023,secondary,https://vr-compare.com/headset/picog3,"Release Date: May 31, 2023",2026-12-26
+pico_g3,lens_type,fresnel,secondary,https://vr-compare.com/headset/picog3,Optics: Fresnel lenses,2026-12-26
+pico_g3,display_type,lcd,secondary,https://vr-compare.com/headset/picog3,Display Type: Single LCD binocular,2026-12-26
+pico_g3,res_w_px,1832,secondary,https://vr-compare.com/headset/picog3,Resolution: 1832x1920 per-eye,2026-12-26
+pico_g3,res_h_px,1920,secondary,https://vr-compare.com/headset/picog3,Resolution: 1832x1920 per-eye,2026-12-26
+pico_g3,refresh_rates_supported_hz,72|90,secondary,https://vr-compare.com/headset/picog3,Refresh Rate: 90 Hz. 72 Hz mode also available,2026-12-26
+pico_g3,weight_g_full_headworn,604,secondary,https://vr-compare.com/headset/picog3,Weight: 604 g with headstrap,2026-12-26
+pico_g3,ipd_mechanism,stepped_mechanical,secondary,https://vr-compare.com/headset/picog3,"58-69 mm hardware adjustable (manual). 3 IPD settings: 58 mm, 63.5 mm, 69 mm",2026-12-26
+pico_g3,ipd_range_mm,58-69,secondary,https://vr-compare.com/headset/picog3,"58-69 mm hardware adjustable (manual). 3 IPD settings: 58 mm, 63.5 mm, 69 mm",2026-12-26
+pico_g3,passthrough_type,none,secondary,https://vr-compare.com/headset/picog3,3 DoF Non-positional; Passthrough empty,2026-12-26
+pico_g3,source_url,NR,derived,,,2026-12-26
+pico_g3,spec_notes,Sin registro hmdq. IPD en 3 posiciones: 58/63.5/69 mm. FOV 98° en VRcompare figura como estimado: NR. Batería integrada en correa trasera (604 g total).,derived,,,2026-12-26
+pico_neo_1,manufacturer,Pico,derived,,Nombre oficial,2026-12-26
+pico_neo_1,model_name,Pico Neo (1st gen),derived,,Nombre comercial,2026-12-26
+pico_neo_1,architecture,standalone,derived,,Clasificación según enum 5.1 (6DoF standalone),2026-12-26
+pico_neo_1,release_year,2018,secondary,https://www.sizescreens.com/pico-neo-specifications/,The Pico Neo was introduced in January 2018.,2026-12-26
+pico_neo_1,lens_type,fresnel,secondary,https://www.sizescreens.com/pico-neo-specifications/,Lens (Type): Fresnel Optics,2026-12-26
+pico_neo_1,display_type,lcd,secondary,https://www.sizescreens.com/pico-neo-specifications/,Type Screen: LCD,2026-12-26
+pico_neo_1,res_w_px,1440,secondary,https://www.sizescreens.com/pico-neo-specifications/,Resolution: 2 Displays. 1600 x 1440 px per eye; 2880 x 1600 (3K) combined,2026-12-26
+pico_neo_1,res_h_px,1600,secondary,https://www.sizescreens.com/pico-neo-specifications/,Resolution: 2 Displays. 1600 x 1440 px per eye; 2880 x 1600 (3K) combined,2026-12-26
+pico_neo_1,refresh_rates_supported_hz,90,secondary,https://www.sizescreens.com/pico-neo-specifications/,Refresh Rate: 90 Hz,2026-12-26
+pico_neo_1,fov_claimed_deg,101,secondary,https://www.sizescreens.com/pico-neo-specifications/,Field of view: 101°,2026-12-26
+pico_neo_1,fov_claimed_axis,unspecified,derived,,Fuente secundaria no especifica eje (H vs D),2026-12-26
+pico_neo_1,source_url,NR,derived,,,2026-12-26
+pico_neo_1,spec_notes,"Sin registro hmdq ni ficha oficial vigente. Peso, mecanismo/rango de IPD y tipo de passthrough sin verificar (NR).",derived,,,2026-12-26
+htc_vive_focus_plus,manufacturer,HTC,derived,,Nombre oficial,2026-12-26
+htc_vive_focus_plus,model_name,HTC Vive Focus Plus,derived,,Nombre comercial,2026-12-26
+htc_vive_focus_plus,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-26
+htc_vive_focus_plus,release_year,2019,secondary,https://vr-compare.com/headset/htcvivefocusplus,"Release Date: April 15, 2019",2026-12-26
+htc_vive_focus_plus,display_type,oled,secondary,https://vr-compare.com/headset/htcvivefocusplus,Display Type: 2 x AMOLED binocular,2026-12-26
+htc_vive_focus_plus,res_w_px,1440,secondary,https://vr-compare.com/headset/htcvivefocusplus,Resolution: 1440x1600 per-eye,2026-12-26
+htc_vive_focus_plus,res_h_px,1600,secondary,https://vr-compare.com/headset/htcvivefocusplus,Resolution: 1440x1600 per-eye,2026-12-26
+htc_vive_focus_plus,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headset/htcvivefocusplus,Refresh Rate: 75 Hz,2026-12-26
+htc_vive_focus_plus,weight_g_full_headworn,702,secondary,https://vr-compare.com/headset/htcvivefocusplus,Weight: 702 g with headstrap,2026-12-26
+htc_vive_focus_plus,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivefocusplus,IPD Range: 60.5-74 mm hardware adjustable (manual),2026-12-26
+htc_vive_focus_plus,ipd_range_mm,60.5-74,secondary,https://vr-compare.com/headset/htcvivefocusplus,IPD Range: 60.5-74 mm hardware adjustable (manual),2026-12-26
+htc_vive_focus_plus,source_url,NR,derived,,,2026-12-26
+htc_vive_focus_plus,spec_notes,"Sin registro hmdq. Lente y tipo de passthrough (cámaras de tracking) sin verificar (NR, no es 'none').",derived,,,2026-12-26
+htc_vive_flow,manufacturer,HTC,derived,,Nombre oficial,2026-12-26
+htc_vive_flow,model_name,HTC Vive Flow,derived,,Nombre comercial,2026-12-26
+htc_vive_flow,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-26
+htc_vive_flow,release_year,2021,secondary,https://vr-compare.com/headset/htcviveflow,"Release Date: November 30, 2021",2026-12-26
+htc_vive_flow,lens_type,pancake,secondary,https://vr-compare.com/headset/htcviveflow,Optics: Pancake lenses,2026-12-26
+htc_vive_flow,display_type,lcd,secondary,https://vr-compare.com/headset/htcviveflow,Display Type: 2 x LCD binocular,2026-12-26
+htc_vive_flow,res_w_px,1600,secondary,https://vr-compare.com/headset/htcviveflow,Resolution: 1600x1600 per-eye,2026-12-26
+htc_vive_flow,res_h_px,1600,secondary,https://vr-compare.com/headset/htcviveflow,Resolution: 1600x1600 per-eye,2026-12-26
+htc_vive_flow,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headset/htcviveflow,Refresh Rate: 75 Hz,2026-12-26
+htc_vive_flow,weight_g_full_headworn,189,secondary,https://vr-compare.com/headset/htcviveflow,Weight: 189 g with headstrap,2026-12-26
+htc_vive_flow,weight_g_external_pack,NR,derived,,Requiere power bank externo USB-C de peso variable (no es 0),2026-12-26
+htc_vive_flow,source_url,NR,derived,,,2026-12-26
+htc_vive_flow,spec_notes,"Sin registro hmdq. Requiere batería externa por cable USB-C (weight_g_external_pack NR, no es 0). FOV 100° en VRcompare figura como estimado: NR. Tipo de passthrough (cámaras de tracking) e IPD sin verificar (NR). Diales de dioptrías ajustables.",derived,,,2026-12-26
+samsung_odyssey,manufacturer,Samsung,derived,,Nombre oficial,2026-12-26
+samsung_odyssey,model_name,Samsung HMD Odyssey,derived,,Nombre comercial,2026-12-26
+samsung_odyssey,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-26
+samsung_odyssey,release_year,2017,secondary,https://vr-compare.com/headset/samsungodyssey,"Release Date: November 7, 2017",2026-12-26
+samsung_odyssey,display_type,oled,secondary,https://vr-compare.com/headset/samsungodyssey,Display Type: 2 x AMOLED binocular,2026-12-26
+samsung_odyssey,res_w_px,1440,secondary,https://vr-compare.com/headset/samsungodyssey,Resolution: 1440x1600 per-eye,2026-12-26
+samsung_odyssey,res_h_px,1600,secondary,https://vr-compare.com/headset/samsungodyssey,Resolution: 1440x1600 per-eye,2026-12-26
+samsung_odyssey,refresh_rates_supported_hz,90,secondary,https://vr-compare.com/headset/samsungodyssey,Refresh Rate: 90 Hz,2026-12-26
+samsung_odyssey,weight_g_full_headworn,644,secondary,https://vr-compare.com/headset/samsungodyssey,Weight: 644 g with headstrap,2026-12-26
+samsung_odyssey,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/samsungodyssey,IPD Range: 60-72 mm hardware adjustable (manual),2026-12-26
+samsung_odyssey,ipd_range_mm,60-72,secondary,https://vr-compare.com/headset/samsungodyssey,IPD Range: 60-72 mm hardware adjustable (manual),2026-12-26
+samsung_odyssey,source_url,NR,derived,,,2026-12-26
+samsung_odyssey,spec_notes,Sin registro hmdq propio (no se transfiere el de Odyssey+). Lente y tipo de passthrough (cámaras de tracking) sin verificar (NR). FOV 101°/105° en VRcompare figura como estimado: NR.,derived,,,2026-12-26
+oculus_rift_dk2,manufacturer,Oculus,derived,,Nombre oficial,2026-12-26
+oculus_rift_dk2,model_name,Oculus Rift DK2,derived,,Nombre comercial,2026-12-26
+oculus_rift_dk2,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-26
+oculus_rift_dk2,release_year,2014,secondary,https://vr-compare.com/headset/oculusriftdk2,"Release Date: July 24, 2014",2026-12-26
+oculus_rift_dk2,lens_type,aspheric,secondary,https://vr-compare.com/headset/oculusriftdk2,Optics: Aspherical lenses,2026-12-26
+oculus_rift_dk2,display_type,oled,secondary,https://vr-compare.com/headset/oculusriftdk2,Display Type: Single OLED binocular,2026-12-26
+oculus_rift_dk2,res_w_px,960,secondary,https://vr-compare.com/headset/oculusriftdk2,Resolution: 960x1080 per-eye,2026-12-26
+oculus_rift_dk2,res_h_px,1080,secondary,https://vr-compare.com/headset/oculusriftdk2,Resolution: 960x1080 per-eye,2026-12-26
+oculus_rift_dk2,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headset/oculusriftdk2,Refresh Rate: 75 Hz,2026-12-26
+oculus_rift_dk2,weight_g_full_headworn,440,secondary,https://vr-compare.com/headset/oculusriftdk2,Weight: 440 g with headstrap,2026-12-26
+oculus_rift_dk2,ipd_mechanism,fixed,secondary,https://vr-compare.com/headset/oculusriftdk2,IPD Range: 63.5 mm fixed,2026-12-26
+oculus_rift_dk2,ipd_range_mm,fixed_63.5,secondary,https://vr-compare.com/headset/oculusriftdk2,IPD Range: 63.5 mm fixed,2026-12-26
+oculus_rift_dk2,passthrough_type,none,secondary,https://vr-compare.com/headset/oculusriftdk2,6 DoF Outside-in; Passthrough empty,2026-12-26
+oculus_rift_dk2,source_url,NR,derived,,,2026-12-26
+oculus_rift_dk2,spec_notes,Sin registro hmdq. Kit de desarrollo comercial (2014) aún usado en estudios 2020-2026. Sin cámaras frontales (passthrough none).,derived,,,2026-12-26
+pimax_8k,manufacturer,Pimax,derived,,Nombre oficial,2026-12-26
+pimax_8k,model_name,Pimax 8K,derived,,Nombre comercial,2026-12-26
+pimax_8k,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-26
+pimax_8k,release_year,2018,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,"general sales November 30, 2018; Kickstarter shipments starting late September 2018",2026-12-26
+pimax_8k,display_type,other,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,Display: CLPL (Customized low persistence liquid),2026-12-26
+pimax_8k,res_w_px,3840,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,"Resolution: 3,840 x 2,160 per display (7,680 x 2,160 total)",2026-12-26
+pimax_8k,res_h_px,2160,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,"Resolution: 3,840 x 2,160 per display (7,680 x 2,160 total)",2026-12-26
+pimax_8k,refresh_rates_supported_hz,80,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,"Refresh Rate: 80 Hz, Brainwarp Support",2026-12-26
+pimax_8k,fov_claimed_deg,200,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,FOV: ~200 degree diagonal,2026-12-26
+pimax_8k,fov_claimed_axis,diagonal,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,FOV: ~200 degree diagonal,2026-12-26
+pimax_8k,fov_h_rendered_hmdq_deg,140.29,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax8K_Normal_Native_R80.html,"Pimax 8K (Normal FOV, 80Hz) · 2019-08-02",2026-12-26
+pimax_8k,fov_v_rendered_hmdq_deg,104.27,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax8K_Normal_Native_R80.html,"Pimax 8K (Normal FOV, 80Hz) · 2019-08-02",2026-12-26
+pimax_8k,stereo_overlap_deg,86.79,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax8K_Normal_Native_R80.html,"Pimax 8K (Normal FOV, 80Hz) · 2019-08-02",2026-12-26
+pimax_8k,passthrough_type,none,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,SteamVR 1.0 and 2.0 tracking without passthrough cameras,2026-12-26
+pimax_8k,source_url,NR,derived,,,2026-12-26
+pimax_8k,spec_notes,"hmdq depende del modo de FOV (Small 120.29° / Normal 140.29° registrado / Large 160.29°, 80 Hz nativo). Señal reescalada desde 2560x1440 a paneles CLPL 3840x2160. Peso, lente y rango de IPD NR.",derived,,,2026-12-26
+lenovo_mirage_solo,manufacturer,Lenovo,derived,,Nombre oficial,2026-12-26
+lenovo_mirage_solo,model_name,Lenovo Mirage Solo with Daydream,derived,,Nombre comercial,2026-12-26
+lenovo_mirage_solo,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-26
+lenovo_mirage_solo,release_year,2018,secondary,https://vr-compare.com/headset/lenovomiragesolo,"Release Date: May 5, 2018",2026-12-26
+lenovo_mirage_solo,display_type,lcd,secondary,https://vr-compare.com/headset/lenovomiragesolo,Display Type: Single LCD binocular,2026-12-26
+lenovo_mirage_solo,res_w_px,1280,secondary,https://vr-compare.com/headset/lenovomiragesolo,Resolution: 1280x1440 per-eye,2026-12-26
+lenovo_mirage_solo,res_h_px,1440,secondary,https://vr-compare.com/headset/lenovomiragesolo,Resolution: 1280x1440 per-eye,2026-12-26
+lenovo_mirage_solo,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headset/lenovomiragesolo,Refresh Rate: 75 Hz,2026-12-26
+lenovo_mirage_solo,weight_g_full_headworn,645,secondary,https://vr-compare.com/headset/lenovomiragesolo,Weight: 645 g with headstrap,2026-12-26
+lenovo_mirage_solo,source_url,NR,derived,,,2026-12-26
+lenovo_mirage_solo,spec_notes,"Sin registro hmdq. FOV 110° en VRcompare figura como estimado: NR. Lente, IPD y tipo de passthrough (cámaras de tracking) sin verificar (NR).",derived,,,2026-12-26
+epson_moverio_bt200,manufacturer,Epson,derived,,Nombre oficial,2026-12-26
+epson_moverio_bt200,model_name,Epson Moverio BT-200,derived,,Nombre comercial,2026-12-26
+epson_moverio_bt200,architecture,standalone,derived,,"Clasificación según enum 5.1 (AR autónomo con unidad de cómputo cableada, análogo a Magic Leap)",2026-12-26
+epson_moverio_bt200,release_year,2014,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Epson Moverio BT-200 was introduced to the consumer market in 2014,2026-12-26
+epson_moverio_bt200,lens_type,other,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Optical design: Projector-based with LCD,2026-12-26
+epson_moverio_bt200,display_type,lcd,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,binocular LCD projector-based optical design,2026-12-26
+epson_moverio_bt200,res_w_px,960,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Screen: Dual 960x540,2026-12-26
+epson_moverio_bt200,res_h_px,540,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Screen: Dual 960x540,2026-12-26
+epson_moverio_bt200,refresh_rates_supported_hz,60,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,higher refresh rate (80Hz) than the BT-200 (60Hz),2026-12-26
+epson_moverio_bt200,fov_claimed_deg,23,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Field of view: 23° Diagonal,2026-12-26
+epson_moverio_bt200,fov_claimed_axis,diagonal,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Field of view: 23° Diagonal,2026-12-26
+epson_moverio_bt200,weight_g_full_headworn,88,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,It is very lightweight (88g),2026-12-26
+epson_moverio_bt200,weight_g_external_pack,NR,derived,,Unidad de cómputo/control Android cableada externa; peso no verificado (no es 0),2026-12-26
+epson_moverio_bt200,passthrough_type,optical_see_through,peer_reviewed,https://pmc.ncbi.nlm.nih.gov/articles/PMC5891507/,Comparison of optical see-through head-mounted displays,2026-12-26
+epson_moverio_bt200,source_url,NR,derived,,,2026-12-26
+epson_moverio_bt200,spec_notes,"Gafas AR optical see-through descontinuadas; peso 88 g corresponde a las gafas sin el controlador/cómputo externo cableado (weight_g_external_pack NR, no es 0). Sin registro hmdq.",derived,,,2026-12-26
+sensics_zsight,manufacturer,Sensics,derived,,Nombre oficial,2026-12-26
+sensics_zsight,model_name,Sensics zSight,derived,,Nombre comercial,2026-12-26
+sensics_zsight,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-26
+sensics_zsight,release_year,2013,secondary,https://roadtovr.com/sensics-zsight-810-hmd-shower/,"Sensics zSight 810 HMD (July 3, 2013)",2026-12-26
+sensics_zsight,display_type,micro_oled,secondary,https://www.vrsolutions.vn/blogs/vr-product/sensics,Using the latest in OLED micro display technology,2026-12-26
+sensics_zsight,passthrough_type,none,secondary,https://www.vrsolutions.vn/blogs/vr-product/sensics,Professional opaque VR HMD with single/dual HDMI/DVI inputs,2026-12-26
+sensics_zsight,source_url,NR,derived,,,2026-12-26
+sensics_zsight,spec_notes,"Familia profesional tethered PCVR con variantes (SXGA 1280x1024 vs zSight 1920 1920x1200): resolución, FOV, peso, frecuencia e IPD dejados en NR al no especificar variante el estudio fuente. Sin registro hmdq.",derived,,,2026-12-26
