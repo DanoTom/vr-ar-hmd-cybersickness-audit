@@ -68,8 +68,8 @@ EXCLUDED_SAMPLE_CSV = REPO_ROOT / "audit" / "excluded_sample_for_human_check.csv
 REPORT_MD = REPO_ROOT / "audit" / "stage3b_screening_report.md"
 
 REPO_URL = "https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit"
-DEFAULT_EMAIL = os.environ.get("CONTACT_EMAIL", "danotommasi@gmail.com")
-USER_AGENT = f"vr-ar-hmd-cybersickness-audit/1.1 (+{REPO_URL}; mailto:{DEFAULT_EMAIL})"
+CONTACT = os.getenv("RESEARCH_CONTACT_EMAIL", "https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit")
+USER_AGENT = f"vr-ar-hmd-cybersickness-audit/1.1 (+{REPO_URL}; contact: {CONTACT})"
 
 
 # ---------------------------------------------------------------------------

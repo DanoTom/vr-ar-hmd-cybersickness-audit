@@ -18,7 +18,7 @@ Outputs:
 Dependencies: Python 3.10+ standard library only (zero third-party packages).
 Optional env vars:
   - OPENALEX_API_KEY: optional OpenAlex API key (script works keyless too).
-  - CONTACT_EMAIL: contact email for polite User-Agent header.
+  - RESEARCH_CONTACT_EMAIL: optional contact for the User-Agent header (default: repository URL).
 """
 
 from __future__ import annotations
@@ -48,8 +48,8 @@ RAW_DIR = REPO_ROOT / "data" / "raw"
 AUDIT_DIR = REPO_ROOT / "audit"
 
 REPO_URL = "https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit"
-DEFAULT_EMAIL = os.environ.get("CONTACT_EMAIL", "danotommasi@gmail.com")
-USER_AGENT = f"vr-ar-hmd-cybersickness-audit/1.0 (+{REPO_URL}; mailto:{DEFAULT_EMAIL})"
+CONTACT = os.getenv("RESEARCH_CONTACT_EMAIL", "https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit")
+USER_AGENT = f"vr-ar-hmd-cybersickness-audit/1.0 (+{REPO_URL}; contact: {CONTACT})"
 
 # Exact boolean blocks from protocol.md v1.0 Section 3.2
 BLOCK1_PHENOMENON = (

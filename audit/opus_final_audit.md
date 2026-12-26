@@ -29,7 +29,7 @@
 - "Cinco barreras" pasó a cuatro: la quinta era la auditoría humana.
 - Los kin clusters son asignaciones revisadas por agentes y fijadas en el código, no detección puramente automática.
 - Dataset A no tiene ningún FOV óptico medido (0/55) y tiene FOV renderizado en 25/55. Ahora se declara.
-- La página de vr.ar daba 404: figura como planificada. Se declara la afiliación del autor con VR.AR.
+- La página de vr.ar daba 404: figura como planificada. Se declara el vínculo del autor con VR.AR (§7).
 
 **Lenguaje.** Se quitaron comparaciones causales o de ranking entre visores en RQ3 y en la discusión ("outperformed", "drives", "directly trigger"), y generalizaciones como "crisis" o "peer review routinely fails". No quedó tono promocional sobre VR.AR.
 
@@ -53,15 +53,17 @@
 - **`S254`:** `rep_refresh_configured = 1` es dudoso, porque 60 Hz no es el refresco del panel.
 - **`doi_verified` es `false` en las 264 filas**, aunque los identificadores resuelven.
 - **Oculus Rift CV1:** 10 de sus 22 estudios dicen solo "Oculus Rift".
-- **`data/extracted/*.csv` son copias parciales viejas** (140 estudios, 401 filas). Los válidos son los de `data/`.
+- **`data/extracted/*.csv` eran copias parciales viejas** (140 estudios, 401 filas). Se eliminaron: todas sus filas ya estaban en los CSV de `data/`, que son los únicos válidos.
 
 ## (c) Condiciones para publicar
 
 **Antes de emitir el DOI**
-1. Decidir si `S106` se excluye en v1.0 o queda declarado, como está ahora.
-2. Agregar archivos de licencia (CC BY 4.0, CC BY-SA 4.0, MIT) y un README; hoy solo tiene el título.
-3. Quitar o rotular `data/extracted/` para que nadie use las copias viejas.
-4. Completar las declaraciones de financiamiento y conflicto de interés.
+1. ✅ `S106`: por decisión del autor queda en v1.0, declarado en Limitaciones.
+2. ✅ Licencias (`LICENSE`, `DATA_LICENSE.md`) y `README.md` agregados.
+3. ✅ Copias parciales de `data/extracted/` eliminadas; quedan los JSON de extracción, que usa el script 05.
+4. ✅ Declaraciones de financiamiento y conflicto de interés agregadas (§7 del manuscrito).
+5. ✅ Dirección de contacto personal quitada de los scripts 01 y 02 y de `data/raw/fetch_manifest.json`; ahora se usa la variable `RESEARCH_CONTACT_EMAIL`. Sigue en el historial de git.
+6. Reemplazar `[ZENODO_DOI_PENDING]` cuando se emita el DOI.
 
 **Para v1.1 o antes de enviar a una revista**
 1. Auditoría humana de los 53 estudios y de las 100 exclusiones, con el script 06.
