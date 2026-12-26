@@ -203,8 +203,10 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
     excl_tab.to_csv(OUT_TAB / "prisma_exclusions_fine_reading.csv", index=False)
 
     sc_counts = screen["decision"].value_counts().to_dict()
+    sc_reasons = screen["exclusion_reason"].value_counts().to_dict()
     no_hmd_omitted = int((no_hmd["class"] == "b_model_omitted").sum())
     no_hmd_other = int((no_hmd["class"] == "c_other_display").sum())
+    n_dl_fail = int(sc_reasons.get("download_failed", 0))
 
     prisma_steps = [
         ("records_raw_api", 3562, "OpenAlex (2,974) + Europe PMC (466) + arXiv (122)"),
@@ -213,11 +215,11 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
         ("reports_not_retrieved_paywall_bronze", int(len(paywall_df)), "Paywall/Closed (1,055) + Bronze OA WAF risk (100)"),
         ("reports_out_of_v1_1_structured_oa_scope", int(len(cands) - len(paywall_df) - len(screen)), "Heterogeneous publisher OA PDFs/landings outside EPMC JATS + arXiv"),
         ("reports_in_stage3b_scope", int(len(screen)), "100% EPMC JATS XML (465) + arXiv direct PDF (129)"),
-        ("reports_download_failed", int(sc_counts.get("exclude_download_failed", 0)), "EPMC HTTP 500 (PMC11324333)"),
-        ("reports_downloaded_and_parsed", int(len(screen) - sc_counts.get("exclude_download_failed", 0)), "464 EPMC JATS XML + 129 arXiv PDF"),
-        ("excluded_stage3b_review_protocol", int(sc_counts.get("exclude_review_or_protocol", 0)), "Deterministic screen: review/survey/meta-analysis/protocol"),
-        ("excluded_stage3b_no_target_scale", int(sc_counts.get("exclude_no_valid_scale", 0)), "Deterministic screen: no SSQ/VRSQ/FMS/CSQ-VR/MISC/MSAQ in body"),
-        ("excluded_stage3b_no_commercial_hmd", int(sc_counts.get("exclude_no_commercial_hmd", 0)), f"{no_hmd_omitted} omitted HMD model name + {no_hmd_other} non-HMD displays"),
+        ("reports_download_failed", n_dl_fail, "EPMC HTTP 500 (PMC11324333)"),
+        ("reports_downloaded_and_parsed", int(len(screen) - n_dl_fail), "464 EPMC JATS XML + 129 arXiv PDF"),
+        ("excluded_stage3b_review_protocol", int(sc_reasons.get("review_survey_or_protocol", 0)), "Deterministic screen: review/survey/meta-analysis/protocol"),
+        ("excluded_stage3b_no_target_scale", int(sc_reasons.get("no_valid_scale", 0)), "Deterministic screen: no SSQ/VRSQ/FMS/CSQ-VR/MISC/MSAQ in body"),
+        ("excluded_stage3b_no_commercial_hmd", int(sc_reasons.get("no_commercial_hmd", 0)), f"{no_hmd_omitted} omitted HMD model name + {no_hmd_other} non-HMD displays"),
         ("passed_to_fulltext_extraction", int(sc_counts.get("pass_to_extraction", 0)), "17 extraction batches (24 KB prioritized snippets)"),
         ("excluded_after_fine_reading", int(len(excl_df)), "Detailed breakdown in prisma_exclusions_fine_reading.csv"),
         ("included_studies_final", int(len(studies)), f"{len(arms)} arm×instrument×timing rows; 0 rejected; 0 quarantined"),
