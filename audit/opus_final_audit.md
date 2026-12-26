@@ -64,7 +64,7 @@
 3. ✅ Copias parciales de `data/extracted/` eliminadas; quedan los JSON de extracción, que usa el script 05.
 4. ✅ Declaraciones de financiamiento y conflicto de interés agregadas (§7 del manuscrito).
 5. ✅ Dirección de contacto personal quitada de los scripts 01 y 02 y de `data/raw/fetch_manifest.json`; ahora se usa la variable `RESEARCH_CONTACT_EMAIL`. Sigue en el historial de git.
-6. Reemplazar `[ZENODO_DOI_PENDING]` cuando se emita el DOI.
+6. ✅ DOI de Zenodo incorporado: `10.5281/zenodo.25668765`.
 
 **Para v1.1 o antes de enviar a una revista**
 1. Auditoría humana de los 53 estudios y de las 100 exclusiones, con el script 06.

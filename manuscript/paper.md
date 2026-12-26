@@ -3,6 +3,7 @@
 **Author:** Daniel Tommasi  
 **Affiliation:** VR.AR Open XR Research Initiative  
 **Protocol Version:** v1.1 (frozen pre-extraction; `PROTOCOL.md`)  
+**DOI:** https://doi.org/10.5281/zenodo.25668765  
 **Repository:** https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit  
 **Companion page (planned, not yet online):** https://vr.ar/research/hmd-cybersickness-matrix  
 
@@ -432,7 +433,7 @@ Extraction operated over deterministically generated 24 KB full-text excerpts (`
 
 All curated datasets, validation reports, analysis scripts, extraction prompts, JSON schemas, and publication-grade figures (PNG and vector SVG) are openly available at:
 - **GitHub Repository:** https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit (Datasets B–C and manuscript: `CC BY 4.0`; Dataset A `hmd_specs_2020_2026.csv` and `hmd_specs_provenance.csv`: `CC BY-SA 4.0`; source code: `MIT`). Terms and third-party exceptions are detailed in `LICENSE` and `DATA_LICENSE.md`.
-- **Permanent Archival Deposit:** `[ZENODO_DOI_PENDING]` (v1.0; to be minted on deposit).
+- **Permanent Archival Deposit:** https://doi.org/10.5281/zenodo.25668765 (Zenodo, v1.0).
 - **Companion Web Page (planned; not online at the time of this version):** https://vr.ar/research/hmd-cybersickness-matrix
 
 Copyrighted full-text XML/PDF source files and intermediate batch excerpts are excluded from public redistribution via `.gitignore` in compliance with publisher and repository licensing; exact API retrieval parameters and candidate identifiers (`data/raw/candidates_dedup.csv`) are archived so that the corpus can be re-retrieved. The analysis (`scripts/05_analyze_and_plot.py`) reproduces every table and figure from the published CSV files. The LLM extraction step is not deterministic, and re-running the validation and kin-cluster scripts requires the unpublished batch files.

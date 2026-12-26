@@ -2,9 +2,9 @@
 
 An open PRISMA-ScR scoping review and evidence matrix. It audits which head-mounted displays (HMDs) open-access cybersickness studies use, how completely they report hardware configuration, and how they score symptoms.
 
-**Version:** 1.0 · **Author:** Daniel Tommasi · **DOI:** `[ZENODO_DOI_PENDING]`
+**Version:** 1.0 · **Author:** Daniel Tommasi · **DOI:** [10.5281/zenodo.25668765](https://doi.org/10.5281/zenodo.25668765)
 
-[Manuscript](manuscript/paper.md) · [Executive brief (ES/EN)](manuscript/vr_ar_executive_brief.md) · [Protocol](PROTOCOL.md) · [Audit report (in Spanish)](audit/opus_final_audit.md)
+[Manuscript](manuscript/paper.md) ([PDF](manuscript/vr_ar_hmd_cybersickness_audit_v1.0.pdf)) · [Executive brief (ES/EN)](manuscript/vr_ar_executive_brief.md) · [Protocol](PROTOCOL.md) · [Audit report (in Spanish)](audit/opus_final_audit.md)
 
 > **Validation status.** The data were extracted with LLM assistance and passed automated validation and a cross-model audit. **They have not been audited by humans.** A frozen random 20% sample is included so that independent raters can do so; see [Contributing a human audit](#contributing-a-human-audit).
 
@@ -36,7 +36,7 @@ Scores are summarized descriptively within homogeneous strata. **They do not sup
 ├── scripts/                         Retrieval, screening, validation, analysis
 ├── results/                         Generated tables, figures, summary metrics
 ├── audit/                           Validation reports, samples, audit report
-├── manuscript/                      Paper and executive brief
+├── manuscript/                      Paper (Markdown and PDF) and executive brief
 └── tests/                           Pipeline tests
 ```
 
@@ -90,7 +90,7 @@ Quotes and abstracts from third-party papers remain the property of their rights
 
 ## Citation
 
-> Tommasi, D. (2026). *Hardware Reporting Opacity, Optical Lag, and Psychometric Fragmentation in Open-Access Head-Mounted Display Cybersickness Research (2020–2026): A PRISMA-ScR Scoping Review and Open Evidence Matrix* (Version 1.0). Zenodo. `[ZENODO_DOI_PENDING]`
+> Tommasi, D. (2026). *Hardware Reporting Opacity, Optical Lag, and Psychometric Fragmentation in Open-Access Head-Mounted Display Cybersickness Research (2020–2026): A PRISMA-ScR Scoping Review and Open Evidence Matrix* (Version 1.0). Zenodo. https://doi.org/10.5281/zenodo.25668765
 
 ```bibtex
 @misc{tommasi2026hmd_cybersickness_matrix,
@@ -99,7 +99,7 @@ Quotes and abstracts from third-party papers remain the property of their rights
   year      = {2026},
   publisher = {Zenodo},
   version   = {1.0},
-  doi       = {[ZENODO_DOI_PENDING]},
+  doi       = {10.5281/zenodo.25668765},
   url       = {https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit}
 }
 ```
