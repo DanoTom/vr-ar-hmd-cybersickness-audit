@@ -882,3 +882,17 @@ sensics_zsight,display_type,micro_oled,secondary,https://www.vrsolutions.vn/blog
 sensics_zsight,passthrough_type,none,secondary,https://www.vrsolutions.vn/blogs/vr-product/sensics,Professional opaque VR HMD with single/dual HDMI/DVI inputs,2026-12-26
 sensics_zsight,source_url,NR,derived,,,2026-12-26
 sensics_zsight,spec_notes,"Familia profesional tethered PCVR con variantes (SXGA 1280x1024 vs zSight 1920 1920x1200): resolución, FOV, peso, frecuencia e IPD dejados en NR al no especificar variante el estudio fuente. Sin registro hmdq.",derived,,,2026-12-26
+htc_vive_pre,manufacturer,HTC,derived,,Nombre oficial,2026-12-26
+htc_vive_pre,model_name,HTC Vive Pre,derived,,"Edición comercial de desarrolladores (CES 2016, 7,000 unidades)",2026-12-26
+htc_vive_pre,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-26
+htc_vive_pre,release_year,2016,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,"HTC announced Vive Pre at CES [2016] and an additional 7,000 developer units",2026-12-26
+htc_vive_pre,lens_type,fresnel,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,Fresnel lenses were retained,2026-12-26
+htc_vive_pre,display_type,oled,secondary,https://roadtovr.com/history-of-vr-at-ces-2017-2016-2014-2013-vr-next-phase-begins/,Mura correction ... OLED display panels,2026-12-26
+htc_vive_pre,res_w_px,1080,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,"2160 x 1200, 1080 x 1200 per eye",2026-12-26
+htc_vive_pre,res_h_px,1200,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,"2160 x 1200, 1080 x 1200 per eye",2026-12-26
+htc_vive_pre,refresh_rates_supported_hz,90,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,90 Hz refresh and a low-persistence global display,2026-12-26
+htc_vive_pre,fov_claimed_deg,110,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,About 110 degrees (axis unspecified),2026-12-26
+htc_vive_pre,fov_claimed_axis,unspecified,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,About 110 degrees (axis unspecified),2026-12-26
+htc_vive_pre,ipd_mechanism,continuous_mechanical,secondary,https://xinreality.com/wiki/HTC_Vive_Developer_Editions,The manual documents two face-cushion sizes and an IPD knob,2026-12-26
+htc_vive_pre,source_url,NR,derived,,,2026-12-26
+htc_vive_pre,spec_notes,"Kit de desarrolladores pre-lanzamiento (CES 2016, 7,000 unidades), análogo a oculus_rift_dk2. Incorpora cámara frontal de passthrough (tipo color/gris sin verificar: NR, no es none). Peso, rango físico de IPD y registro hmdq propio NR.",derived,,,2026-12-26
