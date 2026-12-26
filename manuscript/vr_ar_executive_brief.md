@@ -1,6 +1,6 @@
 # Open XR Cybersickness Matrix (2020–2026) — Executive Brief (ES / EN)
 
-> **Companion Web Page (planned, not yet online):** `https://vr.ar/research/hmd-cybersickness-matrix`  
+> **Companion Web Page:** https://vr.ar/research/hmd-cybersickness-matrix (ES: https://vr.ar/investigacion/mareo-visores-vr)  
 > **Full Manuscript:** `manuscript/paper.md`  
 > **Open Repository:** https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit  
 > **Author / Initiative:** Daniel Tommasi · VR.AR Open XR Research Initiative  
