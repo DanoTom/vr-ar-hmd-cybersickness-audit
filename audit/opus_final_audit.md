@@ -21,6 +21,7 @@
 | 5 | 10,223 participantes | Suma correcta, pero cuenta dos veces cohortes emparentadas | Se agrega **9,987** sin duplicados confirmados |
 | 6 | `stage3b_downloaded: 594` en `summary_metrics.json` | 593 | Bug corregido en el script 05 y JSON regenerado |
 | 7 | El momento de medición "altera drásticamente" el FMS | Cada media sale de 3 estudios distintos, sin superposición | Afirmación retirada |
+| 8 | El script 06 daba "GO (PASS)" con la planilla humana vacía | Las celdas sin completar se ignoraban | Ahora responde "INCOMPLETO", sin veredicto, y hay tests que lo cubren |
 
 **Validación y transparencia**
 
@@ -43,7 +44,7 @@
 | `rci_pct` y `NA` por aplicabilidad | 0 discrepancias al recalcular |
 | Identificadores | 264/264 resuelven: 248 DOI en Crossref, 1 en doi.org (`S177`) y 15 arXiv |
 | Citas literales contra 264 textos re-descargados | Hardware 710/710 · resultados 710/710 (703 continuas, 5 por segmentos, 2 cotejadas a mano) · reporte 163/163 |
-| Reproducción | El script 05 regeneró las 11 tablas y el JSON originales idénticos; pasan 114 controles del texto corregido contra los datos y 10/10 tests |
+| Reproducción | El script 05 regeneró las 11 tablas y el JSON originales idénticos; pasan 114 controles del texto corregido contra los datos y 12/12 tests |
 
 **Límite:** esto prueba que las citas existen y que las cuentas cierran. No prueba que cada pasaje se haya interpretado bien.
 

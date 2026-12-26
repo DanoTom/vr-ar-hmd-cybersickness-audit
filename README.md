@@ -76,7 +76,7 @@ Complete the empty `human_*` columns in `audit/human_audit_sample_20pct.csv` (53
 python3 scripts/06_compute_interrater.py --evaluate audit/human_audit_sample_20pct.csv
 ```
 
-The script reports Cohen's κ, Gwet's AC1, ICC(2,1), and numerical agreement. Results are planned for v1.1. Please report data errors through GitHub Issues, citing the `study_id`.
+The script reports Cohen's κ, Gwet's AC1, ICC(2,1), and numerical agreement. It gives a Stop/Go verdict only when every rating cell is filled (use `NR` or `NA` where applicable). Results are planned for v1.1. Please report data errors through GitHub Issues, citing the `study_id`.
 
 ## Licenses
 

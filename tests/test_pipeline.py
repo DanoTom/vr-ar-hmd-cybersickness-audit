@@ -168,5 +168,49 @@ class Pipeline(unittest.TestCase):
                 self.assertIn("hmdgdb", prov[r["hmd_id"], "fov_h_rendered_hmdq_deg"]["source_url"])
 
 
+class InterraterTest(unittest.TestCase):
+    """El veredicto Stop/Go exige la planilla humana completa."""
+
+    def evaluate(self, change):
+        import contextlib
+        import importlib.util
+        import io
+
+        spec = importlib.util.spec_from_file_location("interrater", ROOT / "scripts/06_compute_interrater.py")
+        mod = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(mod)
+        with (ROOT / "audit/human_audit_sample_20pct.csv").open(encoding="utf-8", newline="") as f:
+            rows = list(csv.DictReader(f))
+        for r in rows:
+            for ai, human in mod.CAT_FIELDS + mod.NUM_FIELDS:
+                r[human] = r[ai]
+        change(rows)
+        with tempfile.TemporaryDirectory() as d:
+            p = Path(d) / "s.csv"
+            with p.open("w", encoding="utf-8", newline="") as f:
+                w = csv.DictWriter(f, fieldnames=list(rows[0]))
+                w.writeheader()
+                w.writerows(rows)
+            with contextlib.redirect_stdout(io.StringIO()):
+                return mod.evaluate_audit(p, None)
+
+    def test_blank_or_partial_sheet_never_passes(self):
+        def blank(rows):
+            for r in rows:
+                r.update({k: "" for k in r if k.startswith("human_")})
+
+        self.assertEqual(self.evaluate(blank), 2)
+        self.assertEqual(self.evaluate(lambda rows: rows[0].update(human_design_type="")), 2)
+
+    def test_complete_sheet_gets_a_verdict(self):
+        self.assertEqual(self.evaluate(lambda rows: None), 0)
+
+        def disagree(rows):
+            for r in rows[:20]:
+                r["human_n_total_analyzed"] = "99999"
+
+        self.assertEqual(self.evaluate(disagree), 1)
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)

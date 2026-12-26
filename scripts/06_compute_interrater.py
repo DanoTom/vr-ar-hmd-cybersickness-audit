@@ -226,9 +226,19 @@ def evaluate_audit(csv_path: Path, out_json: Path | None) -> int:
         icc_str = f"{icc:.3f}" if not math.isnan(icc) else "NA"
         print(f"  {acol:35s} n={total_rated:2d} (num={len(pairs):2d}) | ICC(2,1)={icc_str:>6s} | acc(±0.01)={acc:5.1f}% | {'PASS' if passed else 'AUDIT_100%'}")
 
+    # Sin planilla completa no hay veredicto: una celda vacía no cuenta como acuerdo.
+    missing = {h: n for _, h in CAT_FIELDS + NUM_FIELDS
+               if (n := sum(r.get(h, "").strip() == "" for r in rows)) or not rows}
+    report["missing_human_ratings"] = missing
+    if missing:
+        report["stop_go_pass"] = False
+
     if out_json:
         out_json.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         print(f"\nReporte guardado en {out_json}")
+    if missing:
+        print(f"\nVEREDICTO STOP/GO: INCOMPLETO ({sum(missing.values())} celdas human_* vacías en {len(missing)} columnas; sin veredicto)")
+        return 2
     print(f"\nVEREDICTO STOP/GO: {'GO (PASS)' if report['stop_go_pass'] else 'STOP (AUDITAR COLUMNAS FALLIDAS AL 100%)'}")
     return 0 if report["stop_go_pass"] else 1
 
