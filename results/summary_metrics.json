@@ -32,9 +32,10 @@
       }
     ],
     "stage3b_scope": 594,
-    "stage3b_downloaded": 594,
+    "stage3b_downloaded": 593,
     "stage3b_passed": 332,
-    "stage3b_no_commercial_hmd_model_omitted": 46,
+    "stage3b_no_commercial_hmd_model_rule_flagged": 46,
+    "stage3b_no_commercial_hmd_model_omission_upheld": 24,
     "excluded_after_fine_reading": 68,
     "included_studies": 264,
     "included_arm_rows": 710

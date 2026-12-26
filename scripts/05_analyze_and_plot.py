@@ -8,7 +8,8 @@ Entradas:
   - data/raw/candidates_dedup.csv (trazabilidad PRISMA-ScR 3,021)
   - data/screening_log.csv (embudo determinista 594 -> 332)
   - data/extracted/batch_*_extracted.json (motivos de los 68 excluidos tras lectura fina)
-  - audit/no_commercial_hmd_audit.csv (46 estudios con omisión total de modelo de HMD)
+  - audit/no_commercial_hmd_audit.csv (46 registros marcados por regla como "modelo omitido")
+  - audit/no_commercial_hmd_llm_adjudication.csv (segunda lectura de esos 46; sin verificación humana)
   - audit/validation_report_full_b01_b17.json (alertas psicométricas y de hardware)
 
 Salidas:
@@ -82,6 +83,12 @@ plt.rcParams.update({
     "savefig.dpi": 300,
     "svg.fonttype": "none",
 })
+
+
+def count_adjudicated_omissions() -> int:
+    """Registros marcados por regla que la segunda lectura confirmó como HMD sin modelo identificable."""
+    adj = pd.read_csv(ROOT / "audit" / "no_commercial_hmd_llm_adjudication.csv", dtype=str, keep_default_na=False)
+    return int((adj["llm_adjudication"] == "hmd_exposure_model_not_identified").sum())
 
 
 def to_num(series):
@@ -206,6 +213,7 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
     sc_reasons = screen["exclusion_reason"].value_counts().to_dict()
     no_hmd_omitted = int((no_hmd["class"] == "b_model_omitted").sum())
     no_hmd_other = int((no_hmd["class"] == "c_other_display").sum())
+    no_hmd_adjudicated = count_adjudicated_omissions()
     n_dl_fail = int(sc_reasons.get("download_failed", 0))
 
     prisma_steps = [
@@ -219,7 +227,7 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
         ("reports_downloaded_and_parsed", int(len(screen) - n_dl_fail), "464 EPMC JATS XML + 129 arXiv PDF"),
         ("excluded_stage3b_review_protocol", int(sc_reasons.get("review_survey_or_protocol", 0)), "Deterministic screen: review/survey/meta-analysis/protocol"),
         ("excluded_stage3b_no_target_scale", int(sc_reasons.get("no_valid_scale", 0)), "Deterministic screen: no SSQ/VRSQ/FMS/CSQ-VR/MISC/MSAQ in body"),
-        ("excluded_stage3b_no_commercial_hmd", int(sc_reasons.get("no_commercial_hmd", 0)), f"{no_hmd_omitted} omitted HMD model name + {no_hmd_other} non-HMD displays"),
+        ("excluded_stage3b_no_commercial_hmd", int(sc_reasons.get("no_commercial_hmd", 0)), f"{no_hmd_omitted} rule-flagged as HMD model not found ({no_hmd_adjudicated} upheld on LLM re-reading) + {no_hmd_other} rule-flagged as other displays"),
         ("passed_to_fulltext_extraction", int(sc_counts.get("pass_to_extraction", 0)), "17 extraction batches (24 KB prioritized snippets)"),
         ("excluded_after_fine_reading", int(len(excl_df)), "Detailed breakdown in prisma_exclusions_fine_reading.csv"),
         ("included_studies_final", int(len(studies)), f"{len(arms)} arm×instrument×timing rows; 0 rejected; 0 quarantined"),
@@ -260,7 +268,7 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
     n_hmd_unspec_pool = ec.get("HMD model unspecified (brand-only or omitted)", 0) + ec.get("Multiple HMDs pooled unstratified across arms", 0)
     draw_box(5.95, 7.20, 3.9, 1.15, "Not Retrieved / Out of Scope\nn = 2,427\n• Paywall / Bronze OA: 1,155\n• Other publisher OA (non-EPMC/arXiv): 1,272", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
     draw_box(5.95, 5.68, 3.9, 0.85, "Download Failed\nn = 1\n• EPMC HTTP 500 (PMC11324333)", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
-    draw_box(5.95, 3.68, 3.9, 1.25, "Excluded in Stage 3B (n = 261)\n• Review / protocol: 65\n• No target scale in body: 138\n• No commercial HMD: 58\n  (46 omitted model name)", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
+    draw_box(5.95, 3.68, 3.9, 1.25, "Excluded in Stage 3B (n = 261)\n• Review / protocol: 65\n• No target scale in body: 138\n• No commercial HMD: 58\n  (46 rule-flagged as model not\n  found; 24 upheld on re-reading)", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
     draw_box(5.95, 1.65, 3.9, 1.45,
              f"Excluded After Fine Reading (n = {len(excl_df)})\n"
              f"• No validated target scale: {ec.get('No validated target scale administered / binary ML only', 0)}\n"
@@ -305,9 +313,10 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
         "paywall_and_bronze_oa": int(len(paywall_df)),
         "top_unretrievable_publishers": pub_counts.head(5)[["publisher_clean", "total", "pct_of_unretrievable"]].to_dict("records"),
         "stage3b_scope": int(len(screen)),
-        "stage3b_downloaded": int(len(screen) - sc_counts.get("exclude_download_failed", 0)),
+        "stage3b_downloaded": int(len(screen) - n_dl_fail),
         "stage3b_passed": int(sc_counts.get("pass_to_extraction", 0)),
-        "stage3b_no_commercial_hmd_model_omitted": no_hmd_omitted,
+        "stage3b_no_commercial_hmd_model_rule_flagged": no_hmd_omitted,
+        "stage3b_no_commercial_hmd_model_omission_upheld": no_hmd_adjudicated,
         "excluded_after_fine_reading": int(len(excl_df)),
         "included_studies": int(len(studies)),
         "included_arm_rows": int(len(arms)),
@@ -563,13 +572,13 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
         ("no_total_score_printed_NO_SCORE", int(no_score_arms["study_id"].nunique()), int(len(no_score_arms)),
          "Subscales only, qualitative summaries, external supplement CSV, or PDF table omission"),
         ("REFRESH_NOT_SUPPORTED", len(ref_not_sup_sids), int(val_rep["summary"]["codes"].get("warning:REFRESH_NOT_SUPPORTED", 0)),
-         f"Configured Hz incompatible with Dataset A specs for stated HMD: {', '.join(ref_not_sup_sids)}"),
+         f"Extracted Hz not listed for the stated HMD in Dataset A (see audit/opus_final_audit.md): {', '.join(ref_not_sup_sids)}"),
         ("REP_ZERO_OUTSIDE_SNIPPET", len(rep_out_sids), int(val_rep["summary"]["codes"].get("warning:REP_ZERO_OUTSIDE_SNIPPET", 0)),
          "Coverage guardrail hits outside 24 KB snippet (mostly intro/background or FPS=First-Person Shooter)"),
         ("kin_cluster_overlap_flagged", int(len(kin_studies)), int(kin_studies["kin_cluster_id"].nunique()),
-         f"{len(kin_studies)} studies grouped into {kin_studies['kin_cluster_id'].nunique()} Level-3 kin clusters (KC01–KC07) for 100% human audit"),
-        ("stage3b_hmd_model_omitted_completely", omitted_hmd_n, omitted_hmd_n,
-         "Empirical VR cybersickness papers in Stage 3B that never named any commercial HMD model (audit/no_commercial_hmd_audit.csv)"),
+         f"{len(kin_studies)} studies grouped into {kin_studies['kin_cluster_id'].nunique()} Level-3 kin clusters (KC01–KC07); human verification pending"),
+        ("stage3b_hmd_model_not_identified", count_adjudicated_omissions(), count_adjudicated_omissions(),
+         f"HMD-exposure studies with no identifiable model after LLM re-reading of the {omitted_hmd_n} rule-flagged Stage 3B records (audit/no_commercial_hmd_llm_adjudication.csv; no human verification)"),
     ]
     anom_df = pd.DataFrame(anom_rows, columns=["anomaly_type", "n_studies", "n_rows_or_clusters", "description"])
     anom_df.to_csv(OUT_TAB / "rq2_psychometric_and_reporting_anomalies.csv", index=False)
