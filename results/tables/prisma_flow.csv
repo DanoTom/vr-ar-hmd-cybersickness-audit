@@ -1,0 +1,15 @@
+stage,count,notes
+records_raw_api,3562,"OpenAlex (2,974) + Europe PMC (466) + arXiv (122)"
+duplicates_removed_l1_l2,541,DOI / arXiv-DOI / PMCID / Title+Author deduplication
+records_deduplicated,3021,Unique English records 2020–2026 in candidates_dedup.csv
+reports_not_retrieved_paywall_bronze,1155,"Paywall/Closed (1,055) + Bronze OA WAF risk (100)"
+reports_out_of_v1_1_structured_oa_scope,1272,Heterogeneous publisher OA PDFs/landings outside EPMC JATS + arXiv
+reports_in_stage3b_scope,594,100% EPMC JATS XML (465) + arXiv direct PDF (129)
+reports_download_failed,0,EPMC HTTP 500 (PMC11324333)
+reports_downloaded_and_parsed,594,464 EPMC JATS XML + 129 arXiv PDF
+excluded_stage3b_review_protocol,0,Deterministic screen: review/survey/meta-analysis/protocol
+excluded_stage3b_no_target_scale,0,Deterministic screen: no SSQ/VRSQ/FMS/CSQ-VR/MISC/MSAQ in body
+excluded_stage3b_no_commercial_hmd,0,46 omitted HMD model name + 12 non-HMD displays
+passed_to_fulltext_extraction,332,17 extraction batches (24 KB prioritized snippets)
+excluded_after_fine_reading,68,Detailed breakdown in prisma_exclusions_fine_reading.csv
+included_studies_final,264,710 arm×instrument×timing rows; 0 rejected; 0 quarantined

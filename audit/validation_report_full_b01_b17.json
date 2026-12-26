@@ -1,0 +1,4037 @@
+{
+ "summary": {
+  "compiled": 264,
+  "rejected": [],
+  "arms": 710,
+  "quarantined_arms": 0,
+  "pending": [
+   "S005",
+   "S008",
+   "S017",
+   "S022",
+   "S028",
+   "S029",
+   "S037",
+   "S038",
+   "S040",
+   "S051",
+   "S053",
+   "S060",
+   "S064",
+   "S066",
+   "S067",
+   "S069",
+   "S071",
+   "S076",
+   "S078",
+   "S080",
+   "S082",
+   "S088",
+   "S100",
+   "S105",
+   "S112",
+   "S117",
+   "S124",
+   "S125",
+   "S134",
+   "S137",
+   "S138",
+   "S146",
+   "S149",
+   "S158",
+   "S159",
+   "S161",
+   "S169",
+   "S174",
+   "S178",
+   "S179",
+   "S187",
+   "S198",
+   "S203",
+   "S212",
+   "S215",
+   "S223",
+   "S229",
+   "S239",
+   "S241",
+   "S256",
+   "S266",
+   "S269",
+   "S275",
+   "S280",
+   "S284",
+   "S294",
+   "S304",
+   "S305",
+   "S308",
+   "S309",
+   "S310",
+   "S319",
+   "S320",
+   "S321",
+   "S322",
+   "S326",
+   "S328",
+   "S332"
+  ],
+  "codes": {
+   "warning:NO_SCORE": 169,
+   "warning:REFRESH_NOT_SUPPORTED": 6,
+   "warning:REP_ZERO_OUTSIDE_SNIPPET": 23,
+   "warning:SSQ_AMBIGUOUS": 296
+  }
+ },
+ "studies": {
+  "S001": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S002": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S003": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S004": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S006": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S007": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S009": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S010": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S011": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S012": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S013": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S014": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S015": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S016": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_render_fps_or_reprojection: 2 menciones fuera del extracto"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 6 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S018": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S019": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S020": {
+   "file": "batch_01_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S021": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S023": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S024": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S025": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_display_mode_vr_mr: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S026": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S027": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S030": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S031": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S032": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S033": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S034": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S035": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S036": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S039": {
+   "file": "batch_02_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S041": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S042": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S043": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S044": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S045": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S046": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S047": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S048": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S049": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S050": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S052": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S054": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S055": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S056": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S057": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S058": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/FMS/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/FMS/post_absolute"
+    }
+   ]
+  },
+  "S059": {
+   "file": "batch_03_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S061": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S062": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S063": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S065": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S068": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S070": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S072": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S073": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_display_mode_vr_mr: 1 menciones fuera del extracto"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_render_fps_or_reprojection: 2 menciones fuera del extracto"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 6 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S074": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_render_fps_or_reprojection: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S075": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S077": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S079": {
+   "file": "batch_04_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S081": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A7/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A8/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_render_fps_or_reprojection: 32 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S083": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S084": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S085": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S086": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S087": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S089": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/in_situ_mean"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/FMS/in_situ_mean"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/FMS/in_situ_mean"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_display_mode_vr_mr: 2 menciones fuera del extracto"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 19 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S090": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S091": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S092": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S093": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S094": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/in_situ_mean"
+    }
+   ]
+  },
+  "S095": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_display_mode_vr_mr: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S096": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S097": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S098": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_render_fps_or_reprojection: 2 menciones fuera del extracto"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 2 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S099": {
+   "file": "batch_05_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S101": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S102": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S103": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S104": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S106": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S107": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S108": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A5/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A6/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A7/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A7/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A8/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A8/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S109": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "REFRESH_NOT_SUPPORTED",
+     "detail": "A1/SSQ/delta_post_minus_pre: 72 Hz no figura en 80"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "REFRESH_NOT_SUPPORTED",
+     "detail": "A2/SSQ/delta_post_minus_pre: 72 Hz no figura en 80"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "REFRESH_NOT_SUPPORTED",
+     "detail": "A3/SSQ/delta_post_minus_pre: 72 Hz no figura en 80"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "REFRESH_NOT_SUPPORTED",
+     "detail": "A4/SSQ/delta_post_minus_pre: 72 Hz no figura en 80"
+    }
+   ]
+  },
+  "S110": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S111": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S113": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S114": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_refresh_configured: 5 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S115": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S116": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_display_mode_vr_mr: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S118": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S119": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/in_situ_mean"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/in_situ_peak"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/FMS/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/FMS/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/FMS/in_situ_mean"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/FMS/in_situ_peak"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/FMS/post_absolute"
+    }
+   ]
+  },
+  "S120": {
+   "file": "batch_06_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S121": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S122": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S123": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S126": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S127": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S128": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S129": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S130": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S131": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S132": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S133": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S135": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S136": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S139": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S140": {
+   "file": "batch_07_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S141": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S142": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S143": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S144": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S145": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S147": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S148": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S150": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S151": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S152": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S153": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S154": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S155": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S156": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S157": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S160": {
+   "file": "batch_08_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S162": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S163": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S164": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S165": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S166": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S167": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S168": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S170": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S171": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S172": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S173": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_refresh_configured: 1 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S175": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S176": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S177": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S180": {
+   "file": "batch_09_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S181": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S182": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S183": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A7/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A8/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S184": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S185": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S186": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S188": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S189": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S190": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S191": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S192": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S193": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S194": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S195": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S196": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S197": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S199": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S200": {
+   "file": "batch_10_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S201": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S202": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S204": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S205": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S206": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S207": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S208": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S209": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S210": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S211": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S213": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S214": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S216": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S217": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S218": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S219": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S220": {
+   "file": "batch_11_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S221": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S222": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S224": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S225": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S226": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S227": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S228": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S230": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S231": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S232": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S233": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S234": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S235": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S236": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S237": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_refresh_configured: 4 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S238": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S240": {
+   "file": "batch_12_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S242": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S243": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S244": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S245": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S246": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S247": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S248": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S249": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S250": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S251": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S252": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S253": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 19 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S254": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REFRESH_NOT_SUPPORTED",
+     "detail": "A1/SSQ/post_absolute: 60 Hz no figura en 72|90|120"
+    }
+   ]
+  },
+  "S255": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A5/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A6/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S257": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S258": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S259": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S260": {
+   "file": "batch_13_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S261": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S262": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S263": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S264": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S265": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_refresh_configured: 5 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S267": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S268": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S270": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S271": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S272": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S273": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S274": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S276": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S277": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S278": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S279": {
+   "file": "batch_14_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S281": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S282": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_optics_eye_relief_fov: 2 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S283": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S285": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S286": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S287": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S288": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S289": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S290": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S291": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S292": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S293": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S295": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S296": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S297": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S298": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S299": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/CSQ_VR/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/CSQ_VR/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S300": {
+   "file": "batch_15_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/CSQ_VR/pre_baseline"
+    }
+   ]
+  },
+  "S301": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S302": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "REFRESH_NOT_SUPPORTED",
+     "detail": "A1/SSQ/post_absolute: 90 Hz no figura en 80"
+    }
+   ]
+  },
+  "S303": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/MISC/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/MISC/in_situ_final"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/MISC/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/MISC/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/MISC/in_situ_final"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/MISC/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S306": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S307": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S311": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S312": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S313": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S314": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S315": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S316": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/delta_post_minus_pre"
+    }
+   ]
+  },
+  "S317": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S318": {
+   "file": "batch_16_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S323": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A5/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A6/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A7/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A8/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S324": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    }
+   ]
+  },
+  "S325": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A1/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A2/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/VRSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A3/VRSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/VRSQ/pre_baseline"
+    },
+    {
+     "severity": "warning",
+     "code": "NO_SCORE",
+     "detail": "A4/VRSQ/post_absolute"
+    }
+   ]
+  },
+  "S327": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S329": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "REP_ZERO_OUTSIDE_SNIPPET",
+     "detail": "rep_render_fps_or_reprojection: 2 menciones fuera del extracto"
+    }
+   ]
+  },
+  "S330": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": []
+  },
+  "S331": {
+   "file": "batch_17_extracted.json",
+   "status": "compiled",
+   "findings": [
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A1/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A2/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A3/SSQ/post_absolute"
+    },
+    {
+     "severity": "warning",
+     "code": "SSQ_AMBIGUOUS",
+     "detail": "A4/SSQ/post_absolute"
+    }
+   ]
+  }
+ }
+}

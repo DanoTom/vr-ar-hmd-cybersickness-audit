@@ -665,7 +665,7 @@
         "rep_ergonomics_accessories_weight": 0,
         "rep_mtp_latency_measured": false,
         "quote_reporting_evidence": {
-          "rep_display_mode_vr_mr": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [2021]."
+          "rep_display_mode_vr_mr": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [20,21]."
         }
       },
       "arms": [
@@ -692,7 +692,7 @@
           "score_median": "NR",
           "score_iqr": "NR",
           "score_source_location": "table",
-          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [2021].",
+          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [20,21].",
           "quote_outcome": "Per-condition medians (IQRs) for the 4 cells are available in Table 3.",
           "score_se_raw": "NR",
           "score_q1_raw": "NR",
@@ -721,7 +721,7 @@
           "score_median": "NR",
           "score_iqr": "NR",
           "score_source_location": "table",
-          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [2021].",
+          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [20,21].",
           "quote_outcome": "Per-condition medians (IQRs) for the 4 cells are available in Table 3.",
           "score_se_raw": "NR",
           "score_q1_raw": "NR",
@@ -750,7 +750,7 @@
           "score_median": "NR",
           "score_iqr": "NR",
           "score_source_location": "table",
-          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [2021].",
+          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [20,21].",
           "quote_outcome": "Per-condition medians (IQRs) for the 4 cells are available in Table 3.",
           "score_se_raw": "NR",
           "score_q1_raw": "NR",
@@ -779,7 +779,7 @@
           "score_median": "NR",
           "score_iqr": "NR",
           "score_source_location": "table",
-          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [2021].",
+          "quote_hardware": "This study used the Meta Quest 3 (Meta Platforms, Inc) HMD for presenting both VR and MR conditions [20,21].",
           "quote_outcome": "Per-condition medians (IQRs) for the 4 cells are available in Table 3.",
           "score_se_raw": "NR",
           "score_q1_raw": "NR",

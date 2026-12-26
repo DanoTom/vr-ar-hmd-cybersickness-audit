@@ -1,0 +1,10 @@
+reason_group,n_studies,raw_categories,study_ids,pct_of_excluded
+No validated target scale administered / binary ML only,19,excluded_ml_binarized_no_quantitative_scale_outcome; excluded_no_validated_scale,"S017, S029, S037, S060, S064, S067, S078, S082, S134, S146, S169, S178, S179, S187, S215, S229, S294, S305, S309",27.9
+Secondary ML / data re-analysis without new HMD collection,9,excluded_secondary_analysis_no_new_data; excluded_secondary_analysis_no_scale_scores; excluded_secondary_ml_no_hmd_experiment; excluded_secondary_ml_no_new_data_or_hmd,"S100, S112, S117, S125, S319, S321, S326, S328, S332",13.2
+HMD model unspecified (brand-only or omitted),8,excluded_unspecified_hmd_and_no_scale_score; excluded_unspecified_hmd_model,"S028, S080, S138, S174, S212, S280, S310, S320",11.8
+Multiple HMDs pooled unstratified across arms,8,excluded_unstratified_hmd; excluded_unstratified_hmd_and_no_scale_score,"S005, S038, S069, S088, S159, S223, S256, S266",11.8
+Protocol / WIP without empirical outcome data,7,excluded_protocol_no_empirical_data; excluded_wip_protocol_no_empirical_outcomes,"S008, S040, S105, S158, S241, S269, S322",10.3
+Sample size below threshold (N < 5),6,excluded_sample_size_below_5,"S066, S203, S239, S275, S284, S304",8.8
+"Smartphone-encased VR only (e.g., Samsung Gear VR)",5,excluded_smartphone_vr_only,"S022, S051, S053, S198, S308",7.4
+"Non-HMD display (CAVE, curved TV, trackers only)",4,excluded_no_commercial_hmd; excluded_no_hmd,"S124, S137, S149, S161",5.9
+Non-empirical review or network simulation,2,excluded_non_empirical_review; excluded_non_empirical_simulation,"S071, S076",2.9
