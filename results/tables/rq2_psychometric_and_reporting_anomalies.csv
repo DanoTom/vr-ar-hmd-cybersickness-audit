@@ -1,11 +1,11 @@
 anomaly_type,n_studies,n_rows_or_clusters,description
-SSQ_unspecified_ambiguous,121,296,59.6% of 203 SSQ studies omit scoring formula (auto-excluded from RQ3)
+SSQ_unspecified_ambiguous,101,260,50.0% of 202 SSQ studies omit scoring formula (auto-excluded from RQ3)
 SSQ_double_weighted_gt_235.62,2,3,"Double-weighted SSQ scores exceeding Kennedy max 235.62: S133, S175"
 SSQ_subscale_sum_misweighted_0_651.84,1,2,Explicitly sums weighted subscales instead of Kennedy x3.74: S132
-SSQ_other_documented_nonstandard,18,44,"Non-standard SSQ variants (0–179.52, 5-pt Likert, log10-transformed, pediatric CSSQ/Peds SSQ, double-weighted)"
+SSQ_other_documented_nonstandard,21,47,"Non-standard SSQ variants (0–179.52, 5-pt Likert, log10-transformed, pediatric CSSQ/Peds SSQ, double-weighted)"
 figure_only_unextractable,51,142,Quantitative outcomes plotted exclusively in figures without printed values
-no_total_score_printed_NO_SCORE,70,169,"Subscales only, qualitative summaries, external supplement CSV, or PDF table omission"
-REFRESH_NOT_SUPPORTED,3,6,"Extracted Hz not listed for the stated HMD in Dataset A (see audit/opus_final_audit.md): S109, S254, S302"
+no_total_score_printed_NO_SCORE,67,156,"Subscales only, qualitative summaries, external supplement CSV, or PDF table omission"
+REFRESH_NOT_SUPPORTED,2,5,"Extracted Hz not listed for the stated HMD in Dataset A (see audit/opus_final_audit.md): S109, S302"
 REP_ZERO_OUTSIDE_SNIPPET,18,23,Coverage guardrail hits outside 24 KB snippet (mostly intro/background or FPS=First-Person Shooter)
 kin_cluster_overlap_flagged,16,7,16 studies grouped into 7 Level-3 kin clusters (KC01–KC07); human verification pending
 stage3b_hmd_model_not_identified,24,24,HMD-exposure studies with no identifiable model after LLM re-reading of the 46 rule-flagged Stage 3B records (audit/no_commercial_hmd_llm_adjudication.csv; no human verification)

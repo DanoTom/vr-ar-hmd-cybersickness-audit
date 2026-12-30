@@ -138,7 +138,7 @@ El repositorio almacena tres tablas en primera forma normal (`data/`), desacopla
 | `fulltext_url`, `fulltext_format` | url / enum | Enlace directo y formato (`jats_xml` · `pdf` · `html`). |
 | `extraction_model`, `prompt_hash` | string | Modelo utilizado y hash SHA-256 del prompt congelado. |
 | `human_audit_sample` | enum | `random_20pct` · `targeted_outlier` · `kin_check` · `not_sampled`. |
-| `human_audit_status` | enum | `audited_match` · `audited_corrected` · `not_sampled`. |
+| `human_audit_status` | enum | `audited_match` · `audited_corrected` · `not_sampled`. *(Desde la versión 1.1 de los datos: `author_review_match` · `author_review_corrected` · `not_sampled`; ver Sección 11.)* |
 
 ### 5.3 Dataset C: `data/study_arms_outcomes.csv` (`1 fila = 1 brazo × 1 instrumento × 1 timing` — Unidad de RQ3)
 
@@ -219,3 +219,21 @@ Concluido el piloto de volumen de la Etapa 3A (`scripts/01_fetch_corpus.py`, res
    - **arXiv PDF directo (`arxiv_direct_pdf`, no cubiertos en Europe PMC):** **129** candidatos (84 publicaciones *peer-reviewed* con versión verde en arXiv + 45 *preprints*).
    - **Total en alcance de Etapa 3B:** **594 candidatos** (100% del estrato estructurado y abierto).
    - **Trazabilidad PRISMA-ScR intacta:** Los **3,021** candidatos deduplicados se preservan íntegramente en `data/raw/candidates_dedup.csv` para documentar en el diagrama PRISMA-ScR todos los registros no incluidos en el estrato de texto completo auditable (`1,109` Gold/Diamond/Hybrid/Green OA alojados en sitios editoriales heterogéneos fuera de EPMC/arXiv, `163` OA nominal sin URL directa a PDF, `100` Bronze OA con riesgo WAF y `1,055` bajo *paywall*, desglosados por editorial y año).
+
+## 11. Reglas aclaradas y desvíos en la versión 1.1 de los datos (30/12/2026)
+
+Esta sección se agregó **después** de ver los datos. Las secciones 1 a 10 quedan como estaban.
+
+**Reglas aclaradas.** El prompt dejaba dos decisiones abiertas y la versión 1.0 las había resuelto de las dos formas:
+
+1. **`rep_display_mode_vr_mr`.** Es `1` si el texto llama inmersivo u opaco al entorno, sistema o experiencia que se usó en el experimento, o dice que los participantes estuvieron inmersos en él, o declara *passthrough*, AR o MR. No alcanza con "VR headset", con hablar de la VR inmersiva en general o en otros estudios, ni con un puntaje de inmersión de un cuestionario. Como es una vara baja, todo resultado de `RCI_pct` se informa también sin este indicador.
+2. **`SSQ_kennedy_weighted_0_235.62`.** Corresponde si el texto da los pesos, el factor 3.74 o el máximo de 235.62, o dice que el puntaje se calculó según Kennedy o su procedimiento. No alcanza con citar a Kennedy como origen del cuestionario.
+3. **`n_total_analyzed`.** Es el número final impreso. No se calcula restando. Si los cuestionarios tienen distinto *n*, se deja el total del estudio.
+
+**Desvíos de la Sección 6.2, punto 5.**
+
+- No hubo lectura humana independiente ni a ciegas. Una persona, que es el autor, revisó 509 respuestas de la IA en los 53 estudios de la muestra aleatoria, con la respuesta y los párrafos elegidos por la IA a la vista. No se informan $\kappa$, AC1 ni exactitud, y no se aplica el criterio *Stop/Go*. Método y tiempos: `audit/human_review_v1_1.md`.
+- Los casos `SSQ_unspecified_ambiguous` y el modo de visualización fuera de la muestra los volvió a leer una IA, sin revisión de una persona.
+- La muestra de 100 excluidos y los clusters `kin_cluster_id` siguen sin revisión humana.
+
+**Exclusión posterior.** `S106` se retira porque se publicó en 2018 (DOI 10.1145/3242671.3242704).

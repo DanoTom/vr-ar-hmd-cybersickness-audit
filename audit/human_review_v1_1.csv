@@ -1,0 +1,510 @@
+study_id,batch,question_no,question,answer_shown_es,mark,option_chosen,option_was,resolution,seconds_on_question,seconds_since_previous_save
+S002,trial,1,How many people were analyzed in total?,A) NR: no da un número final de personas analizadas B) 91,chose_between_two,B,second_reading,corrected,,
+S002,trial,2,Which headset was used?,Meta Quest 3,correct,,,kept,,
+S002,trial,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,,
+S002,trial,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,,
+S002,trial,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",No lo dice,correct,,,kept,,
+S002,trial,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,,
+S002,trial,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,,
+S002,trial,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,,
+S002,trial,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,,
+S002,trial,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,,
+S002,trial,11,"Does it mention straps, mounted accessories or mass?",No lo dice,doubtful,,,kept,,
+S002,trial,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,,
+S002,trial,13,How was the scale scored?,"A) No aclara cómo se calculó B) Fórmula de Kennedy (pesos, ×3.74)",chose_between_two,B,second_reading,corrected,,
+S002,trial,14,What total score is printed?,NR: no hay un puntaje total,correct,,,kept,,
+S015,trial,1,How many people were analyzed in total?,89,correct,,,kept,,
+S015,trial,2,Which headset was used?,Oculus Rift CV1,correct,,,kept,,
+S015,trial,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,,
+S015,trial,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,,
+S015,trial,8,Does it report the actual frame rate or reprojection?,Sí lo dice,correct,,,kept,,
+S015,trial,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,,
+S015,trial,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,,
+S015,trial,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,,
+S015,trial,12,Does it measure motion-to-photon latency?,No la midieron,wrong,,,kept,,
+S015,trial,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,,
+S015,trial,14,What total score is printed?,NR: no hay un puntaje total,correct,,,kept,,
+S030,trial,1,How many people were analyzed in total?,75,correct,,,kept,,
+S030,trial,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,,
+S030,trial,3,How was the study designed?,"A) Un solo grupo y una sola condición (o antes y después) B) Grupos distintos, cada uno con su condición",chose_between_two,B,published,kept,,
+S030,trial,4,Why was cybersickness measured?,A) Evaluar una aplicación (el mareo es secundario) B) Provocar o medir el mareo,chose_between_two,B,second_reading,corrected,,
+S030,trial,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",No lo dice,correct,,,kept,,
+S030,trial,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A) Sí lo dice B) No lo dice,chose_between_two,A,second_reading,corrected,,
+S030,trial,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,,
+S030,trial,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,,
+S030,trial,9,Does it say that IPD was measured or adjusted?,No lo dice,doubtful,,,kept,,
+S030,trial,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,,
+S030,trial,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,,
+S030,trial,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,,
+S030,trial,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,,
+S030,trial,14,What total score is printed?,9.03,correct,,,kept,,
+S166,trial,1,How many people were analyzed in total?,"NR: no da un total, solo cada grupo por separado",correct,,,kept,,
+S166,trial,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,,
+S166,trial,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,,
+S166,trial,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,,
+S166,trial,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,,
+S166,trial,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A) No lo dice B) Sí lo dice,chose_between_two,B,second_reading,corrected,,
+S166,trial,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,,
+S166,trial,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,,
+S166,trial,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,,
+S166,trial,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,,
+S166,trial,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,,
+S166,trial,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,,
+S166,trial,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,,
+S166,trial,14,What total score is printed?,7.42,correct,,,kept,,
+S257,trial,1,How many people were analyzed in total?,"NR: no da un total, solo cada grupo por separado",correct,,,kept,,
+S257,trial,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,,
+S257,trial,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,,
+S257,trial,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,,
+S257,trial,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",No lo dice,correct,,,kept,,
+S257,trial,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A) No lo dice B) Sí lo dice,chose_between_two,B,second_reading,corrected,,
+S257,trial,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,,
+S257,trial,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,,
+S257,trial,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,,
+S257,trial,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,,
+S257,trial,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,,
+S257,trial,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,,
+S257,trial,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,,
+S257,trial,14,What total score is printed?,26.50,correct,,,kept,,
+S009,1,1,How many people were analyzed in total?,84,correct,,,kept,80,
+S009,1,2,Which headset was used?,Meta Quest Pro,correct,,,kept,11,14
+S009,1,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),doubtful,,,kept,36,97
+S009,1,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,17,21
+S009,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,23,73
+S009,1,13,How was the scale scored?,Suma de las 6 preguntas (6 a 42),correct,,,kept,20,23
+S009,1,14,What total score is printed?,15.5,correct,,,kept,3,3
+S010,1,1,How many people were analyzed in total?,77,correct,,,kept,10,38
+S010,1,2,Which headset was used?,HTC Vive Cosmos,correct,,,kept,5,15
+S010,1,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,8,11
+S010,1,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,8,10
+S010,1,9,Does it say that IPD was measured or adjusted?,Sí lo dice,correct,,,kept,4,6
+S010,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,11,50
+S010,1,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,8,10
+S010,1,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",doubtful,,,kept,33,
+S010,1,14,What total score is printed?,31.31,correct,,,kept,5,6
+S011,1,1,How many people were analyzed in total?,68,correct,,,kept,10,20
+S011,1,2,Which headset was used?,HTC Vive Cosmos,correct,,,kept,5,6
+S011,1,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,4,7
+S011,1,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,10,11
+S011,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,11,100
+S011,1,9,Does it say that IPD was measured or adjusted?,Sí lo dice,correct,,,kept,9,10
+S011,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,doubtful,,,kept,10,252
+S011,1,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,6,6
+S011,1,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,15,31
+S011,1,14,What total score is printed?,67.09,correct,,,kept,8,12
+S014,1,1,How many people were analyzed in total?,A: 60 | B: No da un total,chose_between_two,A,second_reading,corrected,11,
+S014,1,2,Which headset was used?,Pico G3,correct,,,kept,3,5
+S014,1,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,10,12
+S014,1,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,8,12
+S014,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,10,
+S014,1,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,8,113
+S014,1,14,What total score is printed?,1,correct,,,kept,8,8
+S031,1,1,How many people were analyzed in total?,30,correct,,,kept,4,13
+S031,1,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,5,6
+S031,1,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,3,3
+S031,1,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,1,1
+S031,1,13,How was the scale scored?,Suma de las 6 preguntas (6 a 42),correct,,,kept,9,56
+S031,1,14,What total score is printed?,18.6,correct,,,kept,7,11
+S033,1,1,How many people were analyzed in total?,26,correct,,,kept,6,14
+S033,1,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,8,14
+S033,1,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,8,10
+S033,1,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,2,2
+S033,1,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,3,3
+S033,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,wrong,,,disagreement_rule_kept,14,
+S033,1,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,4,285
+S033,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,5,
+S033,1,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,5,40
+S033,1,14,What total score is printed?,No hay un total escrito,correct,,,kept,2,1
+S049,1,1,How many people were analyzed in total?,No da un total,correct,,,kept,12,
+S049,1,2,Which headset was used?,Oculus Rift CV1,correct,,,kept,5,12
+S049,1,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,4,4
+S049,1,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,8,8
+S049,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,18,103
+S049,1,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,4,4
+S049,1,14,What total score is printed?,No hay un total escrito,correct,,,kept,5,
+S050,1,1,How many people were analyzed in total?,80,correct,,,kept,3,6
+S050,1,2,Which headset was used?,Oculus Rift CV1,correct,,,kept,8,9
+S050,1,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,6,5
+S050,1,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,5,5
+S050,1,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,48,
+S050,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,2,2
+S050,1,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,2
+S050,1,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,7,42
+S050,1,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",doubtful,,,kept,13,
+S050,1,14,What total score is printed?,27.3,correct,,,kept,3,3
+S056,1,1,How many people were analyzed in total?,30,correct,,,kept,4,5
+S056,1,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,2,3
+S056,1,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,16,15
+S056,1,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,6,6
+S056,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,16,57
+S056,1,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,5,29
+S056,1,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,2,2
+S056,1,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S056,1,13,How was the scale scored?,"A: No aclara cómo se calculó | B: Fórmula de Kennedy (pesos, ×3.74)",chose_between_two,B,second_reading,corrected,5,172
+S056,1,14,What total score is printed?,73.46,correct,,,kept,3,3
+S063,1,1,How many people were analyzed in total?,81,correct,,,kept,6,15
+S063,1,2,Which headset was used?,Meta Quest 3,correct,,,kept,2,2
+S063,1,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,3,3
+S063,1,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,2,2
+S063,1,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",No lo dice,correct,,,kept,9,117
+S063,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,6,91
+S063,1,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,8,28
+S063,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,2
+S063,1,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,2,1
+S063,1,14,What total score is printed?,No hay un total escrito,correct,,,kept,5,5
+S068,1,1,How many people were analyzed in total?,40,correct,,,kept,3,
+S068,1,2,Which headset was used?,Meta Quest 3,correct,,,kept,20,20
+S068,1,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,8,8
+S068,1,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,11,12
+S068,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,36,128
+S068,1,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,38,53
+S068,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,3,3
+S068,1,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S068,1,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,3,3
+S068,1,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,12,219
+S068,1,14,What total score is printed?,26.87,correct,,,kept,1,1
+S073,1,1,How many people were analyzed in total?,No da un total,correct,,,kept,11,88
+S073,1,2,Which headset was used?,HTC Vive Cosmos,correct,,,kept,2,2
+S073,1,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,2,2
+S073,1,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,6,6
+S073,1,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,13,84
+S073,1,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,2,2
+S073,1,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S073,1,13,How was the scale scored?,"Otra forma, explicada en el texto",correct,,,kept,3,3
+S073,1,14,What total score is printed?,No hay un total escrito,correct,,,kept,4,4
+S074,2,1,How many people were analyzed in total?,18,correct,,,kept,5,11
+S074,2,2,Which headset was used?,Oculus Rift CV1,correct,,,kept,2,2
+S074,2,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,4,4
+S074,2,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,101,
+S074,2,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,7,
+S074,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,2,2
+S074,2,13,How was the scale scored?,"Otra forma, explicada en el texto",correct,,,kept,3,3
+S074,2,14,What total score is printed?,4,doubtful,,,kept,17,129
+S075,2,1,How many people were analyzed in total?,10,correct,,,kept,2,4
+S075,2,2,Which headset was used?,Meta Quest 3,correct,,,kept,1,1
+S075,2,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,3,3
+S075,2,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,5,6
+S075,2,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",No lo dice,correct,,,kept,8,8
+S075,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,147,
+S075,2,8,Does it report the actual frame rate or reprojection?,Sí lo dice,correct,,,kept,1,1
+S075,2,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,3,3
+S075,2,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,1,1
+S075,2,14,What total score is printed?,12.8,correct,,,kept,2,2
+S079,2,1,How many people were analyzed in total?,16,correct,,,kept,1,2
+S079,2,2,Which headset was used?,Meta Quest 3,correct,,,kept,4,4
+S079,2,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,3,3
+S079,2,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,13,14
+S079,2,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,22,165
+S079,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,15,62
+S079,2,7,Does it state the refresh rate used in the experiment?,Sí lo dice,correct,,,kept,5,5
+S079,2,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,5,5
+S079,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S079,2,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,2,2
+S079,2,13,How was the scale scored?,Suma de las 6 preguntas (6 a 42),doubtful,,,kept,30,116
+S079,2,14,What total score is printed?,8.75,correct,,,kept,10,10
+S090,2,1,How many people were analyzed in total?,20,correct,,,kept,2,3
+S090,2,2,Which headset was used?,Valve Index,correct,,,kept,2,2
+S090,2,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,3,4
+S090,2,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,8,7
+S090,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,10,179
+S090,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,5,6
+S090,2,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,2,1
+S090,2,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S090,2,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,1,1
+S090,2,14,What total score is printed?,18.7,correct,,,kept,1,1
+S094,2,1,How many people were analyzed in total?,No da un total,correct,,,kept,24,
+S094,2,2,Which headset was used?,Meta Quest Pro,correct,,,kept,2,3
+S094,2,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,4,3
+S094,2,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,3,4
+S094,2,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",No lo dice,correct,,,kept,1,1
+S094,2,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,15,34
+S094,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,2,2
+S094,2,13,How was the scale scored?,"Otra forma, explicada en el texto",correct,,,kept,1,1
+S094,2,14,What total score is printed?,No hay un total escrito,correct,,,kept,6,6
+S111,2,1,How many people were analyzed in total?,24,correct,,,kept,2,3
+S111,2,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,1,1
+S111,2,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,3,3
+S111,2,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,22,22
+S111,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,1,2
+S111,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,21,165
+S111,2,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,7,6
+S111,2,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S111,2,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,2,2
+S111,2,14,What total score is printed?,No hay un total escrito,correct,,,kept,27,88
+S113,2,1,How many people were analyzed in total?,15,doubtful,,,corrected,12,35
+S113,2,2,Which headset was used?,HTC Vive Pro Eye,correct,,,kept,4,4
+S113,2,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,3,3
+S113,2,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,correct,,,kept,25,25
+S113,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,21,37
+S113,2,8,Does it report the actual frame rate or reprojection?,Sí lo dice,correct,,,kept,5,4
+S113,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",Sí lo dice,correct,,,kept,10,10
+S113,2,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,6,6
+S113,2,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,15,51
+S113,2,14,What total score is printed?,No hay un total escrito,correct,,,kept,2,2
+S114,2,1,How many people were analyzed in total?,A: 38 | B: No da un total,chose_between_two,A,second_reading,corrected,6,15
+S114,2,2,Which headset was used?,Meta Quest 3,correct,,,kept,3,3
+S114,2,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,4,3
+S114,2,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,11,11
+S114,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,4,4
+S114,2,7,Does it state the refresh rate used in the experiment?,No lo dice,doubtful,,,kept,15,62
+S114,2,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,1,2
+S114,2,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,2,2
+S114,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,0
+S114,2,11,"Does it mention straps, mounted accessories or mass?",Sí lo dice,correct,,,kept,5,5
+S114,2,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S114,2,13,How was the scale scored?,Una sola nota de 0 a 10,correct,,,kept,20,176
+S114,2,14,What total score is printed?,No hay un total escrito,correct,,,kept,5,5
+S118,2,1,How many people were analyzed in total?,30,correct,,,kept,2,9
+S118,2,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,1,1
+S118,2,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,2
+S118,2,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,7,6
+S118,2,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,1,1
+S118,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,12,31
+S118,2,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,2,2
+S118,2,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,1,1
+S118,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",A: Sí lo dice | B: No lo dice,chose_between_two,B,second_reading,corrected,5,15
+S118,2,13,How was the scale scored?,Suma de las 6 preguntas (6 a 42),correct,,,kept,7,24
+S118,2,14,What total score is printed?,9.2,correct,,,kept,4,3
+S126,2,1,How many people were analyzed in total?,14,correct,,,kept,2,
+S126,2,2,Which headset was used?,Oculus Quest,correct,,,kept,1,1
+S126,2,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,2,2
+S126,2,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),doubtful,,,kept,26,26
+S126,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,2,2
+S126,2,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,2,2
+S126,2,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,3,3
+S126,2,14,What total score is printed?,No hay un total escrito,correct,,,kept,4,5
+S139,2,1,How many people were analyzed in total?,15,correct,,,kept,2,3
+S139,2,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,4,5
+S139,2,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,3,3
+S139,2,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,15,14
+S139,2,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,2,2
+S139,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,1,1
+S139,2,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,2,3
+S139,2,11,"Does it mention straps, mounted accessories or mass?",Sí lo dice,correct,,,kept,7,6
+S139,2,13,How was the scale scored?,"Otra forma, explicada en el texto",correct,,,kept,0,1
+S139,2,14,What total score is printed?,No hay un total escrito,correct,,,kept,2,1
+S140,2,1,How many people were analyzed in total?,No da un total,doubtful,,,kept,20,21
+S140,2,2,Which headset was used?,HTC Vive Pro,correct,,,kept,3,3
+S140,2,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,2,2
+S140,2,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),doubtful,,,kept,15,15
+S140,2,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,10,26
+S140,2,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,8,18
+S140,2,14,What total score is printed?,4.2,correct,,,kept,1,2
+S147,3,1,How many people were analyzed in total?,15,correct,,,kept,2,
+S147,3,2,Which headset was used?,Valve Index,correct,,,kept,3,3
+S147,3,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,5,4
+S147,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,31,32
+S147,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,1,1
+S147,3,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,1,1
+S147,3,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,1,1
+S147,3,14,What total score is printed?,3.7,correct,,,kept,2,2
+S162,3,1,How many people were analyzed in total?,No da un total,correct,,,kept,23,51
+S162,3,2,Which headset was used?,Oculus Rift CV1,correct,,,kept,4,4
+S162,3,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,2,2
+S162,3,4,Why was cybersickness measured?,A: Evaluar una aplicación (el mareo es secundario) | B: Probar una técnica para reducir el mareo,chose_between_two,A,second_reading,corrected,23,100
+S162,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S162,3,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,2,2
+S162,3,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,1,1
+S162,3,14,What total score is printed?,No hay un total escrito,correct,,,kept,4,4
+S180,3,1,How many people were analyzed in total?,5,correct,,,kept,3,4
+S180,3,2,Which headset was used?,HTC Vive Flow,correct,,,kept,6,6
+S180,3,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,2,2
+S180,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,4,4
+S180,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,7,138
+S180,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S180,3,13,How was the scale scored?,Suma simple de los 16 ítems (0 a 48),correct,,,kept,10,105
+S180,3,14,What total score is printed?,3.6,correct,,,kept,1,1
+S181,3,1,How many people were analyzed in total?,37,correct,,,kept,1,3
+S181,3,2,Which headset was used?,Oculus Go,correct,,,kept,3,3
+S181,3,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,1
+S181,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),doubtful,,,kept,24,24
+S181,3,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S181,3,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,1,1
+S181,3,14,What total score is printed?,No hay un total escrito,correct,,,kept,2,2
+S184,3,1,How many people were analyzed in total?,36,correct,,,kept,2,3
+S184,3,2,Which headset was used?,HTC Vive Pro,correct,,,kept,1,1
+S184,3,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,1,1
+S184,3,4,Why was cybersickness measured?,Provocar o medir el mareo,doubtful,,,kept,19,18
+S184,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,7,20
+S184,3,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,1,1
+S184,3,14,What total score is printed?,6.026,correct,,,kept,2,2
+S192,3,1,How many people were analyzed in total?,16,correct,,,kept,2,3
+S192,3,2,Which headset was used?,HTC Vive,correct,,,kept,1,1
+S192,3,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,1
+S192,3,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,4,4
+S192,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,0,0
+S192,3,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,2,2
+S192,3,14,What total score is printed?,49.32,correct,,,kept,1,1
+S196,3,1,How many people were analyzed in total?,45,correct,,,kept,1,2
+S196,3,2,Which headset was used?,Oculus Quest,correct,,,kept,2,2
+S196,3,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,1,1
+S196,3,4,Why was cybersickness measured?,A: Evaluar una aplicación (el mareo es secundario) | B: Provocar o medir el mareo,chose_between_two,B,second_reading,corrected,29,29
+S196,3,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,2,2
+S196,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,1,1
+S196,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",Sí lo dice,correct,,,kept,1,0
+S196,3,11,"Does it mention straps, mounted accessories or mass?",Sí lo dice,correct,,,kept,0,1
+S196,3,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S196,3,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,0,0
+S196,3,14,What total score is printed?,21.93,correct,,,kept,4,4
+S210,3,1,How many people were analyzed in total?,16,correct,,,kept,1,2
+S210,3,2,Which headset was used?,Pico G2,correct,,,kept,2,2
+S210,3,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,1
+S210,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,6,6
+S210,3,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,2,2
+S210,3,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,0,0
+S210,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S210,3,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S210,3,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,0,0
+S210,3,14,What total score is printed?,25.25,correct,,,kept,1,1
+S225,3,1,How many people were analyzed in total?,36,correct,,,kept,2,2
+S225,3,2,Which headset was used?,HTC Vive Pro Eye,correct,,,kept,1,1
+S225,3,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,1
+S225,3,4,Why was cybersickness measured?,Provocar o medir el mareo,correct,,,kept,4,7
+S225,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,2,3
+S225,3,8,Does it report the actual frame rate or reprojection?,Sí lo dice,correct,,,kept,0,0
+S225,3,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,1,1
+S225,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,0,0
+S225,3,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S225,3,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,0,0
+S225,3,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,1,1
+S225,3,14,What total score is printed?,69,correct,,,kept,0,0
+S226,3,1,How many people were analyzed in total?,13,correct,,,kept,2,3
+S226,3,2,Which headset was used?,Magic Leap 1 (One),correct,,,kept,2,2
+S226,3,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,2,2
+S226,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,1,0
+S226,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,0,1
+S226,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S226,3,13,How was the scale scored?,Fórmula propia del VRSQ (0 a 100),correct,,,kept,1,1
+S226,3,14,What total score is printed?,No hay un total escrito,correct,,,kept,0,0
+S231,3,1,How many people were analyzed in total?,23,correct,,,kept,1,2
+S231,3,2,Which headset was used?,HTC Vive Pro Eye,correct,,,kept,1,1
+S231,3,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,5,5
+S231,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,42,43
+S231,3,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,2,2
+S231,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,0,0
+S231,3,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,1,1
+S231,3,14,What total score is printed?,33.3,correct,,,kept,1,2
+S244,3,1,How many people were analyzed in total?,No da un total,correct,,,kept,9,10
+S244,3,2,Which headset was used?,HTC Vive Pro 2,correct,,,kept,1,1
+S244,3,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,0,0
+S244,3,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,1,1
+S244,3,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,5,5
+S244,3,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,10,19
+S244,3,8,Does it report the actual frame rate or reprojection?,Sí lo dice,correct,,,kept,2,2
+S244,3,9,Does it say that IPD was measured or adjusted?,Sí lo dice,correct,,,kept,0,0
+S244,3,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S244,3,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,0,0
+S244,3,13,How was the scale scored?,"A: No aclara cómo se calculó | B: Fórmula de Kennedy (pesos, ×3.74)",chose_between_two,B,second_reading,corrected,9,25
+S244,3,14,What total score is printed?,No hay un total escrito,correct,,,kept,2,2
+S245,4,1,How many people were analyzed in total?,No da un total,correct,,,kept,1,12
+S245,4,2,Which headset was used?,HTC Vive Pro 2,correct,,,kept,1,1
+S245,4,3,How was the study designed?,Mezcla: grupos distintos y condiciones repetidas,correct,,,kept,1,1
+S245,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),doubtful,,,kept,12,12
+S245,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,3,3
+S245,4,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,4,4
+S245,4,13,How was the scale scored?,Ítems puntuados de 1 a 4,correct,,,kept,2,2
+S245,4,14,What total score is printed?,1.77,correct,,,kept,2,2
+S258,4,1,How many people were analyzed in total?,14,correct,,,kept,1,2
+S258,4,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,2,2
+S258,4,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,2,2
+S258,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,1,1
+S258,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,2,2
+S258,4,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,1,1
+S258,4,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,1,1
+S258,4,14,What total score is printed?,35.5,correct,,,kept,0,0
+S268,4,1,How many people were analyzed in total?,30,correct,,,kept,2,6
+S268,4,2,Which headset was used?,Epson Moverio BT-200,correct,,,kept,1,1
+S268,4,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,2,2
+S268,4,4,Why was cybersickness measured?,Provocar o medir el mareo,doubtful,,,kept,21,21
+S268,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,2,2
+S268,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,2,2
+S268,4,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S268,4,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,1,1
+S268,4,14,What total score is printed?,20.944,correct,,,kept,1,1
+S276,4,1,How many people were analyzed in total?,39,correct,,,kept,1,2
+S276,4,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,1,1
+S276,4,3,How was the study designed?,"Grupos distintos, cada uno con su condición",correct,,,kept,0,0
+S276,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,2,2
+S276,4,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,1,1
+S276,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,1,1
+S276,4,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,0,0
+S276,4,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S276,4,13,How was the scale scored?,Suma simple de los 16 ítems (0 a 48),correct,,,kept,1,1
+S276,4,14,What total score is printed?,4.26,correct,,,kept,0,0
+S287,4,1,How many people were analyzed in total?,28,correct,,,kept,2,3
+S287,4,2,Which headset was used?,Oculus Rift S,correct,,,kept,1,1
+S287,4,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,3,3
+S287,4,4,Why was cybersickness measured?,Provocar o medir el mareo,doubtful,,,kept,20,20
+S287,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,1,1
+S287,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S287,4,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,0,0
+S287,4,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",doubtful,,,kept,11,38
+S287,4,14,What total score is printed?,No hay un total escrito,correct,,,kept,7,14
+S292,4,1,How many people were analyzed in total?,75,correct,,,kept,3,5
+S292,4,2,Which headset was used?,Oculus Rift CV1,correct,,,kept,1,1
+S292,4,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,4,4
+S292,4,4,Why was cybersickness measured?,Provocar o medir el mareo,doubtful,,,kept,12,12
+S292,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S292,4,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S292,4,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,1,1
+S292,4,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,7,21
+S292,4,14,What total score is printed?,20.65,correct,,,kept,2,2
+S307,4,1,How many people were analyzed in total?,7,correct,,,kept,1,2
+S307,4,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,8,8
+S307,4,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,1
+S307,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,2,2
+S307,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,8,22
+S307,4,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,2,2
+S307,4,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,38,45
+S307,4,14,What total score is printed?,5.9,correct,,,kept,2,2
+S313,4,1,How many people were analyzed in total?,50,correct,,,kept,2,3
+S313,4,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,1,1
+S313,4,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,1,1
+S313,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),doubtful,,,kept,15,15
+S313,4,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,19,19
+S313,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: Sí lo dice | B: No lo dice,chose_between_two,A,second_reading,corrected,9,22
+S313,4,7,Does it state the refresh rate used in the experiment?,No lo dice,correct,,,kept,1,1
+S313,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,0,0
+S313,4,13,How was the scale scored?,No aclara cómo se calculó,doubtful,,,corrected,10,31
+S313,4,14,What total score is printed?,No hay un total escrito,correct,,,kept,2,2
+S314,4,1,How many people were analyzed in total?,32,correct,,,kept,1,2
+S314,4,2,Which headset was used?,Meta Quest 2 (Oculus Quest 2),correct,,,kept,5,5
+S314,4,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,3,3
+S314,4,4,Why was cybersickness measured?,Probar una técnica para reducir el mareo,doubtful,,,kept,21,24
+S314,4,5,"Does it say whether the headset ran standalone, by cable or by Wi-Fi?",Sí lo dice,correct,,,kept,1,1
+S314,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",A: No lo dice | B: Sí lo dice,chose_between_two,B,second_reading,corrected,3,4
+S314,4,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,2,7
+S314,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S314,4,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,0,0
+S314,4,13,How was the scale scored?,"Fórmula de Kennedy (pesos, ×3.74)",correct,,,kept,4,4
+S314,4,14,What total score is printed?,16.83,correct,,,kept,1,1
+S317,4,1,How many people were analyzed in total?,108,correct,,,kept,2,3
+S317,4,2,Which headset was used?,HTC Vive Pro Eye,correct,,,kept,1,1
+S317,4,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,1,1
+S317,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,1,1
+S317,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,0,0
+S317,4,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S317,4,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,2,2
+S317,4,14,What total score is printed?,No hay un total escrito,correct,,,kept,1,1
+S324,4,1,How many people were analyzed in total?,17,correct,,,kept,2,3
+S324,4,2,Which headset was used?,HTC Vive Pro,correct,,,kept,0,0
+S324,4,3,How was the study designed?,Las mismas personas pasan por todas las condiciones,correct,,,kept,1,1
+S324,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),doubtful,,,kept,9,9
+S324,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",No lo dice,correct,,,kept,1,1
+S324,4,8,Does it report the actual frame rate or reprojection?,Sí lo dice,correct,,,kept,0,0
+S324,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,1,1
+S324,4,11,"Does it mention straps, mounted accessories or mass?",No lo dice,correct,,,kept,1,1
+S324,4,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,0,0
+S324,4,13,How was the scale scored?,No aclara cómo se calculó,correct,,,kept,1,1
+S324,4,14,What total score is printed?,A: 52.1 | B: No hay un total escrito,chose_between_two,A,second_reading,corrected,2,2
+S325,4,1,How many people were analyzed in total?,36,correct,,,kept,1,2
+S325,4,2,Which headset was used?,Varjo VR-3,correct,,,kept,0,0
+S325,4,3,How was the study designed?,Un solo grupo y una sola condición (o antes y después),correct,,,kept,2,2
+S325,4,4,Why was cybersickness measured?,Evaluar una aplicación (el mareo es secundario),correct,,,kept,1,1
+S325,4,6,"Does it say what was shown: an opaque/immersive environment, passthrough or AR?",Sí lo dice,correct,,,kept,3,4
+S325,4,8,Does it report the actual frame rate or reprojection?,No lo dice,correct,,,kept,0,0
+S325,4,9,Does it say that IPD was measured or adjusted?,No lo dice,correct,,,kept,1,1
+S325,4,10,"Does it report eye relief, optical inserts or a software FOV limit?",No lo dice,correct,,,kept,2,2
+S325,4,12,Does it measure motion-to-photon latency?,No la midieron,correct,,,kept,0,0
+S325,4,13,How was the scale scored?,"Otra forma, explicada en el texto",correct,,,kept,1,1
+S325,4,14,What total score is printed?,A: 30.81 | B: No hay un total escrito,chose_between_two,A,second_reading,corrected,1,0

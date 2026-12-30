@@ -128,6 +128,24 @@ class Pipeline(unittest.TestCase):
             self.assertIn("quarantined_arms", report["studies"]["S001"])
             self.assertIn("S001", [s["study_id"] for s in studies])  # sigue contando para RQ2
 
+    def test_v1_1_corrections(self):
+        """Los datos publicados ya tienen las correcciones: volver a aplicarlas no cambia nada, y un valor inesperado frena."""
+        import importlib.util
+        spec = importlib.util.spec_from_file_location("fix", ROOT / "scripts/07_apply_v1_1_corrections.py")
+        fix = importlib.util.module_from_spec(spec)
+        spec.loader.exec_module(fix)
+        corrections = read(ROOT / "audit/v1_1_corrections.csv")
+        studies, arms = read(fix.STUDIES), read(fix.ARMS)
+        before = copy.deepcopy((studies, arms))
+        after_studies, after_arms, changed = fix.apply(studies, arms, corrections)
+        self.assertEqual(changed, 0)
+        self.assertEqual((after_studies, after_arms), before)
+        self.assertNotIn("S106", {s["study_id"] for s in after_studies} | {a["study_id"] for a in after_arms})
+        self.assertTrue(all(c["evidence_quote"] or c["note"] for c in corrections))
+        next(s for s in studies if s["study_id"] == "S014")["n_total_analyzed"] = "61"
+        with self.assertRaises(SystemExit):
+            fix.apply(studies, arms, corrections)
+
     def test_prompt_hash(self):
         _, studies, _, report = self.validate(prompt_hash="0" * 64)
         self.assertEqual(studies, [])

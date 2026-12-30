@@ -1,19 +1,19 @@
-hmd_id,model_name,manufacturer,release_year_num,architecture,lens_type,display_type,unique_studies,arm_rows,pct_of_264_studies,pct_of_pairs
-meta_quest_2,Meta Quest 2 (Oculus Quest 2),Meta,2020,hybrid_standalone_pcvr,fresnel,lcd,50,109,18.94,18.45
-htc_vive,HTC Vive,HTC,2016,tethered_pcvr,fresnel,oled,30,121,11.36,11.07
-htc_vive_pro_eye,HTC Vive Pro Eye,HTC,2019,tethered_pcvr,fresnel,oled,28,68,10.61,10.33
-htc_vive_pro,HTC Vive Pro,HTC,2018,tethered_pcvr,NR,oled,23,45,8.71,8.49
-oculus_rift_cv1,Oculus Rift CV1,Oculus,2016,tethered_pcvr,NR,oled,22,87,8.33,8.12
-meta_quest_3,Meta Quest 3,Meta,2023,hybrid_standalone_pcvr,pancake,lcd,22,51,8.33,8.12
-oculus_rift_s,Oculus Rift S,Oculus,2019,tethered_pcvr,fresnel,lcd,9,24,3.41,3.32
-htc_vive_pro_2,HTC Vive Pro 2,HTC,2021,tethered_pcvr,fresnel,lcd,8,34,3.03,2.95
-oculus_quest,Oculus Quest,Oculus,2019,hybrid_standalone_pcvr,fresnel,oled,8,17,3.03,2.95
-oculus_go,Oculus Go,Oculus,2018,standalone,fresnel,lcd,8,14,3.03,2.95
-meta_quest_pro,Meta Quest Pro,Meta,2022,hybrid_standalone_pcvr,pancake,miniled_lcd,6,10,2.27,2.21
-pico_neo_3,Pico Neo3 Pro,Pico,2021,hybrid_standalone_pcvr,fresnel,lcd,6,9,2.27,2.21
-htc_vive_cosmos,HTC Vive Cosmos,HTC,2019,tethered_pcvr,NR,lcd,4,18,1.52,1.48
+hmd_id,model_name,manufacturer,release_year_num,architecture,lens_type,display_type,unique_studies,arm_rows,pct_of_studies,pct_of_pairs
+meta_quest_2,Meta Quest 2 (Oculus Quest 2),Meta,2020,hybrid_standalone_pcvr,fresnel,lcd,50,109,19.01,18.52
+htc_vive,HTC Vive,HTC,2016,tethered_pcvr,fresnel,oled,29,119,11.03,10.74
+htc_vive_pro_eye,HTC Vive Pro Eye,HTC,2019,tethered_pcvr,fresnel,oled,28,68,10.65,10.37
+htc_vive_pro,HTC Vive Pro,HTC,2018,tethered_pcvr,fresnel,oled,23,45,8.75,8.52
+oculus_rift_cv1,Oculus Rift CV1,Oculus,2016,tethered_pcvr,fresnel,oled,22,87,8.37,8.15
+meta_quest_3,Meta Quest 3,Meta,2023,hybrid_standalone_pcvr,pancake,lcd,22,51,8.37,8.15
+oculus_rift_s,Oculus Rift S,Oculus,2019,tethered_pcvr,fresnel,lcd,9,24,3.42,3.33
+htc_vive_pro_2,HTC Vive Pro 2,HTC,2021,tethered_pcvr,fresnel,lcd,8,34,3.04,2.96
+oculus_quest,Oculus Quest,Oculus,2019,hybrid_standalone_pcvr,fresnel,oled,8,17,3.04,2.96
+oculus_go,Oculus Go,Oculus,2018,standalone,fresnel,lcd,8,14,3.04,2.96
+meta_quest_pro,Meta Quest Pro,Meta,2022,hybrid_standalone_pcvr,pancake,miniled_lcd,6,10,2.28,2.22
+pico_neo_3,Pico Neo3 Pro,Pico,2021,hybrid_standalone_pcvr,fresnel,lcd,6,9,2.28,2.22
+htc_vive_cosmos,HTC Vive Cosmos,HTC,2019,tethered_pcvr,fresnel,lcd,4,18,1.52,1.48
 hp_reverb_g2_omnicept,HP Reverb G2 Omnicept Edition,HP,2021,tethered_pcvr,fresnel,lcd,4,10,1.52,1.48
-pico_g2_4k,Pico G2 4K,Pico,2019,standalone,NR,lcd,4,6,1.52,1.48
+pico_g2_4k,Pico G2 4K,Pico,2019,standalone,fresnel,lcd,4,6,1.52,1.48
 pico_4,Pico 4,Pico,2022,hybrid_standalone_pcvr,pancake,lcd,3,7,1.14,1.11
 microsoft_hololens_2,HoloLens 2,Microsoft,2019,standalone,waveguide,other,3,6,1.14,1.11
 valve_index,Valve Index,Valve,2019,tethered_pcvr,fresnel,lcd,3,5,1.14,1.11
@@ -22,17 +22,17 @@ pico_g2,Pico G2,Pico,2018,standalone,fresnel,lcd,2,4,0.76,0.74
 varjo_xr3,Varjo XR-3,Varjo,2021,tethered_pcvr,aspheric,other,2,4,0.76,0.74
 htc_vive_focus_3,HTC Vive Focus 3,HTC,2021,hybrid_standalone_pcvr,fresnel,lcd,2,3,0.76,0.74
 apple_vision_pro,Apple Vision Pro (M2),Apple,2024,standalone,pancake,micro_oled,2,2,0.76,0.74
-htc_vive_focus_plus,HTC Vive Focus Plus,HTC,2019,standalone,NR,oled,2,2,0.76,0.74
+htc_vive_focus_plus,HTC Vive Focus Plus,HTC,2019,standalone,fresnel,oled,2,2,0.76,0.74
 varjo_vr3,Varjo VR-3,Varjo,2021,tethered_pcvr,aspheric,other,1,8,0.38,0.37
 epson_moverio_bt200,Epson Moverio BT-200,Epson,2014,standalone,other,lcd,1,4,0.38,0.37
-lenovo_mirage_solo,Lenovo Mirage Solo with Daydream,Lenovo,2018,standalone,NR,lcd,1,4,0.38,0.37
+lenovo_mirage_solo,Lenovo Mirage Solo with Daydream,Lenovo,2018,standalone,fresnel,lcd,1,4,0.38,0.37
 pico_neo_1,Pico Neo (1st gen),Pico,2018,standalone,fresnel,lcd,1,4,0.38,0.37
-pimax_8k,Pimax 8K,Pimax,2018,tethered_pcvr,NR,other,1,4,0.38,0.37
+pimax_8k,Pimax 8K,Pimax,2018,tethered_pcvr,fresnel,other,1,4,0.38,0.37
 htc_vive_focus_vision,HTC Vive Focus Vision,HTC,2024,hybrid_standalone_pcvr,fresnel,lcd,1,2,0.38,0.37
 htc_vive_pre,HTC Vive Pre,HTC,2016,tethered_pcvr,fresnel,oled,1,2,0.38,0.37
 microsoft_hololens,HoloLens (1st gen),Microsoft,2016,standalone,waveguide,other,1,2,0.38,0.37
 oculus_rift_dk2,Oculus Rift DK2,Oculus,2014,tethered_pcvr,aspheric,oled,1,2,0.38,0.37
-samsung_odyssey,Samsung HMD Odyssey,Samsung,2017,tethered_pcvr,NR,oled,1,2,0.38,0.37
+samsung_odyssey,Samsung HMD Odyssey,Samsung,2017,tethered_pcvr,fresnel,oled,1,2,0.38,0.37
 samsung_odyssey_plus,Samsung HMD Odyssey+,Samsung,2018,tethered_pcvr,NR,oled,1,2,0.38,0.37
 sony_psvr,PlayStation VR,Sony,2016,tethered_console,aspheric,oled,1,2,0.38,0.37
 varjo_aero,Varjo Aero,Varjo,2022,tethered_pcvr,aspheric,miniled_lcd,1,2,0.38,0.37

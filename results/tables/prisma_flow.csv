@@ -11,5 +11,5 @@ excluded_stage3b_review_protocol,65,Deterministic screen: review/survey/meta-ana
 excluded_stage3b_no_target_scale,138,Deterministic screen: no SSQ/VRSQ/FMS/CSQ-VR/MISC/MSAQ in body
 excluded_stage3b_no_commercial_hmd,58,46 rule-flagged as HMD model not found (24 upheld on LLM re-reading) + 12 rule-flagged as other displays
 passed_to_fulltext_extraction,332,17 extraction batches (24 KB prioritized snippets)
-excluded_after_fine_reading,68,Detailed breakdown in prisma_exclusions_fine_reading.csv
-included_studies_final,264,710 arm×instrument×timing rows; 0 rejected; 0 quarantined
+excluded_after_fine_reading,69,Detailed breakdown in prisma_exclusions_fine_reading.csv
+included_studies_final,263,708 arm×instrument×timing rows; 0 rejected; 0 quarantined

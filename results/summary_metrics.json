@@ -1,5 +1,6 @@
 {
   "protocol_version": "1.1",
+  "data_version": "1.1",
   "prisma": {
     "raw_api": 3562,
     "deduplicated": 3021,
@@ -36,57 +37,57 @@
     "stage3b_passed": 332,
     "stage3b_no_commercial_hmd_model_rule_flagged": 46,
     "stage3b_no_commercial_hmd_model_omission_upheld": 24,
-    "excluded_after_fine_reading": 68,
-    "included_studies": 264,
-    "included_arm_rows": 710
+    "excluded_after_fine_reading": 69,
+    "included_studies": 263,
+    "included_arm_rows": 708
   },
   "rq1": {
-    "unique_study_hmd_pairs": 271,
+    "unique_study_hmd_pairs": 270,
     "distinct_hmds_used": 42,
     "top5_hmds": [
       {
         "hmd_id": "meta_quest_2",
         "model_name": "Meta Quest 2 (Oculus Quest 2)",
         "unique_studies": 50,
-        "pct_of_264_studies": 18.94
+        "pct_of_studies": 19.01
       },
       {
         "hmd_id": "htc_vive",
         "model_name": "HTC Vive",
-        "unique_studies": 30,
-        "pct_of_264_studies": 11.36
+        "unique_studies": 29,
+        "pct_of_studies": 11.03
       },
       {
         "hmd_id": "htc_vive_pro_eye",
         "model_name": "HTC Vive Pro Eye",
         "unique_studies": 28,
-        "pct_of_264_studies": 10.61
+        "pct_of_studies": 10.65
       },
       {
         "hmd_id": "htc_vive_pro",
         "model_name": "HTC Vive Pro",
         "unique_studies": 23,
-        "pct_of_264_studies": 8.71
+        "pct_of_studies": 8.75
       },
       {
         "hmd_id": "oculus_rift_cv1",
         "model_name": "Oculus Rift CV1",
         "unique_studies": 22,
-        "pct_of_264_studies": 8.33
+        "pct_of_studies": 8.37
       }
     ],
     "architecture_totals": {
-      "tethered_pcvr": 143,
+      "tethered_pcvr": 142,
       "hybrid_standalone_pcvr": 99,
       "standalone": 28,
       "tethered_console": 1
     },
     "lens_type_totals": {
-      "fresnel": 162,
-      "NR": 60,
+      "fresnel": 219,
       "pancake": 35,
       "aspheric": 8,
       "waveguide": 5,
+      "NR": 2,
       "other": 1
     },
     "overall_hmd_age_median_yr": 5.0,
@@ -94,9 +95,9 @@
       3.0,
       6.0
     ],
-    "overall_hmd_age_mean_yr": 4.81,
-    "overall_pct_le_2yr": 11.4,
-    "overall_pct_ge_4yr": 70.8,
+    "overall_hmd_age_mean_yr": 4.8,
+    "overall_pct_le_2yr": 11.5,
+    "overall_pct_ge_4yr": 70.7,
     "collection_year_sensitivity": {
       "n_pairs_with_collection_year": 41,
       "median_age_at_collection_yr": 3.0,
@@ -105,39 +106,97 @@
     }
   },
   "rq2": {
-    "rci_mean": 10.73,
-    "rci_sd": 14.15,
-    "rci_median": 0.0,
+    "rci_mean": 17.67,
+    "rci_sd": 15.62,
+    "rci_median": 16.67,
     "rci_iqr": [
       0.0,
-      20.0
+      25.0
     ],
     "rci_max": 75.0,
-    "pct_rci_zero": 55.7,
-    "n_rci_zero": 147,
-    "n_rci_gt_zero": 117,
+    "pct_rci_zero": 29.7,
+    "n_rci_zero": 78,
+    "n_rci_gt_zero": 185,
     "n_mtp_latency_measured": 0,
+    "sensitivity": [
+      {
+        "variant": "all_seven_indicators",
+        "n_studies": 263,
+        "rci_mean": 17.67,
+        "rci_sd": 15.62,
+        "rci_median": 16.67,
+        "rci_q1": 0.0,
+        "rci_q3": 25.0,
+        "n_rci_zero": 78,
+        "pct_rci_zero": 29.7
+      },
+      {
+        "variant": "doubtful_display_mode_counted_as_omitted",
+        "n_studies": 263,
+        "rci_mean": 16.98,
+        "rci_sd": 15.81,
+        "rci_median": 16.67,
+        "rci_q1": 0.0,
+        "rci_q3": 20.0,
+        "n_rci_zero": 86,
+        "pct_rci_zero": 32.7
+      },
+      {
+        "variant": "without_display_mode",
+        "n_studies": 263,
+        "rci_mean": 9.82,
+        "rci_sd": 15.71,
+        "rci_median": 0.0,
+        "rci_q1": 0.0,
+        "rci_q3": 16.67,
+        "n_rci_zero": 172,
+        "pct_rci_zero": 65.4
+      },
+      {
+        "variant": "author_reviewed_sample_all_seven",
+        "n_studies": 53,
+        "rci_mean": 16.65,
+        "rci_sd": 15.17,
+        "rci_median": 14.29,
+        "rci_q1": 0.0,
+        "rci_q3": 25.0,
+        "n_rci_zero": 16,
+        "pct_rci_zero": 30.2
+      },
+      {
+        "variant": "author_reviewed_sample_without_display_mode",
+        "n_studies": 53,
+        "rci_mean": 9.28,
+        "rci_sd": 14.54,
+        "rci_median": 0.0,
+        "rci_q1": 0.0,
+        "rci_q3": 16.67,
+        "n_rci_zero": 34,
+        "pct_rci_zero": 64.2
+      }
+    ],
+    "n_doubtful_display_mode": 11,
     "by_venue": [
       {
         "stratum": "journal",
         "n_studies": 225,
-        "rci_mean": 10.0,
-        "rci_median": 0.0,
-        "pct_rci_zero": 58.2
+        "rci_mean": 16.88,
+        "rci_median": 16.67,
+        "pct_rci_zero": 31.1
       },
       {
         "stratum": "conference",
         "n_studies": 23,
-        "rci_mean": 14.05,
-        "rci_median": 14.29,
-        "pct_rci_zero": 43.5
+        "rci_mean": 21.21,
+        "rci_median": 20.0,
+        "pct_rci_zero": 21.7
       },
       {
         "stratum": "preprint_repo",
-        "n_studies": 16,
-        "rci_mean": 16.21,
-        "rci_median": 14.29,
-        "pct_rci_zero": 37.5
+        "n_studies": 15,
+        "rci_mean": 24.14,
+        "rci_median": 20.0,
+        "pct_rci_zero": 20.0
       }
     ],
     "by_indicator": [
@@ -150,68 +209,74 @@
       },
       {
         "indicator": "rep_display_mode_vr_mr",
-        "applicable_n": 224,
-        "reported_1": 37,
-        "reported_pct_of_applicable": 16.52,
-        "omitted_pct_of_applicable": 83.48
+        "applicable_n": 223,
+        "reported_1": 144,
+        "reported_pct_of_applicable": 64.57,
+        "omitted_pct_of_applicable": 35.43
       },
       {
         "indicator": "rep_refresh_configured",
         "applicable_n": 112,
-        "reported_1": 8,
-        "reported_pct_of_applicable": 7.14,
-        "omitted_pct_of_applicable": 92.86
+        "reported_1": 7,
+        "reported_pct_of_applicable": 6.25,
+        "omitted_pct_of_applicable": 93.75
       },
       {
         "indicator": "rep_render_fps_or_reprojection",
-        "applicable_n": 264,
-        "reported_1": 16,
-        "reported_pct_of_applicable": 6.06,
-        "omitted_pct_of_applicable": 93.94
+        "applicable_n": 263,
+        "reported_1": 17,
+        "reported_pct_of_applicable": 6.46,
+        "omitted_pct_of_applicable": 93.54
       },
       {
         "indicator": "rep_ipd_handling",
-        "applicable_n": 257,
+        "applicable_n": 256,
         "reported_1": 30,
-        "reported_pct_of_applicable": 11.67,
-        "omitted_pct_of_applicable": 88.33
+        "reported_pct_of_applicable": 11.72,
+        "omitted_pct_of_applicable": 88.28
       },
       {
         "indicator": "rep_optics_eye_relief_fov",
-        "applicable_n": 264,
+        "applicable_n": 263,
         "reported_1": 19,
-        "reported_pct_of_applicable": 7.2,
-        "omitted_pct_of_applicable": 92.8
+        "reported_pct_of_applicable": 7.22,
+        "omitted_pct_of_applicable": 92.78
       },
       {
         "indicator": "rep_ergonomics_accessories_weight",
-        "applicable_n": 264,
+        "applicable_n": 263,
         "reported_1": 18,
-        "reported_pct_of_applicable": 6.82,
-        "omitted_pct_of_applicable": 93.18
+        "reported_pct_of_applicable": 6.84,
+        "omitted_pct_of_applicable": 93.16
       },
       {
         "indicator": "rep_mtp_latency_measured",
-        "applicable_n": 264,
+        "applicable_n": 263,
         "reported_1": 0,
         "reported_pct_of_applicable": 0.0,
         "omitted_pct_of_applicable": 100.0
       }
     ],
-    "ssq_studies_total": 203,
-    "ssq_ambiguous_studies": 121,
-    "ssq_ambiguous_rows": 296,
+    "ssq_studies_total": 202,
+    "ssq_ambiguous_studies": 101,
+    "ssq_ambiguous_rows": 260,
     "ssq_double_weighted_studies": [
       "S133",
       "S175"
     ],
     "refresh_not_supported_studies": [
       "S109",
-      "S254",
       "S302"
     ]
   },
   "rq3": {
+    "dropout_handling_rows": {
+      "NR": 407,
+      "none_zero": 157,
+      "measured_at_termination": 69,
+      "excluded": 67,
+      "imputed_locf": 8
+    },
     "head_to_head_multi_hmd_count": 6,
     "head_to_head_study_ids": [
       "S004",
@@ -221,8 +286,8 @@
       "S208",
       "S226"
     ],
-    "clean_scored_arm_rows_excl_ambiguous": 255,
-    "excluded_ambiguous_scored_rows": 144,
+    "clean_scored_arm_rows_excl_ambiguous": 276,
+    "excluded_ambiguous_scored_rows": 134,
     "key_homogeneous_strata": {
       "CSQ_VR|CSQ_VR_6_42|post_absolute|mean": {
         "n_arm_rows": 19,
@@ -257,19 +322,19 @@
         "unweighted_median": 1.92
       },
       "SSQ|SSQ_kennedy_weighted_0_235.62|post_absolute|mean": {
-        "n_arm_rows": 49,
-        "n_unique_studies": 25,
-        "weighted_mean_by_n": 23.0,
+        "n_arm_rows": 55,
+        "n_unique_studies": 29,
+        "weighted_mean_by_n": 23.76,
         "weighted_median_by_n": 20.65,
-        "unweighted_mean": 24.34,
-        "unweighted_median": 20.94
+        "unweighted_mean": 24.32,
+        "unweighted_median": 20.64
       },
       "SSQ|SSQ_kennedy_weighted_0_235.62|post_absolute|median": {
-        "n_arm_rows": 21,
-        "n_unique_studies": 10,
-        "weighted_mean_by_n": 18.29,
+        "n_arm_rows": 22,
+        "n_unique_studies": 11,
+        "weighted_mean_by_n": 18.24,
         "weighted_median_by_n": 11.22,
-        "unweighted_mean": 18.6,
+        "unweighted_mean": 18.43,
         "unweighted_median": 14.96
       },
       "SSQ|SSQ_kennedy_weighted_0_235.62|pre_baseline|mean": {
@@ -281,12 +346,12 @@
         "unweighted_median": 10.13
       },
       "SSQ|SSQ_raw_sum_0_48|post_absolute|mean": {
-        "n_arm_rows": 14,
-        "n_unique_studies": 8,
-        "weighted_mean_by_n": 4.34,
-        "weighted_median_by_n": 4.25,
-        "unweighted_mean": 5.03,
-        "unweighted_median": 4.25
+        "n_arm_rows": 17,
+        "n_unique_studies": 10,
+        "weighted_mean_by_n": 8.77,
+        "weighted_median_by_n": 4.8,
+        "unweighted_mean": 7.32,
+        "unweighted_median": 4.71
       },
       "SSQ|SSQ_raw_sum_0_48|post_absolute|median": {
         "n_arm_rows": 10,
@@ -305,12 +370,12 @@
         "unweighted_median": 0.43
       },
       "SSQ|other_documented|post_absolute|mean": {
-        "n_arm_rows": 9,
-        "n_unique_studies": 5,
-        "weighted_mean_by_n": 19.51,
+        "n_arm_rows": 11,
+        "n_unique_studies": 7,
+        "weighted_mean_by_n": 18.63,
         "weighted_median_by_n": 1.12,
-        "unweighted_mean": 48.61,
-        "unweighted_median": 11.69
+        "unweighted_mean": 39.88,
+        "unweighted_median": 2.1
       },
       "SSQ|other_documented|post_absolute|median": {
         "n_arm_rows": 8,
@@ -327,8 +392,43 @@
         "weighted_median_by_n": 14.03,
         "unweighted_mean": 17.82,
         "unweighted_median": 11.91
+      },
+      "VRSQ|other_documented|post_absolute|mean": {
+        "n_arm_rows": 8,
+        "n_unique_studies": 4,
+        "weighted_mean_by_n": 16.88,
+        "weighted_median_by_n": 29.86,
+        "unweighted_mean": 16.29,
+        "unweighted_median": 15.63
       }
     }
+  },
+  "participants": {
+    "n_studies_reporting_n": 227,
+    "sum_analyzed": 10367,
+    "sum_analyzed_without_confirmed_duplicates": 10131,
+    "median_n": 30.0,
+    "iqr_n": [
+      18.0,
+      46.5
+    ],
+    "by_intent": {
+      "application_evaluation": 167,
+      "provocation_induction": 62,
+      "mitigation_intervention": 34
+    },
+    "by_design": {
+      "within_subjects": 93,
+      "single_arm": 80,
+      "between_subjects": 51,
+      "mixed_factorial": 39
+    },
+    "peer_reviewed": 248,
+    "by_format": {
+      "jats_xml": 203,
+      "pdf": 60
+    },
+    "participant_vision_screened": 86
   },
   "kin_clusters": {
     "n_clusters": 7,

@@ -10,7 +10,8 @@ Entradas:
   - data/extracted/batch_*_extracted.json (motivos de los 68 excluidos tras lectura fina)
   - audit/no_commercial_hmd_audit.csv (46 registros marcados por regla como "modelo omitido")
   - audit/no_commercial_hmd_llm_adjudication.csv (segunda lectura de esos 46; sin verificación humana)
-  - audit/validation_report_full_b01_b17.json (alertas psicométricas y de hardware)
+  - audit/validation_report_full_b01_b17.json (alertas psicométricas y de hardware de la extracción 1.0)
+  - audit/v1_1_corrections.csv (correcciones de la 1.1; de acá salen el estudio retirado y los casos dudosos)
 
 Salidas:
   - results/summary_metrics.json
@@ -134,6 +135,9 @@ def load_data():
         doc = json.loads(bp.read_text(encoding="utf-8"))
         for e in doc.get("excluded_after_fine_reading", []):
             exclusions.append({"batch_id": doc["batch_id"], **e})
+    corrections = pd.read_csv(ROOT / "audit/v1_1_corrections.csv", keep_default_na=False, dtype=str)
+    for _, c in corrections[corrections["field"] == "included"].iterrows():
+        exclusions.append({"batch_id": "v1.1", "study_id": c["study_id"], "category": "outside_date_window", "reason": c["note"]})
     excl_df = pd.DataFrame(exclusions)
 
     # Normalizar tipos numéricos/booleanos
@@ -151,7 +155,7 @@ def load_data():
     arms["mitigation_bool"] = arms["mitigation_active"].astype(str).str.lower() == "true"
     specs["release_year_num"] = pd.to_numeric(specs["release_year"], errors="coerce")
 
-    return specs, studies, arms, cands, screen, no_hmd, val_rep, excl_df
+    return specs, studies, arms, cands, screen, no_hmd, val_rep, excl_df, corrections
 
 
 def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
@@ -172,7 +176,7 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
     pub_counts["pct_of_unretrievable"] = (100 * pub_counts["total"] / len(paywall_df)).round(2)
     pub_counts.to_csv(OUT_TAB / "prisma_not_retrieved_by_publisher.csv", index=False)
 
-    # Agrupación legible de los 68 excluidos tras lectura fina
+    # Agrupación legible de los excluidos tras lectura fina
     def group_excl(cat):
         if "no_validated_scale" in cat or "ml_binarized" in cat:
             return "No validated target scale administered / binary ML only"
@@ -188,6 +192,8 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
             return "Non-HMD display (CAVE, curved TV, trackers only)"
         if "protocol" in cat or "wip" in cat:
             return "Protocol / WIP without empirical outcome data"
+        if "outside_date_window" in cat:
+            return "Published before 2020 (removed in v1.1)"
         if "sample_size" in cat:
             return "Sample size below threshold (N < 5)"
         if "review" in cat or "simulation" in cat:
@@ -257,16 +263,16 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
                     arrowprops=dict(arrowstyle="-|>", color="#4A4A4A", lw=1.15))
 
     # Columna izquierda (flujo principal)
-    draw_box(0.15, 8.85, 5.15, 0.9, "Identification (APIs, 2020–2026, English)\nOpenAlex (2,974) + EPMC (466) + arXiv (122)\nRaw records: n = 3,562", fc="#EBF3FA", bold=True)
+    draw_box(0.15, 8.85, 5.15, 0.9, "Identification (APIs, 2020–2026, English)\nOpenAlex 2,974 · EPMC 466 · arXiv 122\nRaw records: n = 3,562", fc="#EBF3FA", bold=True)
     draw_box(0.15, 7.35, 5.15, 0.85, "Deduplicated Catalog (Levels 1 & 2)\nUnique records: n = 3,021\n(−541 duplicates removed)", fc="#EBF3FA")
     draw_box(0.15, 5.65, 5.15, 0.95, "Structured OA Scope (Amendment v1.1)\nEPMC JATS XML (465) + arXiv PDF (129)\nIn scope: n = 594  |  Downloaded: n = 593", fc="#EBF3FA")
     draw_box(0.15, 3.85, 5.15, 0.9, "Deterministic Full-Text Screening (Stage 3B)\nPassed to Extraction: n = 332\n(248 EPMC XML + 84 arXiv PDF)", fc="#EBF3FA")
-    draw_box(0.15, 1.80, 5.15, 1.1, "Final Audited Synthesis (Stage 4A · EXIT=0)\nIncluded Studies: n = 264 (710 arm rows)\n7 kin clusters flagged (16 studies)\n6 multi-HMD head-to-head studies", fc="#E6F5EF", ec="#009E73", lw=1.8, bold=True)
+    draw_box(0.15, 1.80, 5.15, 1.1, f"Included Studies (v1.1): n = {len(studies)}\n{len(arms)} arm × instrument × timing rows\n7 kin clusters flagged (16 studies)\n6 multi-HMD head-to-head studies", fc="#E6F5EF", ec="#009E73", lw=1.8, bold=True)
 
     # Columna derecha (descartes)
     ec = dict(zip(excl_tab["reason_group"], excl_tab["n_studies"]))
     n_hmd_unspec_pool = ec.get("HMD model unspecified (brand-only or omitted)", 0) + ec.get("Multiple HMDs pooled unstratified across arms", 0)
-    draw_box(5.95, 7.20, 3.9, 1.15, "Not Retrieved / Out of Scope\nn = 2,427\n• Paywall / Bronze OA: 1,155\n• Other publisher OA (non-EPMC/arXiv): 1,272", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
+    draw_box(5.95, 7.10, 3.9, 1.35, "Not Retrieved / Out of Scope\nn = 2,427\n• Paywall / Bronze OA: 1,155\n• Other publisher OA\n  (outside EPMC and arXiv): 1,272", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
     draw_box(5.95, 5.68, 3.9, 0.85, "Download Failed\nn = 1\n• EPMC HTTP 500 (PMC11324333)", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
     draw_box(5.95, 3.68, 3.9, 1.25, "Excluded in Stage 3B (n = 261)\n• Review / protocol: 65\n• No target scale in body: 138\n• No commercial HMD: 58\n  (46 rule-flagged as model not\n  found; 24 upheld on re-reading)", fc="#FFF5EB", ec="#D55E00", fontsize=7.8)
     draw_box(5.95, 1.65, 3.9, 1.45,
@@ -275,7 +281,8 @@ def build_prisma(cands, screen, studies, arms, excl_df, no_hmd):
              f"• Unspecified (8) / pooled HMD (8): {n_hmd_unspec_pool}\n"
              f"• Secondary ML / re-analysis: {ec.get('Secondary ML / data re-analysis without new HMD collection', 0)}\n"
              f"• Protocol/WIP ({ec.get('Protocol / WIP without empirical outcome data', 0)}), N<5 ({ec.get('Sample size below threshold (N < 5)', 0)}), Gear VR ({ec.get('Smartphone-encased VR only (e.g., Samsung Gear VR)', 0)}),\n"
-             f"  Non-HMD ({ec.get('Non-HMD display (CAVE, curved TV, trackers only)', 0)}), Review/Sim ({ec.get('Non-empirical review or network simulation', 0)})",
+             f"  Non-HMD ({ec.get('Non-HMD display (CAVE, curved TV, trackers only)', 0)}), Review/Sim ({ec.get('Non-empirical review or network simulation', 0)}),\n"
+             f"  Before 2020 ({ec.get('Published before 2020 (removed in v1.1)', 0)})",
              fc="#FFF5EB", ec="#D55E00", fontsize=7.5)
 
     # Flechas verticales y laterales
@@ -344,7 +351,7 @@ def analyze_rq1(specs, studies, arms):
         .merge(arm_counts, on="hmd_id", how="left")
         .sort_values(["unique_studies", "arm_rows"], ascending=False)
     )
-    hmd_tab["pct_of_264_studies"] = (100 * hmd_tab["unique_studies"] / len(studies)).round(2)
+    hmd_tab["pct_of_studies"] = (100 * hmd_tab["unique_studies"] / len(studies)).round(2)
     hmd_tab["pct_of_pairs"] = (100 * hmd_tab["unique_studies"] / len(pairs)).round(2)
     hmd_tab.to_csv(OUT_TAB / "rq1_hmd_counts.csv", index=False)
 
@@ -401,9 +408,9 @@ def analyze_rq1(specs, studies, arms):
     ax1.set_yticks(y)
     ax1.set_yticklabels([f"{r['model_name']} ({int(r['release_year_num'])})" for _, r in top15.iterrows()], fontsize=8.2)
     ax1.set_xlabel("Unique Studies (study–HMD pairs)")
-    ax1.set_title("A. Top 15 Commercial HMDs (N = 271 pairs)", loc="left", pad=8)
+    ax1.set_title(f"A. Top 15 Commercial HMDs (N = {len(pairs)} pairs)", loc="left", pad=8)
     for i, (_, r) in enumerate(top15.iterrows()):
-        ax1.text(r["unique_studies"] + 1.0, i, f"{int(r['unique_studies'])} ({r['pct_of_264_studies']:.1f}%)", va="center", fontsize=7.6)
+        ax1.text(r["unique_studies"] + 1.0, i, f"{int(r['unique_studies'])} ({r['pct_of_studies']:.1f}%)", va="center", fontsize=7.6)
     ax1.set_xlim(0, top15["unique_studies"].max() * 1.32)
     ax1.grid(axis="x", linestyle="--", alpha=0.35)
 
@@ -453,7 +460,7 @@ def analyze_rq1(specs, studies, arms):
     return {
         "unique_study_hmd_pairs": int(len(pairs)),
         "distinct_hmds_used": int(pairs["hmd_id"].nunique()),
-        "top5_hmds": hmd_tab.head(5)[["hmd_id", "model_name", "unique_studies", "pct_of_264_studies"]].to_dict("records"),
+        "top5_hmds": hmd_tab.head(5)[["hmd_id", "model_name", "unique_studies", "pct_of_studies"]].to_dict("records"),
         "architecture_totals": pairs["architecture"].value_counts().to_dict(),
         "lens_type_totals": pairs["lens_type"].value_counts().to_dict(),
         "overall_hmd_age_median_yr": round(float(overall_age.median()), 2),
@@ -465,7 +472,7 @@ def analyze_rq1(specs, studies, arms):
     }
 
 
-def analyze_rq2(studies, arms, no_hmd, val_rep):
+def analyze_rq2(studies, arms, no_hmd, val_rep, corrections):
     # Tabla 1: Indicadores rep_* + rep_mtp_latency_measured
     ind_rows = []
     for col, label in REP_COLS:
@@ -533,6 +540,38 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
     yr_venue_df = pd.DataFrame(yr_rows)
     yr_venue_df.to_csv(OUT_TAB / "rq2_rci_by_year_and_venue.csv", index=False)
 
+    # Tabla 2b (v1.1): el índice depende de una regla de lectura (qué cuenta como "modo de visualización").
+    # Se informa con ese indicador, sin él, y contando al revés los casos dudosos de la relectura.
+    def rci_of(df, cols):
+        ok = df[cols].isin(["0", "1"]).sum(axis=1)
+        return 100 * (df[cols] == "1").sum(axis=1) / ok
+
+    cols = [c for c, _ in REP_COLS]
+    no_display = [c for c in cols if c != "rep_display_mode_vr_mr"]
+    doubtful = corrections[(corrections["table"] == "studies") & (corrections["field"] == "rep_display_mode_vr_mr") & (corrections["doubtful"] == "1")]["study_id"]
+    strict = studies.copy()
+    strict.loc[strict["study_id"].isin(doubtful), "rep_display_mode_vr_mr"] = "0"
+    reviewed = studies["human_audit_status"].str.startswith("author_review")
+    variants = [
+        ("all_seven_indicators", rci_of(studies, cols), studies),
+        ("doubtful_display_mode_counted_as_omitted", rci_of(strict, cols), studies),
+        ("without_display_mode", rci_of(studies, no_display), studies),
+        ("author_reviewed_sample_all_seven", rci_of(studies[reviewed], cols), studies[reviewed]),
+        ("author_reviewed_sample_without_display_mode", rci_of(studies[reviewed], no_display), studies[reviewed]),
+    ]
+    sens_rows = []
+    for name, v, base in variants:
+        for stratum, idx in [("overall", base.index)] + [(str(y), g.index) for y, g in base.groupby("publication_year")]:
+            x = v.loc[idx]
+            sens_rows.append({
+                "variant": name, "stratum": stratum, "n_studies": int(len(x)),
+                "rci_mean": round(float(x.mean()), 2), "rci_sd": round(float(x.std(ddof=1)), 2) if len(x) > 1 else 0.0,
+                "rci_median": round(float(x.median()), 2), "rci_q1": round(float(x.quantile(0.25)), 2), "rci_q3": round(float(x.quantile(0.75)), 2),
+                "n_rci_zero": int((x == 0).sum()), "pct_rci_zero": round(float(100 * (x == 0).mean()), 1),
+            })
+    sens_df = pd.DataFrame(sens_rows)
+    sens_df.to_csv(OUT_TAB / "rq2_rci_sensitivity.csv", index=False)
+
     # Tabla 3: Anomalías psicométricas y de reporte documental (RQ2)
     ssq_arms = arms[arms["instrument"] == "SSQ"]
     ssq_studies_n = int(ssq_arms["study_id"].nunique())
@@ -547,7 +586,7 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
     ref_not_sup_sids = sorted({
         sid for sid, info in val_rep["studies"].items()
         for f in info["findings"] if f["code"] == "REFRESH_NOT_SUPPORTED"
-    })
+    } & set(arms[arms["refresh_hz_configured"] != "NR"]["study_id"]))
     rep_out_sids = sorted({
         sid for sid, info in val_rep["studies"].items()
         for f in info["findings"] if f["code"] == "REP_ZERO_OUTSIDE_SNIPPET"
@@ -571,7 +610,7 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
          "Quantitative outcomes plotted exclusively in figures without printed values"),
         ("no_total_score_printed_NO_SCORE", int(no_score_arms["study_id"].nunique()), int(len(no_score_arms)),
          "Subscales only, qualitative summaries, external supplement CSV, or PDF table omission"),
-        ("REFRESH_NOT_SUPPORTED", len(ref_not_sup_sids), int(val_rep["summary"]["codes"].get("warning:REFRESH_NOT_SUPPORTED", 0)),
+        ("REFRESH_NOT_SUPPORTED", len(ref_not_sup_sids), int((arms["study_id"].isin(ref_not_sup_sids) & (arms["refresh_hz_configured"] != "NR")).sum()),
          f"Extracted Hz not listed for the stated HMD in Dataset A (see audit/opus_final_audit.md): {', '.join(ref_not_sup_sids)}"),
         ("REP_ZERO_OUTSIDE_SNIPPET", len(rep_out_sids), int(val_rep["summary"]["codes"].get("warning:REP_ZERO_OUTSIDE_SNIPPET", 0)),
          "Coverage guardrail hits outside 24 KB snippet (mostly intro/background or FPS=First-Person Shooter)"),
@@ -602,7 +641,7 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
     ax1.set_xticks(x_pos)
     ax1.set_xticklabels(labels_b, rotation=28, ha="right", fontsize=8)
     ax1.set_ylim(0, cnts.max() * 1.24)
-    ax1.set_ylabel("Number of Studies (N = 264)")
+    ax1.set_ylabel(f"Number of Studies (N = {len(studies)})")
     ax1.set_xlabel("Applicability-Adjusted RCI (%)")
     ax1.set_title("A. Distribution of Hardware RCI (%)", loc="left", pad=8)
     ax1.text(0.97, 0.94,
@@ -633,7 +672,7 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
             app = s.isin(["0", "1"])
             mat[r_i, -1] = 100.0 * (s[app] == "0").mean()
 
-    im = ax2.imshow(mat, cmap="YlOrRd", vmin=40, vmax=100, aspect="auto")
+    im = ax2.imshow(mat, cmap="YlOrRd", vmin=20, vmax=100, aspect="auto")
     ax2.set_xticks(np.arange(len(years) + 1))
     ax2.set_xticklabels([str(y) for y in years] + ["All"], fontsize=8.2)
     ax2.set_yticks(np.arange(len(all_inds)))
@@ -660,10 +699,11 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
     ax3.fill_between(yr_sub["yr"], yr_sub["rci_q1"], yr_sub["rci_q3"], color="#0072B2", alpha=0.16, label="IQR (Q1–Q3)")
     ax3.plot(yr_sub["yr"], yr_sub["rci_mean"], "-o", color="#0072B2", lw=2.0, markersize=5.5, label="Mean RCI (%)")
     ax3.plot(yr_sub["yr"], yr_sub["rci_median"], "--^", color="#D55E00", lw=1.6, markersize=5.5, label="Median RCI (%)")
-    for _, r in yr_sub.iterrows():
-        ax3.text(r["yr"], r["rci_mean"] + 1.8, f"{r['rci_mean']:.1f}%", ha="center", fontsize=7.2, color="#0072B2")
+    sens = pd.read_csv(OUT_TAB / "rq2_rci_sensitivity.csv", dtype={"stratum": str})
+    nd = sens[(sens["variant"] == "without_display_mode") & (sens["stratum"] != "overall")]
+    ax3.plot(nd["stratum"].astype(int), nd["rci_mean"], ":s", color="#4D4D4D", lw=1.6, markersize=4.5, label="Mean RCI without the display-mode indicator (%)")
     ax3.set_xticks(yr_sub["yr"])
-    ax3.set_ylim(-2, 46)
+    ax3.set_ylim(-2, 56)
     ax3.set_xlabel("Publication Year")
     ax3.set_ylabel("RCI (%)")
     ax3.set_title("C. Temporal Trend & Venue Contrast", loc="left", pad=8)
@@ -677,7 +717,7 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
         if vt in ven_sub.index:
             r = ven_sub.loc[vt]
             ven_lines.append(f"• {short} (n={int(r['n_studies'])}): {r['rci_mean']:.1f}% / {r['rci_median']:.1f}%")
-    ax3.text(0.98, 0.97, "\n".join(ven_lines), transform=ax3.transAxes, ha="right", va="top", fontsize=7.2,
+    ax3.text(0.98, 0.79, "\n".join(ven_lines), transform=ax3.transAxes, ha="right", va="top", fontsize=7.2,
              bbox=dict(boxstyle="round,pad=0.32", facecolor="#F8F9FA", edgecolor="#CCCCCC"))
 
     save_fig(fig, "fig3_rci_heatmap_and_trend")
@@ -692,6 +732,8 @@ def analyze_rq2(studies, arms, no_hmd, val_rep):
         "n_rci_zero": int((studies["rci_pct"] == 0).sum()),
         "n_rci_gt_zero": int((studies["rci_pct"] > 0).sum()),
         "n_mtp_latency_measured": mtp1,
+        "sensitivity": sens_df[sens_df["stratum"] == "overall"].drop(columns="stratum").to_dict("records"),
+        "n_doubtful_display_mode": int(len(doubtful)),
         "by_venue": yr_venue_df[yr_venue_df["stratum_type"] == "venue_type"][["stratum", "n_studies", "rci_mean", "rci_median", "pct_rci_zero"]].to_dict("records"),
         "by_indicator": ind_df[["indicator", "applicable_n", "reported_1", "reported_pct_of_applicable", "omitted_pct_of_applicable"]].to_dict("records"),
         "ssq_studies_total": ssq_studies_n,
@@ -846,6 +888,7 @@ def analyze_rq3(specs, studies, arms):
             }
 
     return {
+        "dropout_handling_rows": arms["dropout_handling"].value_counts().to_dict(),
         "head_to_head_multi_hmd_count": len(h2h_ids),
         "head_to_head_study_ids": h2h_ids,
         "clean_scored_arm_rows_excl_ambiguous": int(len(clean[(clean["score_mean_num"].notna()) | (clean["score_median_num"].notna())])),
@@ -854,17 +897,38 @@ def analyze_rq3(specs, studies, arms):
     }
 
 
+def participants(studies):
+    n = to_num(studies["n_total_analyzed"])
+    # KC01–KC04: misma cohorte (audit/kin_cluster_review.csv). Se cuenta una sola vez, con el N mayor.
+    same = studies["kin_cluster_id"].isin(["KC01", "KC02", "KC03", "KC04"])
+    dup = sum(float(n[g.index].sum() - n[g.index].max()) for _, g in studies[same].groupby("kin_cluster_id") if n[g.index].notna().any())
+    return {
+        "n_studies_reporting_n": int(n.notna().sum()),
+        "sum_analyzed": int(n.sum()),
+        "sum_analyzed_without_confirmed_duplicates": int(n.sum() - dup),
+        "median_n": float(n.median()),
+        "iqr_n": [float(n.quantile(0.25)), float(n.quantile(0.75))],
+        "by_intent": studies["experimental_intent"].value_counts().to_dict(),
+        "by_design": studies["design_type"].value_counts().to_dict(),
+        "peer_reviewed": int(studies["peer_reviewed_bool"].sum()),
+        "by_format": studies["fulltext_format"].value_counts().to_dict(),
+        "participant_vision_screened": int((studies["participant_vision_screened"].str.lower() == "true").sum()),
+    }
+
+
 def main() -> int:
     OUT_TAB.mkdir(parents=True, exist_ok=True)
     OUT_FIG.mkdir(parents=True, exist_ok=True)
-    specs, studies, arms, cands, screen, no_hmd, val_rep, excl_df = load_data()
+    specs, studies, arms, cands, screen, no_hmd, val_rep, excl_df, corrections = load_data()
 
     metrics = {
         "protocol_version": "1.1",
+        "data_version": "1.1",
         "prisma": build_prisma(cands, screen, studies, arms, excl_df, no_hmd),
         "rq1": analyze_rq1(specs, studies, arms),
-        "rq2": analyze_rq2(studies, arms, no_hmd, val_rep),
+        "rq2": analyze_rq2(studies, arms, no_hmd, val_rep, corrections),
         "rq3": analyze_rq3(specs, studies, arms),
+        "participants": participants(studies),
         "kin_clusters": {
             "n_clusters": int(studies[studies["kin_cluster_id"] != "NR"]["kin_cluster_id"].nunique()),
             "n_studies_in_clusters": int((studies["kin_cluster_id"] != "NR").sum()),

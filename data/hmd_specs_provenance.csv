@@ -15,7 +15,8 @@ oculus_rift_cv1,fov_h_rendered_hmdq_deg,87.95,hmdq,https://risa2000.github.io/hm
 oculus_rift_cv1,fov_v_rendered_hmdq_deg,89.66,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftCV1_Native_R90.html,Oculus Rift CV1 (90Hz) · Oculus · 2020-04-14,2026-12-25
 oculus_rift_cv1,stereo_overlap_deg,71.15,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/OculusRiftCV1_Native_R90.html,Oculus Rift CV1 (90Hz) · Oculus · 2020-04-14,2026-12-25
 oculus_rift_cv1,source_url,NR,derived,,,2026-12-25
-oculus_rift_cv1,spec_notes,Sin página oficial vigente. Lente: sin fuente explícita (NR).,derived,,,2026-12-25
+oculus_rift_cv1,spec_notes,"Sin página oficial vigente. Lente: Fresnel híbrida, según el desarme de iFixit (1.1).",derived,,,2026-12-25
+oculus_rift_cv1,lens_type,fresnel,secondary,https://www.ifixit.com/Teardown/Oculus+Rift+CV1+Teardown/60612,"A closeup of the CV1 lens reveals these concentric rings, a telltale sign of Fresnel lenses",2026-12-30
 oculus_rift_s,manufacturer,Oculus,derived,,Nombre oficial,2026-12-25
 oculus_rift_s,model_name,Oculus Rift S,derived,,Nombre comercial,2026-12-25
 oculus_rift_s,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
@@ -177,6 +178,7 @@ htc_vive_pro,fov_v_rendered_hmdq_deg,107.82,hmdq,https://risa2000.github.io/hmdg
 htc_vive_pro,stereo_overlap_deg,90.49,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/VivePro_Native_R90.html,HTC Vive Pro (90Hz) · OpenVR · 2025-05-03,2026-12-25
 htc_vive_pro,source_url,https://developer.vive.com/resources/hardware-guides/vive-pro-specs-user-guide/,derived,,,2026-12-25
 htc_vive_pro,spec_notes,"Tiene dos cámaras frontales; tipo de passthrough sin verificar (NR, no es ""none""). Peso NR: VRcompare lo marca como estimado. Ajuste de eye relief.",derived,,,2026-12-25
+htc_vive_pro,lens_type,fresnel,secondary,https://roadtovr.com/htc-vive-pro-headset-review-welcomed-improvements-overshadowed-by-steep-price/,the Vive Pro is using the same Fresnel lenses as the original Vive,2026-12-30
 htc_vive_pro_eye,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
 htc_vive_pro_eye,model_name,HTC Vive Pro Eye,derived,,Nombre comercial,2026-12-25
 htc_vive_pro_eye,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
@@ -225,6 +227,7 @@ htc_vive_cosmos,fov_claimed_axis,unspecified,official,https://developer.vive.com
 htc_vive_cosmos,refresh_rates_supported_hz,90,official,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,Refresh rate: 90 Hz,2026-12-25
 htc_vive_cosmos,source_url,https://developer.vive.com/resources/hardware-guides/vive-cosmos-specs-user-guide/,derived,,,2026-12-25
 htc_vive_cosmos,spec_notes,"Sin registro hmdq. Tipo de passthrough sin verificar (NR, no es ""none"").",derived,,,2026-12-25
+htc_vive_cosmos,lens_type,fresnel,secondary,https://roadtovr.com/htc-vive-cosmos-review/,Cosmos’ Fresnel lenses look to have somewhat reduced god rays and glare compared to Vive and Vive Pro,2026-12-30
 htc_vive_cosmos_elite,manufacturer,HTC,derived,,Nombre oficial,2026-12-25
 htc_vive_cosmos_elite,model_name,HTC Vive Cosmos Elite,derived,,Nombre comercial,2026-12-25
 htc_vive_cosmos_elite,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-25
@@ -748,7 +751,8 @@ pico_g2_4k,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headse
 pico_g2_4k,ipd_range_mm,54-71,secondary,https://vr-compare.com/headset/picog24k,IPD Range: 54-71 mm,2026-12-26
 pico_g2_4k,passthrough_type,none,secondary,https://vr-compare.com/headset/picog24k,3 DoF Non-positional; Passthrough empty,2026-12-26
 pico_g2_4k,source_url,NR,derived,,,2026-12-26
-pico_g2_4k,spec_notes,"Sin registro hmdq ni ficha oficial vigente. Peso 276 g sin correa (solo fuente secundaria, sin peso con correa): NR. FOV 101° en VRcompare figura como estimado: NR. Lente y mecanismo de IPD NR.",derived,,,2026-12-26
+pico_g2_4k,spec_notes,"Sin registro hmdq ni ficha oficial vigente. Peso 276 g sin correa (solo fuente secundaria, sin peso con correa): NR. FOV 101° en VRcompare figura como estimado: NR. Mecanismo de IPD NR.",derived,,,2026-12-26
+pico_g2_4k,lens_type,fresnel,secondary,https://skarredghost.com/2020/08/07/pico-g2-4k-enterprise-review-2/,"Looking inside it, you can see the Fresnel lenses and the light sensor",2026-12-30
 pico_g3,manufacturer,Pico,derived,,Nombre oficial,2026-12-26
 pico_g3,model_name,Pico G3,derived,,Nombre comercial,2026-12-26
 pico_g3,architecture,standalone,derived,,Clasificación según enum 5.1 (3DoF standalone empresarial),2026-12-26
@@ -789,7 +793,8 @@ htc_vive_focus_plus,weight_g_full_headworn,702,secondary,https://vr-compare.com/
 htc_vive_focus_plus,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/htcvivefocusplus,IPD Range: 60.5-74 mm hardware adjustable (manual),2026-12-26
 htc_vive_focus_plus,ipd_range_mm,60.5-74,secondary,https://vr-compare.com/headset/htcvivefocusplus,IPD Range: 60.5-74 mm hardware adjustable (manual),2026-12-26
 htc_vive_focus_plus,source_url,NR,derived,,,2026-12-26
-htc_vive_focus_plus,spec_notes,"Sin registro hmdq. Lente y tipo de passthrough (cámaras de tracking) sin verificar (NR, no es 'none').",derived,,,2026-12-26
+htc_vive_focus_plus,spec_notes,"Sin registro hmdq. Tipo de passthrough (cámaras de tracking) sin verificar (NR, no es 'none').",derived,,,2026-12-26
+htc_vive_focus_plus,lens_type,fresnel,secondary,https://roadtovr.com/hands-on-vive-focus-plus-mwc-2019/,"It appears the company has taken a few design cues from Samsung HMD Odyssey, which have a similar Fresnel ridge layout",2026-12-30
 htc_vive_flow,manufacturer,HTC,derived,,Nombre oficial,2026-12-26
 htc_vive_flow,model_name,HTC Vive Flow,derived,,Nombre comercial,2026-12-26
 htc_vive_flow,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-26
@@ -815,7 +820,8 @@ samsung_odyssey,weight_g_full_headworn,644,secondary,https://vr-compare.com/head
 samsung_odyssey,ipd_mechanism,continuous_mechanical,secondary,https://vr-compare.com/headset/samsungodyssey,IPD Range: 60-72 mm hardware adjustable (manual),2026-12-26
 samsung_odyssey,ipd_range_mm,60-72,secondary,https://vr-compare.com/headset/samsungodyssey,IPD Range: 60-72 mm hardware adjustable (manual),2026-12-26
 samsung_odyssey,source_url,NR,derived,,,2026-12-26
-samsung_odyssey,spec_notes,Sin registro hmdq propio (no se transfiere el de Odyssey+). Lente y tipo de passthrough (cámaras de tracking) sin verificar (NR). FOV 101°/105° en VRcompare figura como estimado: NR.,derived,,,2026-12-26
+samsung_odyssey,spec_notes,Sin registro hmdq propio (no se transfiere el de Odyssey+). Tipo de passthrough (cámaras de tracking) sin verificar (NR). FOV 101°/105° en VRcompare figura como estimado: NR.,derived,,,2026-12-26
+samsung_odyssey,lens_type,fresnel,secondary,"https://www.tomshardware.com/news/samsung-hmd-odyssey-vr-headset-specs,37963.html",Lens Type: Fresnel (HMD Odyssey column; Odyssey+ column: Unknown),2026-12-30
 oculus_rift_dk2,manufacturer,Oculus,derived,,Nombre oficial,2026-12-26
 oculus_rift_dk2,model_name,Oculus Rift DK2,derived,,Nombre comercial,2026-12-26
 oculus_rift_dk2,architecture,tethered_pcvr,derived,,Clasificación según enum 5.1,2026-12-26
@@ -846,7 +852,8 @@ pimax_8k,fov_v_rendered_hmdq_deg,104.27,hmdq,https://risa2000.github.io/hmdgdb/h
 pimax_8k,stereo_overlap_deg,86.79,hmdq,https://risa2000.github.io/hmdgdb/hmd_cfgs/Pimax8K_Normal_Native_R80.html,"Pimax 8K (Normal FOV, 80Hz) · 2019-08-02",2026-12-26
 pimax_8k,passthrough_type,none,secondary,https://roadtovr.com/pimax-announces-official-sale-8k-5k-headsets-80-day-waiting-period/,SteamVR 1.0 and 2.0 tracking without passthrough cameras,2026-12-26
 pimax_8k,source_url,NR,derived,,,2026-12-26
-pimax_8k,spec_notes,"hmdq depende del modo de FOV (Small 120.29° / Normal 140.29° registrado / Large 160.29°, 80 Hz nativo). Señal reescalada desde 2560x1440 a paneles CLPL 3840x2160. Peso, lente y rango de IPD NR.",derived,,,2026-12-26
+pimax_8k,spec_notes,"hmdq depende del modo de FOV (Small 120.29° / Normal 140.29° registrado / Large 160.29°, 80 Hz nativo). Señal reescalada desde 2560x1440 a paneles CLPL 3840x2160. Peso y rango de IPD NR.",derived,,,2026-12-26
+pimax_8k,lens_type,fresnel,secondary,https://roadtovr.com/ces-2018-pimax-8k-hands-on-long-way-kinks-to-iron/,"a unique, custom designed lens which appears to be a hybrid of the typical circular Fresnel lens",2026-12-30
 lenovo_mirage_solo,manufacturer,Lenovo,derived,,Nombre oficial,2026-12-26
 lenovo_mirage_solo,model_name,Lenovo Mirage Solo with Daydream,derived,,Nombre comercial,2026-12-26
 lenovo_mirage_solo,architecture,standalone,derived,,Clasificación según enum 5.1,2026-12-26
@@ -857,7 +864,8 @@ lenovo_mirage_solo,res_h_px,1440,secondary,https://vr-compare.com/headset/lenovo
 lenovo_mirage_solo,refresh_rates_supported_hz,75,secondary,https://vr-compare.com/headset/lenovomiragesolo,Refresh Rate: 75 Hz,2026-12-26
 lenovo_mirage_solo,weight_g_full_headworn,645,secondary,https://vr-compare.com/headset/lenovomiragesolo,Weight: 645 g with headstrap,2026-12-26
 lenovo_mirage_solo,source_url,NR,derived,,,2026-12-26
-lenovo_mirage_solo,spec_notes,"Sin registro hmdq. FOV 110° en VRcompare figura como estimado: NR. Lente, IPD y tipo de passthrough (cámaras de tracking) sin verificar (NR).",derived,,,2026-12-26
+lenovo_mirage_solo,spec_notes,Sin registro hmdq. FOV 110° en VRcompare figura como estimado: NR. IPD y tipo de passthrough (cámaras de tracking) sin verificar (NR).,derived,,,2026-12-26
+lenovo_mirage_solo,lens_type,fresnel,secondary,https://www.roadtovr.com/lenovo-mirage-solo-review/,"Lens-wise, the headset uses a pair of custom Fresnel lenses",2026-12-30
 epson_moverio_bt200,manufacturer,Epson,derived,,Nombre oficial,2026-12-26
 epson_moverio_bt200,model_name,Epson Moverio BT-200,derived,,Nombre comercial,2026-12-26
 epson_moverio_bt200,architecture,standalone,derived,,"Clasificación según enum 5.1 (AR autónomo con unidad de cómputo cableada, análogo a Magic Leap)",2026-12-26
