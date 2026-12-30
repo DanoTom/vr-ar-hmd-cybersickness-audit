@@ -102,7 +102,7 @@ Quotes and abstracts from third-party papers remain the property of their rights
   title     = {Hardware Reporting Opacity, Optical Lag, and Psychometric Fragmentation in Open-Access Head-Mounted Display Cybersickness Research (2020--2026): A PRISMA-ScR Scoping Review and Open Evidence Matrix},
   year      = {2026},
   publisher = {Zenodo},
-  version   = {1.1},
+  version   = {1.1.0},
   doi       = {10.5281/zenodo.25801468},
   url       = {https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit}
 }
