@@ -128,7 +128,7 @@ Full PRISMA tracking logged **1,155 paywall/Bronze OA unretrievable papers** led
 
 ### Citation (APA 7th / BibTeX)
 
-> Tommasi, D. (2026). *Hardware Reporting Opacity, Optical Lag, and Psychometric Fragmentation in Open-Access Head-Mounted Display Cybersickness Research (2020–2026): A PRISMA-ScR Scoping Review and Open Evidence Matrix* (Version 1.1). VR.AR Open XR Research Initiative. https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit (Zenodo Archive: https://doi.org/10.5281/zenodo.25668764)
+> Tommasi, D. (2026). *Hardware Reporting Opacity, Optical Lag, and Psychometric Fragmentation in Open-Access Head-Mounted Display Cybersickness Research (2020–2026): A PRISMA-ScR Scoping Review and Open Evidence Matrix* (Version 1.1). VR.AR Open XR Research Initiative. https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit (Zenodo Archive: https://doi.org/10.5281/zenodo.25801468)
 
 ```bibtex
 @misc{tommasi2026hmd_cybersickness_matrix,
@@ -136,7 +136,7 @@ Full PRISMA tracking logged **1,155 paywall/Bronze OA unretrievable papers** led
   title        = {Hardware Reporting Opacity, Optical Lag, and Psychometric Fragmentation in Open-Access Head-Mounted Display Cybersickness Research (2020--2026): A PRISMA-ScR Scoping Review and Open Evidence Matrix},
   year         = {2026},
   publisher    = {VR.AR Open XR Research Initiative / Zenodo},
-  doi          = {10.5281/zenodo.25668764},
+  doi          = {10.5281/zenodo.25801468},
   url          = {https://github.com/DanoTom/vr-ar-hmd-cybersickness-audit},
   note         = {Version 1.1}
 }

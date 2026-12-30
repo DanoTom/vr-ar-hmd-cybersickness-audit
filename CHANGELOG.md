@@ -2,6 +2,8 @@
 
 ## 1.1 (30 December 2026)
 
+DOI: [10.5281/zenodo.25801468](https://doi.org/10.5281/zenodo.25801468).
+
 **Data**
 - Removed `S106`: it was published in 2018, outside the 2020–2026 window. The corpus goes from 264 to 263 studies and from 710 to 708 rows.
 - The author reviewed 509 AI answers in the 53 studies of the random sample. This led to 36 corrected values in 28 studies (`audit/human_review_v1_1.md`).
