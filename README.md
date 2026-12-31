@@ -2,7 +2,7 @@
 
 An open PRISMA-ScR scoping review and evidence matrix. It audits which head-mounted displays (HMDs) open-access cybersickness studies use, how completely they report hardware configuration, and how they score symptoms.
 
-**Version:** 1.1 (30 December 2026) · **Author:** Daniel Tommasi · **DOI (v1.1):** [10.5281/zenodo.25801468](https://doi.org/10.5281/zenodo.25801468) · **All versions:** [10.5281/zenodo.25668764](https://doi.org/10.5281/zenodo.25668764) · [What changed](CHANGELOG.md)
+**Version:** 1.1 (30 December 2026) · **Author:** Daniel Tommasi ([ORCID 0009-0000-6782-6008](https://orcid.org/0009-0000-6782-6008)) · **DOI (v1.1):** [10.5281/zenodo.25801468](https://doi.org/10.5281/zenodo.25801468) · **All versions:** [10.5281/zenodo.25668764](https://doi.org/10.5281/zenodo.25668764) · [What changed](CHANGELOG.md)
 
 [Manuscript](manuscript/paper.md) ([PDF](manuscript/vr_ar_hmd_cybersickness_audit_v1.1.pdf)) · [Executive brief (ES/EN)](manuscript/vr_ar_executive_brief.md) · [Protocol](PROTOCOL.md) · [Author review](audit/human_review_v1_1.md) · [Cross-model audit of v1.0 (in Spanish)](audit/opus_final_audit.md)
 
